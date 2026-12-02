@@ -1,0 +1,6 @@
+.hero {
+  background-image: var(--hero-bg, none);
+  background-size: cover;
+  background-position: center;
+  min-height: 500px;
+}

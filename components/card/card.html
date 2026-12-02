@@ -1,0 +1,55 @@
+
+<a
+  href="{% if url %}{{ url }}{% endif %}"
+  class="text-decoration-none"
+  data-bs-toggle="tooltip"
+  data-bs-placement="top"
+  title="{% if tooltip %}{{ tooltip }}{% endif %}"
+  >
+<div
+  id="{{ id }}"
+  class="card {{ extra_class }} " 
+  style="{{ extra_style }}"
+>
+
+{% if slots.header %}
+  <div class="card-header {{ header_class }}">
+      {% slot 'header' %}
+      {% endslot %}
+  </div>
+{% endif %}
+
+{% if title %}
+  <div class="card-header {{ header_class }}">
+      <h5 class="card-title {{ title_class }}" style="text-transform: capitalize">{{ title }}</h5>
+      {% if subtitle %}<h6 class="card-subtitle mb-2 text-muted"><i>{{ subtitle }}</i></h6>{% endif %}
+  </div>
+{% endif %}
+{% if image_src %}
+  <img src="{{ image_src }}" class="card-img {{ image_class }}" alt="{{ image_alt }}">
+{% endif %}
+
+{% if slots.body or title or text or link %}
+  <div class="card-body {{ body_class }}">
+      {% slot 'body' default %}
+        {% if text %}
+          <p class="card-text {{ text_class }}">{{ text }}</p>
+        {% endif %}
+        {% if link %}
+          <a href="{{ link.url }}" class="card-link">{{ link.label }}</a>
+        {% endif %}
+      {% endslot %}
+  </div>
+{% endif %}
+
+{% slot 'content' %}{% endslot %}
+
+{% if slots.footer %}
+  <div class="card-footer {{ footer_class }}">
+      {% slot 'footer' %}
+      {% endslot %}
+  </div>
+{% endif %}
+
+</div>
+</a>

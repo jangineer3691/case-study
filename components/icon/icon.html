@@ -1,0 +1,11 @@
+<i
+    class="bi icon {% if variant %}bi-{{variant}}{% endif %}{% if fill %}-fill{% endif %} {{ extra_class }}"
+    style="font-size: {{ size }}; {% if color %}color: {{ color }};{% endif %}; z-index: 100000;"
+    
+    {% if tooltip %}
+        data-bs-toggle="tooltip"
+        title="{{ tooltip }}"
+        data-bs-placement="{{ placement|default:'top' }}"
+    {% endif %}
+>
+</i>

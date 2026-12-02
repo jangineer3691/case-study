@@ -1,0 +1,55 @@
+
+<div
+    class="sidebar d-flex flex-column flex-shrink-0 p-3 text-bg-dark shadow-lg position-sticky top-0 {{ extra_class }}"
+    style="width: 280px; z-index: 9999; opacity: 0.8; height: calc(100vh - 106px); top: 56px; overflow-y: auto;">
+  <a href="#" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
+    {% if icon %}
+    {% component 'icon' variant=icon size='2rem' / %}
+    {% endif %}
+    <span class="fs-4 font-monospace">{% if title %}{{ title }}{% else %}Sidebar{% endif %}</span>
+  </a>
+
+  <hr>
+
+  <ul class="nav nav-pills flex-column">
+    {% for item in items %}
+    <li class="nav-item">
+      <a
+        href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}"
+        class="nav-link text-color-{% if item.color %}{{ item.color }}5{% else %}1{% endif %}"
+        aria-current="page"
+      >
+        {% if item.icon %}
+        
+        <i class="bi bi-{{ item.icon }} me-2"></i>
+        {% endif %}
+        {% if item.label %}
+          {{ item.label|title }}{% else %}{{ item.name|title }}{% endif %}
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  <div class="usecases mb-auto">
+    
+      {% slot 'usecases' %}
+      {% endslot %}
+  </div>
+  
+
+  <hr>
+
+  <div class="dropdown">
+    <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle"
+       data-bs-toggle="dropdown" aria-expanded="false">
+      <img src="https://github.com/mdo.png" alt="" width="32" height="32" class="rounded-circle me-2">
+      <strong>{% if request.user.is_authenticated %}{{ request.user.username }}{% else %}Guest{% endif %}</strong>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-dark text-small shadow">
+      <li><a class="dropdown-item" href="#">New project...</a></li>
+      <li><a class="dropdown-item" href="#">Settings</a></li>
+      <li><a class="dropdown-item" href="#">Profile</a></li>
+      <li><hr class="dropdown-divider"></li>
+      <li><a class="dropdown-item" href="#">Sign out</a></li>
+    </ul>
+  </div>
+</div>

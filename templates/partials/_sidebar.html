@@ -1,0 +1,141 @@
+<div id="sidebar-wrapper" class="position-sticky" style="top: 56px; z-index: 9999; height: calc(100vh - 154px);">
+  <div
+      id="sidebar"
+      class="d-flex flex-column flex-shrink-0 p-3 text-bg-dark shadow-lg h-100"
+      style="opacity: 0.8; overflow-y: auto; overflow-x: hidden;">
+
+    <!-- Header + toggle -->
+    <div class="d-flex align-items-center mb-md-0">
+      <a href="{% url 'index' %}" class="sidebar-brand d-flex align-items-center me-auto text-white text-decoration-none">
+        <span class="sidebar-text fs-4 font-monospace">{% if title %}{{ title }}{% else %}Sidebar{% endif %}</span>
+      </a>
+      <button
+        id="sidebar-toggle"
+        type="button"
+        class="btn btn-lg text-white ms-2"
+        aria-label="Toggle sidebar"
+        aria-expanded="true"
+        aria-controls="sidebar">
+        <i class="bi bi-layout-sidebar"></i>
+      </button>
+    </div>
+
+    <hr>
+<div id="sidebar-content" class="flex-grow-1 overflow-auto" style="height: 75vh; width: 100%;">
+    <ul class="nav nav-pills flex-column mb-auto">
+      {% for item in items %}
+      <li class="nav-item text-left">
+        <a
+          href="{% if item.url %}{{ item.url }}{% else %}{{ item.get_absolute_url }}{% endif %}"
+          class="nav-link {% if item.url == request.get_full_path %} active text-light bg-color-{{ item.color }}{% else %} text-color-{{ item.color }}{% endif %}"
+          {% if item.url == request.get_full_path %}aria-current="page"{% endif %}
+          title="{% if item.label %}{{ item.label|title }}{% elif item.slug %}{{ item.slug|upper }}{% else %}{{ item.name|title }}{% endif %}"
+          data-bs-toggle="tooltip"
+          data-bs-placement="right"
+          data-bs-title="{% if item.tooltip %}{{ item.tooltip|title }}{% elif item.slug %}{{ item.slug|upper }}{% else %}{{ item.name|title }}{% endif %}"
+        >
+          {% if item.icon %}
+          <i class="bi bi-{{ item.icon }} me-2" style="font-size: 2rem;"></i>
+          {% endif %}
+          <span class="sidebar-text">
+            {% if item.label %}
+              {{ item.label|title }}
+            {% elif item.slug %}
+              {{ item.slug|upper }}
+            {% else %}
+              {{ item.name|title }}
+            {% endif %}
+          </span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+    <hr>
+    
+
+    <hr>
+
+    <div class="dropdown">
+      <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle"
+         data-bs-toggle="dropdown" aria-expanded="false">
+        <img src="https://github.com/mdo.png" alt="" width="32" height="32" class="rounded-circle me-2">
+        <strong class="sidebar-text">{% if request.user.is_authenticated %}{{ request.user.username }}{% else %}Guest{% endif %}</strong>
+      </a>
+      <ul class="dropdown-menu dropdown-menu-dark text-small shadow">
+        <li><a class="dropdown-item" href="#">New project...</a></li>
+        <li><a class="dropdown-item" href="#">Settings</a></li>
+        <li><a class="dropdown-item" href="#">Profile</a></li>
+        <li><hr class="dropdown-divider"></li>
+        <li><a class="dropdown-item" href="#">Sign out</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<style>
+  #sidebar-wrapper { width: 256px; transition: width .25s ease; flex-shrink: 0; }
+  #sidebar-wrapper.collapsed { width: 100px; }
+
+  /* hide labels when collapsed */
+  #sidebar-wrapper.collapsed .sidebar-text,
+  #sidebar-wrapper.collapsed .dropdown-toggle::after { display: none; }
+
+  #sidebar-wrapper.collapsed .sidebar-brand { display: none !important; }
+  #sidebar-wrapper.collapsed #sidebar-toggle { margin-left: 0 !important; }
+  #sidebar-wrapper.collapsed #sidebar-toggle i { transform: rotate(180deg); }
+  #sidebar-wrapper.collapsed .nav-link { text-align: center; }
+  #sidebar-wrapper.collapsed .nav-link i.me-2 { margin-right: 0 !important; }
+  #sidebar-wrapper.collapsed .sidebar-shortcuts { flex-direction: column !important; }
+
+  #sidebar {
+    scrollbar-width: thin;                         /* Firefox */
+    scrollbar-color: #495057 transparent;          /* thumb, track */
+  }
+
+  /* Chrome, Edge, Safari */
+  #sidebar-content::-webkit-scrollbar { width: 8px; }
+  #sidebar::-webkit-scrollbar-track { background: transparent; }
+  #sidebar::-webkit-scrollbar-thumb {
+    background-color: #495057;
+    border-radius: 4px;
+  }
+  #sidebar::-webkit-scrollbar-thumb:hover { background-color: #6c757d; }
+
+  #sidebar {
+    scrollbar-width: thin;                         /* Firefox */
+    scrollbar-color: #495057 transparent;          /* thumb, track */
+  }
+
+  /* Chrome, Edge, Safari */
+  #sidebar::-webkit-scrollbar { width: 8px; }
+  #sidebar::-webkit-scrollbar-track { background: transparent; }
+  #sidebar::-webkit-scrollbar-thumb {
+    background-color: #495057;
+    border-radius: 4px;
+  }
+  #sidebar::-webkit-scrollbar-thumb:hover { background-color: #6c757d; }
+
+</style>
+
+<script>
+  (function () {
+    var wrapper = document.getElementById('sidebar-wrapper');
+    var btn = document.getElementById('sidebar-toggle');
+    if (!wrapper || !btn || btn.dataset.bound) return;
+    btn.dataset.bound = '1';
+
+    function apply(collapsed) {
+      wrapper.classList.toggle('collapsed', collapsed);
+      btn.setAttribute('aria-expanded', String(!collapsed));
+    }
+
+    apply(localStorage.getItem('sidebarCollapsed') === '1');
+
+    btn.addEventListener('click', function () {
+      var collapsed = !wrapper.classList.contains('collapsed');
+      apply(collapsed);
+      localStorage.setItem('sidebarCollapsed', collapsed ? '1' : '0');
+    });
+  })();
+</script>

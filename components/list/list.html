@@ -1,0 +1,27 @@
+{% if count > 0 %}
+    {% if ordered %}
+        <ol class="list {{extra_class}}" id="">
+            {% for item in items %}
+                <a 
+                href="{{item.get_absolute_url}}"
+                class="text-decoration-none"
+                >
+                    <li class="{{ item_class }}">{{ item }}</li>
+                </a>
+            {% endfor %}
+        </ol>
+    {% else %}
+        <ul class="list {{extra_class}}" id="">
+            {% for item in items %}
+                <a
+                    href="{{item.get_absolute_url}}"
+                    class="text-decoration-none"
+                >
+                    <li class="{{ item_class }}">{{ item }}</li>
+                </a>
+            {% endfor %}
+        </ul>
+    {% endif %}
+{% else %}
+        <span>No list items</span> 
+{% endif %}

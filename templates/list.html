@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% load component_tags %}
+{% load static %}
+
+{% block main %}
+    {% component 'section' %}
+        {% fill 'body' %}
+            {% component 'list'
+                extra_class='text-color-{{ color|add:"5" }}'
+                items=object_list
+                item_class='text-color-{{ color|add:"5" }} text-decoration-none'
+            / %}
+        {% endfill %}
+    {% endcomponent %}
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% load component_tags %}
+
+
+
+{% block main %}
+
+  {% component 'grid'
+        extra_class='py-3'
+        variant='icon'
+        row_class='g-3'
+        card_class='text-center hover-zoom opacity-75 hover-opacity-100 shadow-sm'
+        icon_class=''
+        cols=6
+        size='3rem'
+    %}
+        {% fill 'content' %}
+        {% for icon in icons %}
+            <div class="col">
+                <a
+                    href="#"
+                    class="d-block text-decoration-none text-color-1 hover-zoom"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="top"
+                    title="{{ icon.name }}"
+                >
+                {% component 'icon' variant=icon.name size='l' extra_class='' / %}
+                </a>
+            </div>
+        {% endfor %}
+        {% endfill %}
+    {% endcomponent %}
+
+
+
+ 
+
+{% endblock %}
+

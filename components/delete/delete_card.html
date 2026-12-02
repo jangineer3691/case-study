@@ -1,0 +1,46 @@
+<div class="delete card border-danger shadow-sm">
+    {% slot 'header' default %}
+    <div class="card-header {{ header_class }}">
+        <strong class="{{ header_class }}">Delete</strong>
+    </div>
+    {% endslot %}
+
+    <div class="card-body">
+        <p class="mb-2">
+            You are about to delete:
+          </p>
+
+        <ul class="list-group mb-3">
+            <li class="list-group-item d-flex justify-content-between">
+              <span class="fw-semibold">Type</span>
+              <span>{{ content_type.app_label }}.{{ content_type.model }}</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between">
+              <span class="fw-semibold">ID</span>
+              <span>{{ object.pk }}</span>
+            </li>
+            <li class="list-group-item">
+              <span class="fw-semibold d-block mb-1">Object</span>
+              <code>{{ object }}</code>
+            </li>
+        </ul>
+
+        <div class="alert alert-warning mb-3" role="alert">
+            This action cannot be undone.
+        </div>
+
+        <form method="post" action="{% url 'manager' app component %}" class="d-flex gap-2">
+            {% csrf_token %}
+            <input type="hidden" name="action" value="delete">
+            <input type="hidden" name="id" value="{{ object.id }}">
+            <button type="submit" class="btn btn-danger btn-sm shadow">
+              Delete
+            </button>
+
+            {# preferred: go back to detail if you have route params #}
+              <a href="{{ request.META.HTTP_REFERER|default:'/' }}" class="btn btn-outline-secondary btn-sm shadow">
+                Cancel
+              </a>
+        </form>
+    </div>
+</div>

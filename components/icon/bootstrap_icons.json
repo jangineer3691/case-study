@@ -1,0 +1,8314 @@
+[
+  {
+    "name": "0-circle",
+    "css_class": "bi bi-0-circle"
+  },
+  {
+    "name": "0-circle-fill",
+    "css_class": "bi bi-0-circle-fill"
+  },
+  {
+    "name": "0-square",
+    "css_class": "bi bi-0-square"
+  },
+  {
+    "name": "0-square-fill",
+    "css_class": "bi bi-0-square-fill"
+  },
+  {
+    "name": "1-circle",
+    "css_class": "bi bi-1-circle"
+  },
+  {
+    "name": "1-circle-fill",
+    "css_class": "bi bi-1-circle-fill"
+  },
+  {
+    "name": "1-square",
+    "css_class": "bi bi-1-square"
+  },
+  {
+    "name": "1-square-fill",
+    "css_class": "bi bi-1-square-fill"
+  },
+  {
+    "name": "123",
+    "css_class": "bi bi-123"
+  },
+  {
+    "name": "2-circle",
+    "css_class": "bi bi-2-circle"
+  },
+  {
+    "name": "2-circle-fill",
+    "css_class": "bi bi-2-circle-fill"
+  },
+  {
+    "name": "2-square",
+    "css_class": "bi bi-2-square"
+  },
+  {
+    "name": "2-square-fill",
+    "css_class": "bi bi-2-square-fill"
+  },
+  {
+    "name": "3-circle",
+    "css_class": "bi bi-3-circle"
+  },
+  {
+    "name": "3-circle-fill",
+    "css_class": "bi bi-3-circle-fill"
+  },
+  {
+    "name": "3-square",
+    "css_class": "bi bi-3-square"
+  },
+  {
+    "name": "3-square-fill",
+    "css_class": "bi bi-3-square-fill"
+  },
+  {
+    "name": "4-circle",
+    "css_class": "bi bi-4-circle"
+  },
+  {
+    "name": "4-circle-fill",
+    "css_class": "bi bi-4-circle-fill"
+  },
+  {
+    "name": "4-square",
+    "css_class": "bi bi-4-square"
+  },
+  {
+    "name": "4-square-fill",
+    "css_class": "bi bi-4-square-fill"
+  },
+  {
+    "name": "5-circle",
+    "css_class": "bi bi-5-circle"
+  },
+  {
+    "name": "5-circle-fill",
+    "css_class": "bi bi-5-circle-fill"
+  },
+  {
+    "name": "5-square",
+    "css_class": "bi bi-5-square"
+  },
+  {
+    "name": "5-square-fill",
+    "css_class": "bi bi-5-square-fill"
+  },
+  {
+    "name": "6-circle",
+    "css_class": "bi bi-6-circle"
+  },
+  {
+    "name": "6-circle-fill",
+    "css_class": "bi bi-6-circle-fill"
+  },
+  {
+    "name": "6-square",
+    "css_class": "bi bi-6-square"
+  },
+  {
+    "name": "6-square-fill",
+    "css_class": "bi bi-6-square-fill"
+  },
+  {
+    "name": "7-circle",
+    "css_class": "bi bi-7-circle"
+  },
+  {
+    "name": "7-circle-fill",
+    "css_class": "bi bi-7-circle-fill"
+  },
+  {
+    "name": "7-square",
+    "css_class": "bi bi-7-square"
+  },
+  {
+    "name": "7-square-fill",
+    "css_class": "bi bi-7-square-fill"
+  },
+  {
+    "name": "8-circle",
+    "css_class": "bi bi-8-circle"
+  },
+  {
+    "name": "8-circle-fill",
+    "css_class": "bi bi-8-circle-fill"
+  },
+  {
+    "name": "8-square",
+    "css_class": "bi bi-8-square"
+  },
+  {
+    "name": "8-square-fill",
+    "css_class": "bi bi-8-square-fill"
+  },
+  {
+    "name": "9-circle",
+    "css_class": "bi bi-9-circle"
+  },
+  {
+    "name": "9-circle-fill",
+    "css_class": "bi bi-9-circle-fill"
+  },
+  {
+    "name": "9-square",
+    "css_class": "bi bi-9-square"
+  },
+  {
+    "name": "9-square-fill",
+    "css_class": "bi bi-9-square-fill"
+  },
+  {
+    "name": "activity",
+    "css_class": "bi bi-activity"
+  },
+  {
+    "name": "airplane",
+    "css_class": "bi bi-airplane"
+  },
+  {
+    "name": "airplane-engines",
+    "css_class": "bi bi-airplane-engines"
+  },
+  {
+    "name": "airplane-engines-fill",
+    "css_class": "bi bi-airplane-engines-fill"
+  },
+  {
+    "name": "airplane-fill",
+    "css_class": "bi bi-airplane-fill"
+  },
+  {
+    "name": "alarm",
+    "css_class": "bi bi-alarm"
+  },
+  {
+    "name": "alarm-fill",
+    "css_class": "bi bi-alarm-fill"
+  },
+  {
+    "name": "alexa",
+    "css_class": "bi bi-alexa"
+  },
+  {
+    "name": "align-bottom",
+    "css_class": "bi bi-align-bottom"
+  },
+  {
+    "name": "align-center",
+    "css_class": "bi bi-align-center"
+  },
+  {
+    "name": "align-end",
+    "css_class": "bi bi-align-end"
+  },
+  {
+    "name": "align-middle",
+    "css_class": "bi bi-align-middle"
+  },
+  {
+    "name": "align-start",
+    "css_class": "bi bi-align-start"
+  },
+  {
+    "name": "align-top",
+    "css_class": "bi bi-align-top"
+  },
+  {
+    "name": "alipay",
+    "css_class": "bi bi-alipay"
+  },
+  {
+    "name": "alphabet",
+    "css_class": "bi bi-alphabet"
+  },
+  {
+    "name": "alphabet-uppercase",
+    "css_class": "bi bi-alphabet-uppercase"
+  },
+  {
+    "name": "alt",
+    "css_class": "bi bi-alt"
+  },
+  {
+    "name": "amazon",
+    "css_class": "bi bi-amazon"
+  },
+  {
+    "name": "amd",
+    "css_class": "bi bi-amd"
+  },
+  {
+    "name": "android",
+    "css_class": "bi bi-android"
+  },
+  {
+    "name": "android2",
+    "css_class": "bi bi-android2"
+  },
+  {
+    "name": "anthropic",
+    "css_class": "bi bi-anthropic"
+  },
+  {
+    "name": "app",
+    "css_class": "bi bi-app"
+  },
+  {
+    "name": "app-indicator",
+    "css_class": "bi bi-app-indicator"
+  },
+  {
+    "name": "apple",
+    "css_class": "bi bi-apple"
+  },
+  {
+    "name": "apple-music",
+    "css_class": "bi bi-apple-music"
+  },
+  {
+    "name": "archive",
+    "css_class": "bi bi-archive"
+  },
+  {
+    "name": "archive-fill",
+    "css_class": "bi bi-archive-fill"
+  },
+  {
+    "name": "arrow-90deg-down",
+    "css_class": "bi bi-arrow-90deg-down"
+  },
+  {
+    "name": "arrow-90deg-left",
+    "css_class": "bi bi-arrow-90deg-left"
+  },
+  {
+    "name": "arrow-90deg-right",
+    "css_class": "bi bi-arrow-90deg-right"
+  },
+  {
+    "name": "arrow-90deg-up",
+    "css_class": "bi bi-arrow-90deg-up"
+  },
+  {
+    "name": "arrow-bar-down",
+    "css_class": "bi bi-arrow-bar-down"
+  },
+  {
+    "name": "arrow-bar-left",
+    "css_class": "bi bi-arrow-bar-left"
+  },
+  {
+    "name": "arrow-bar-right",
+    "css_class": "bi bi-arrow-bar-right"
+  },
+  {
+    "name": "arrow-bar-up",
+    "css_class": "bi bi-arrow-bar-up"
+  },
+  {
+    "name": "arrow-clockwise",
+    "css_class": "bi bi-arrow-clockwise"
+  },
+  {
+    "name": "arrow-counterclockwise",
+    "css_class": "bi bi-arrow-counterclockwise"
+  },
+  {
+    "name": "arrow-down",
+    "css_class": "bi bi-arrow-down"
+  },
+  {
+    "name": "arrow-down-circle",
+    "css_class": "bi bi-arrow-down-circle"
+  },
+  {
+    "name": "arrow-down-circle-fill",
+    "css_class": "bi bi-arrow-down-circle-fill"
+  },
+  {
+    "name": "arrow-down-left",
+    "css_class": "bi bi-arrow-down-left"
+  },
+  {
+    "name": "arrow-down-left-circle",
+    "css_class": "bi bi-arrow-down-left-circle"
+  },
+  {
+    "name": "arrow-down-left-circle-fill",
+    "css_class": "bi bi-arrow-down-left-circle-fill"
+  },
+  {
+    "name": "arrow-down-left-square",
+    "css_class": "bi bi-arrow-down-left-square"
+  },
+  {
+    "name": "arrow-down-left-square-fill",
+    "css_class": "bi bi-arrow-down-left-square-fill"
+  },
+  {
+    "name": "arrow-down-right",
+    "css_class": "bi bi-arrow-down-right"
+  },
+  {
+    "name": "arrow-down-right-circle",
+    "css_class": "bi bi-arrow-down-right-circle"
+  },
+  {
+    "name": "arrow-down-right-circle-fill",
+    "css_class": "bi bi-arrow-down-right-circle-fill"
+  },
+  {
+    "name": "arrow-down-right-square",
+    "css_class": "bi bi-arrow-down-right-square"
+  },
+  {
+    "name": "arrow-down-right-square-fill",
+    "css_class": "bi bi-arrow-down-right-square-fill"
+  },
+  {
+    "name": "arrow-down-short",
+    "css_class": "bi bi-arrow-down-short"
+  },
+  {
+    "name": "arrow-down-square",
+    "css_class": "bi bi-arrow-down-square"
+  },
+  {
+    "name": "arrow-down-square-fill",
+    "css_class": "bi bi-arrow-down-square-fill"
+  },
+  {
+    "name": "arrow-down-up",
+    "css_class": "bi bi-arrow-down-up"
+  },
+  {
+    "name": "arrow-left",
+    "css_class": "bi bi-arrow-left"
+  },
+  {
+    "name": "arrow-left-circle",
+    "css_class": "bi bi-arrow-left-circle"
+  },
+  {
+    "name": "arrow-left-circle-fill",
+    "css_class": "bi bi-arrow-left-circle-fill"
+  },
+  {
+    "name": "arrow-left-right",
+    "css_class": "bi bi-arrow-left-right"
+  },
+  {
+    "name": "arrow-left-short",
+    "css_class": "bi bi-arrow-left-short"
+  },
+  {
+    "name": "arrow-left-square",
+    "css_class": "bi bi-arrow-left-square"
+  },
+  {
+    "name": "arrow-left-square-fill",
+    "css_class": "bi bi-arrow-left-square-fill"
+  },
+  {
+    "name": "arrow-repeat",
+    "css_class": "bi bi-arrow-repeat"
+  },
+  {
+    "name": "arrow-return-left",
+    "css_class": "bi bi-arrow-return-left"
+  },
+  {
+    "name": "arrow-return-right",
+    "css_class": "bi bi-arrow-return-right"
+  },
+  {
+    "name": "arrow-right",
+    "css_class": "bi bi-arrow-right"
+  },
+  {
+    "name": "arrow-right-circle",
+    "css_class": "bi bi-arrow-right-circle"
+  },
+  {
+    "name": "arrow-right-circle-fill",
+    "css_class": "bi bi-arrow-right-circle-fill"
+  },
+  {
+    "name": "arrow-right-short",
+    "css_class": "bi bi-arrow-right-short"
+  },
+  {
+    "name": "arrow-right-square",
+    "css_class": "bi bi-arrow-right-square"
+  },
+  {
+    "name": "arrow-right-square-fill",
+    "css_class": "bi bi-arrow-right-square-fill"
+  },
+  {
+    "name": "arrow-through-heart",
+    "css_class": "bi bi-arrow-through-heart"
+  },
+  {
+    "name": "arrow-through-heart-fill",
+    "css_class": "bi bi-arrow-through-heart-fill"
+  },
+  {
+    "name": "arrow-up",
+    "css_class": "bi bi-arrow-up"
+  },
+  {
+    "name": "arrow-up-circle",
+    "css_class": "bi bi-arrow-up-circle"
+  },
+  {
+    "name": "arrow-up-circle-fill",
+    "css_class": "bi bi-arrow-up-circle-fill"
+  },
+  {
+    "name": "arrow-up-left",
+    "css_class": "bi bi-arrow-up-left"
+  },
+  {
+    "name": "arrow-up-left-circle",
+    "css_class": "bi bi-arrow-up-left-circle"
+  },
+  {
+    "name": "arrow-up-left-circle-fill",
+    "css_class": "bi bi-arrow-up-left-circle-fill"
+  },
+  {
+    "name": "arrow-up-left-square",
+    "css_class": "bi bi-arrow-up-left-square"
+  },
+  {
+    "name": "arrow-up-left-square-fill",
+    "css_class": "bi bi-arrow-up-left-square-fill"
+  },
+  {
+    "name": "arrow-up-right",
+    "css_class": "bi bi-arrow-up-right"
+  },
+  {
+    "name": "arrow-up-right-circle",
+    "css_class": "bi bi-arrow-up-right-circle"
+  },
+  {
+    "name": "arrow-up-right-circle-fill",
+    "css_class": "bi bi-arrow-up-right-circle-fill"
+  },
+  {
+    "name": "arrow-up-right-square",
+    "css_class": "bi bi-arrow-up-right-square"
+  },
+  {
+    "name": "arrow-up-right-square-fill",
+    "css_class": "bi bi-arrow-up-right-square-fill"
+  },
+  {
+    "name": "arrow-up-short",
+    "css_class": "bi bi-arrow-up-short"
+  },
+  {
+    "name": "arrow-up-square",
+    "css_class": "bi bi-arrow-up-square"
+  },
+  {
+    "name": "arrow-up-square-fill",
+    "css_class": "bi bi-arrow-up-square-fill"
+  },
+  {
+    "name": "arrows",
+    "css_class": "bi bi-arrows"
+  },
+  {
+    "name": "arrows-angle-contract",
+    "css_class": "bi bi-arrows-angle-contract"
+  },
+  {
+    "name": "arrows-angle-expand",
+    "css_class": "bi bi-arrows-angle-expand"
+  },
+  {
+    "name": "arrows-collapse",
+    "css_class": "bi bi-arrows-collapse"
+  },
+  {
+    "name": "arrows-collapse-vertical",
+    "css_class": "bi bi-arrows-collapse-vertical"
+  },
+  {
+    "name": "arrows-expand",
+    "css_class": "bi bi-arrows-expand"
+  },
+  {
+    "name": "arrows-expand-vertical",
+    "css_class": "bi bi-arrows-expand-vertical"
+  },
+  {
+    "name": "arrows-fullscreen",
+    "css_class": "bi bi-arrows-fullscreen"
+  },
+  {
+    "name": "arrows-move",
+    "css_class": "bi bi-arrows-move"
+  },
+  {
+    "name": "arrows-vertical",
+    "css_class": "bi bi-arrows-vertical"
+  },
+  {
+    "name": "aspect-ratio",
+    "css_class": "bi bi-aspect-ratio"
+  },
+  {
+    "name": "aspect-ratio-fill",
+    "css_class": "bi bi-aspect-ratio-fill"
+  },
+  {
+    "name": "asterisk",
+    "css_class": "bi bi-asterisk"
+  },
+  {
+    "name": "at",
+    "css_class": "bi bi-at"
+  },
+  {
+    "name": "award",
+    "css_class": "bi bi-award"
+  },
+  {
+    "name": "award-fill",
+    "css_class": "bi bi-award-fill"
+  },
+  {
+    "name": "back",
+    "css_class": "bi bi-back"
+  },
+  {
+    "name": "backpack",
+    "css_class": "bi bi-backpack"
+  },
+  {
+    "name": "backpack-fill",
+    "css_class": "bi bi-backpack-fill"
+  },
+  {
+    "name": "backpack2",
+    "css_class": "bi bi-backpack2"
+  },
+  {
+    "name": "backpack2-fill",
+    "css_class": "bi bi-backpack2-fill"
+  },
+  {
+    "name": "backpack3",
+    "css_class": "bi bi-backpack3"
+  },
+  {
+    "name": "backpack3-fill",
+    "css_class": "bi bi-backpack3-fill"
+  },
+  {
+    "name": "backpack4",
+    "css_class": "bi bi-backpack4"
+  },
+  {
+    "name": "backpack4-fill",
+    "css_class": "bi bi-backpack4-fill"
+  },
+  {
+    "name": "backspace",
+    "css_class": "bi bi-backspace"
+  },
+  {
+    "name": "backspace-fill",
+    "css_class": "bi bi-backspace-fill"
+  },
+  {
+    "name": "backspace-reverse",
+    "css_class": "bi bi-backspace-reverse"
+  },
+  {
+    "name": "backspace-reverse-fill",
+    "css_class": "bi bi-backspace-reverse-fill"
+  },
+  {
+    "name": "badge-3d",
+    "css_class": "bi bi-badge-3d"
+  },
+  {
+    "name": "badge-3d-fill",
+    "css_class": "bi bi-badge-3d-fill"
+  },
+  {
+    "name": "badge-4k",
+    "css_class": "bi bi-badge-4k"
+  },
+  {
+    "name": "badge-4k-fill",
+    "css_class": "bi bi-badge-4k-fill"
+  },
+  {
+    "name": "badge-8k",
+    "css_class": "bi bi-badge-8k"
+  },
+  {
+    "name": "badge-8k-fill",
+    "css_class": "bi bi-badge-8k-fill"
+  },
+  {
+    "name": "badge-ad",
+    "css_class": "bi bi-badge-ad"
+  },
+  {
+    "name": "badge-ad-fill",
+    "css_class": "bi bi-badge-ad-fill"
+  },
+  {
+    "name": "badge-ar",
+    "css_class": "bi bi-badge-ar"
+  },
+  {
+    "name": "badge-ar-fill",
+    "css_class": "bi bi-badge-ar-fill"
+  },
+  {
+    "name": "badge-cc",
+    "css_class": "bi bi-badge-cc"
+  },
+  {
+    "name": "badge-cc-fill",
+    "css_class": "bi bi-badge-cc-fill"
+  },
+  {
+    "name": "badge-hd",
+    "css_class": "bi bi-badge-hd"
+  },
+  {
+    "name": "badge-hd-fill",
+    "css_class": "bi bi-badge-hd-fill"
+  },
+  {
+    "name": "badge-sd",
+    "css_class": "bi bi-badge-sd"
+  },
+  {
+    "name": "badge-sd-fill",
+    "css_class": "bi bi-badge-sd-fill"
+  },
+  {
+    "name": "badge-tm",
+    "css_class": "bi bi-badge-tm"
+  },
+  {
+    "name": "badge-tm-fill",
+    "css_class": "bi bi-badge-tm-fill"
+  },
+  {
+    "name": "badge-vo",
+    "css_class": "bi bi-badge-vo"
+  },
+  {
+    "name": "badge-vo-fill",
+    "css_class": "bi bi-badge-vo-fill"
+  },
+  {
+    "name": "badge-vr",
+    "css_class": "bi bi-badge-vr"
+  },
+  {
+    "name": "badge-vr-fill",
+    "css_class": "bi bi-badge-vr-fill"
+  },
+  {
+    "name": "badge-wc",
+    "css_class": "bi bi-badge-wc"
+  },
+  {
+    "name": "badge-wc-fill",
+    "css_class": "bi bi-badge-wc-fill"
+  },
+  {
+    "name": "bag",
+    "css_class": "bi bi-bag"
+  },
+  {
+    "name": "bag-check",
+    "css_class": "bi bi-bag-check"
+  },
+  {
+    "name": "bag-check-fill",
+    "css_class": "bi bi-bag-check-fill"
+  },
+  {
+    "name": "bag-dash",
+    "css_class": "bi bi-bag-dash"
+  },
+  {
+    "name": "bag-dash-fill",
+    "css_class": "bi bi-bag-dash-fill"
+  },
+  {
+    "name": "bag-fill",
+    "css_class": "bi bi-bag-fill"
+  },
+  {
+    "name": "bag-heart",
+    "css_class": "bi bi-bag-heart"
+  },
+  {
+    "name": "bag-heart-fill",
+    "css_class": "bi bi-bag-heart-fill"
+  },
+  {
+    "name": "bag-plus",
+    "css_class": "bi bi-bag-plus"
+  },
+  {
+    "name": "bag-plus-fill",
+    "css_class": "bi bi-bag-plus-fill"
+  },
+  {
+    "name": "bag-x",
+    "css_class": "bi bi-bag-x"
+  },
+  {
+    "name": "bag-x-fill",
+    "css_class": "bi bi-bag-x-fill"
+  },
+  {
+    "name": "balloon",
+    "css_class": "bi bi-balloon"
+  },
+  {
+    "name": "balloon-fill",
+    "css_class": "bi bi-balloon-fill"
+  },
+  {
+    "name": "balloon-heart",
+    "css_class": "bi bi-balloon-heart"
+  },
+  {
+    "name": "balloon-heart-fill",
+    "css_class": "bi bi-balloon-heart-fill"
+  },
+  {
+    "name": "ban",
+    "css_class": "bi bi-ban"
+  },
+  {
+    "name": "ban-fill",
+    "css_class": "bi bi-ban-fill"
+  },
+  {
+    "name": "bandaid",
+    "css_class": "bi bi-bandaid"
+  },
+  {
+    "name": "bandaid-fill",
+    "css_class": "bi bi-bandaid-fill"
+  },
+  {
+    "name": "bank",
+    "css_class": "bi bi-bank"
+  },
+  {
+    "name": "bank2",
+    "css_class": "bi bi-bank2"
+  },
+  {
+    "name": "bar-chart",
+    "css_class": "bi bi-bar-chart"
+  },
+  {
+    "name": "bar-chart-fill",
+    "css_class": "bi bi-bar-chart-fill"
+  },
+  {
+    "name": "bar-chart-line",
+    "css_class": "bi bi-bar-chart-line"
+  },
+  {
+    "name": "bar-chart-line-fill",
+    "css_class": "bi bi-bar-chart-line-fill"
+  },
+  {
+    "name": "bar-chart-steps",
+    "css_class": "bi bi-bar-chart-steps"
+  },
+  {
+    "name": "basket",
+    "css_class": "bi bi-basket"
+  },
+  {
+    "name": "basket-fill",
+    "css_class": "bi bi-basket-fill"
+  },
+  {
+    "name": "basket2",
+    "css_class": "bi bi-basket2"
+  },
+  {
+    "name": "basket2-fill",
+    "css_class": "bi bi-basket2-fill"
+  },
+  {
+    "name": "basket3",
+    "css_class": "bi bi-basket3"
+  },
+  {
+    "name": "basket3-fill",
+    "css_class": "bi bi-basket3-fill"
+  },
+  {
+    "name": "battery",
+    "css_class": "bi bi-battery"
+  },
+  {
+    "name": "battery-charging",
+    "css_class": "bi bi-battery-charging"
+  },
+  {
+    "name": "battery-full",
+    "css_class": "bi bi-battery-full"
+  },
+  {
+    "name": "battery-half",
+    "css_class": "bi bi-battery-half"
+  },
+  {
+    "name": "battery-low",
+    "css_class": "bi bi-battery-low"
+  },
+  {
+    "name": "beaker",
+    "css_class": "bi bi-beaker"
+  },
+  {
+    "name": "beaker-fill",
+    "css_class": "bi bi-beaker-fill"
+  },
+  {
+    "name": "behance",
+    "css_class": "bi bi-behance"
+  },
+  {
+    "name": "bell",
+    "css_class": "bi bi-bell"
+  },
+  {
+    "name": "bell-fill",
+    "css_class": "bi bi-bell-fill"
+  },
+  {
+    "name": "bell-slash",
+    "css_class": "bi bi-bell-slash"
+  },
+  {
+    "name": "bell-slash-fill",
+    "css_class": "bi bi-bell-slash-fill"
+  },
+  {
+    "name": "bezier",
+    "css_class": "bi bi-bezier"
+  },
+  {
+    "name": "bezier2",
+    "css_class": "bi bi-bezier2"
+  },
+  {
+    "name": "bicycle",
+    "css_class": "bi bi-bicycle"
+  },
+  {
+    "name": "bing",
+    "css_class": "bi bi-bing"
+  },
+  {
+    "name": "binoculars",
+    "css_class": "bi bi-binoculars"
+  },
+  {
+    "name": "binoculars-fill",
+    "css_class": "bi bi-binoculars-fill"
+  },
+  {
+    "name": "blockquote-left",
+    "css_class": "bi bi-blockquote-left"
+  },
+  {
+    "name": "blockquote-right",
+    "css_class": "bi bi-blockquote-right"
+  },
+  {
+    "name": "bluesky",
+    "css_class": "bi bi-bluesky"
+  },
+  {
+    "name": "bluetooth",
+    "css_class": "bi bi-bluetooth"
+  },
+  {
+    "name": "body-text",
+    "css_class": "bi bi-body-text"
+  },
+  {
+    "name": "book",
+    "css_class": "bi bi-book"
+  },
+  {
+    "name": "book-fill",
+    "css_class": "bi bi-book-fill"
+  },
+  {
+    "name": "book-half",
+    "css_class": "bi bi-book-half"
+  },
+  {
+    "name": "bookmark",
+    "css_class": "bi bi-bookmark"
+  },
+  {
+    "name": "bookmark-check",
+    "css_class": "bi bi-bookmark-check"
+  },
+  {
+    "name": "bookmark-check-fill",
+    "css_class": "bi bi-bookmark-check-fill"
+  },
+  {
+    "name": "bookmark-dash",
+    "css_class": "bi bi-bookmark-dash"
+  },
+  {
+    "name": "bookmark-dash-fill",
+    "css_class": "bi bi-bookmark-dash-fill"
+  },
+  {
+    "name": "bookmark-fill",
+    "css_class": "bi bi-bookmark-fill"
+  },
+  {
+    "name": "bookmark-heart",
+    "css_class": "bi bi-bookmark-heart"
+  },
+  {
+    "name": "bookmark-heart-fill",
+    "css_class": "bi bi-bookmark-heart-fill"
+  },
+  {
+    "name": "bookmark-plus",
+    "css_class": "bi bi-bookmark-plus"
+  },
+  {
+    "name": "bookmark-plus-fill",
+    "css_class": "bi bi-bookmark-plus-fill"
+  },
+  {
+    "name": "bookmark-star",
+    "css_class": "bi bi-bookmark-star"
+  },
+  {
+    "name": "bookmark-star-fill",
+    "css_class": "bi bi-bookmark-star-fill"
+  },
+  {
+    "name": "bookmark-x",
+    "css_class": "bi bi-bookmark-x"
+  },
+  {
+    "name": "bookmark-x-fill",
+    "css_class": "bi bi-bookmark-x-fill"
+  },
+  {
+    "name": "bookmarks",
+    "css_class": "bi bi-bookmarks"
+  },
+  {
+    "name": "bookmarks-fill",
+    "css_class": "bi bi-bookmarks-fill"
+  },
+  {
+    "name": "bookshelf",
+    "css_class": "bi bi-bookshelf"
+  },
+  {
+    "name": "boombox",
+    "css_class": "bi bi-boombox"
+  },
+  {
+    "name": "boombox-fill",
+    "css_class": "bi bi-boombox-fill"
+  },
+  {
+    "name": "bootstrap",
+    "css_class": "bi bi-bootstrap"
+  },
+  {
+    "name": "bootstrap-fill",
+    "css_class": "bi bi-bootstrap-fill"
+  },
+  {
+    "name": "bootstrap-reboot",
+    "css_class": "bi bi-bootstrap-reboot"
+  },
+  {
+    "name": "border",
+    "css_class": "bi bi-border"
+  },
+  {
+    "name": "border-all",
+    "css_class": "bi bi-border-all"
+  },
+  {
+    "name": "border-bottom",
+    "css_class": "bi bi-border-bottom"
+  },
+  {
+    "name": "border-center",
+    "css_class": "bi bi-border-center"
+  },
+  {
+    "name": "border-inner",
+    "css_class": "bi bi-border-inner"
+  },
+  {
+    "name": "border-left",
+    "css_class": "bi bi-border-left"
+  },
+  {
+    "name": "border-middle",
+    "css_class": "bi bi-border-middle"
+  },
+  {
+    "name": "border-outer",
+    "css_class": "bi bi-border-outer"
+  },
+  {
+    "name": "border-right",
+    "css_class": "bi bi-border-right"
+  },
+  {
+    "name": "border-style",
+    "css_class": "bi bi-border-style"
+  },
+  {
+    "name": "border-top",
+    "css_class": "bi bi-border-top"
+  },
+  {
+    "name": "border-width",
+    "css_class": "bi bi-border-width"
+  },
+  {
+    "name": "bounding-box",
+    "css_class": "bi bi-bounding-box"
+  },
+  {
+    "name": "bounding-box-circles",
+    "css_class": "bi bi-bounding-box-circles"
+  },
+  {
+    "name": "box",
+    "css_class": "bi bi-box"
+  },
+  {
+    "name": "box-arrow-down",
+    "css_class": "bi bi-box-arrow-down"
+  },
+  {
+    "name": "box-arrow-down-left",
+    "css_class": "bi bi-box-arrow-down-left"
+  },
+  {
+    "name": "box-arrow-down-right",
+    "css_class": "bi bi-box-arrow-down-right"
+  },
+  {
+    "name": "box-arrow-in-down",
+    "css_class": "bi bi-box-arrow-in-down"
+  },
+  {
+    "name": "box-arrow-in-down-left",
+    "css_class": "bi bi-box-arrow-in-down-left"
+  },
+  {
+    "name": "box-arrow-in-down-right",
+    "css_class": "bi bi-box-arrow-in-down-right"
+  },
+  {
+    "name": "box-arrow-in-left",
+    "css_class": "bi bi-box-arrow-in-left"
+  },
+  {
+    "name": "box-arrow-in-right",
+    "css_class": "bi bi-box-arrow-in-right"
+  },
+  {
+    "name": "box-arrow-in-up",
+    "css_class": "bi bi-box-arrow-in-up"
+  },
+  {
+    "name": "box-arrow-in-up-left",
+    "css_class": "bi bi-box-arrow-in-up-left"
+  },
+  {
+    "name": "box-arrow-in-up-right",
+    "css_class": "bi bi-box-arrow-in-up-right"
+  },
+  {
+    "name": "box-arrow-left",
+    "css_class": "bi bi-box-arrow-left"
+  },
+  {
+    "name": "box-arrow-right",
+    "css_class": "bi bi-box-arrow-right"
+  },
+  {
+    "name": "box-arrow-up",
+    "css_class": "bi bi-box-arrow-up"
+  },
+  {
+    "name": "box-arrow-up-left",
+    "css_class": "bi bi-box-arrow-up-left"
+  },
+  {
+    "name": "box-arrow-up-right",
+    "css_class": "bi bi-box-arrow-up-right"
+  },
+  {
+    "name": "box-fill",
+    "css_class": "bi bi-box-fill"
+  },
+  {
+    "name": "box-seam",
+    "css_class": "bi bi-box-seam"
+  },
+  {
+    "name": "box-seam-fill",
+    "css_class": "bi bi-box-seam-fill"
+  },
+  {
+    "name": "box2",
+    "css_class": "bi bi-box2"
+  },
+  {
+    "name": "box2-fill",
+    "css_class": "bi bi-box2-fill"
+  },
+  {
+    "name": "box2-heart",
+    "css_class": "bi bi-box2-heart"
+  },
+  {
+    "name": "box2-heart-fill",
+    "css_class": "bi bi-box2-heart-fill"
+  },
+  {
+    "name": "boxes",
+    "css_class": "bi bi-boxes"
+  },
+  {
+    "name": "braces",
+    "css_class": "bi bi-braces"
+  },
+  {
+    "name": "braces-asterisk",
+    "css_class": "bi bi-braces-asterisk"
+  },
+  {
+    "name": "bricks",
+    "css_class": "bi bi-bricks"
+  },
+  {
+    "name": "briefcase",
+    "css_class": "bi bi-briefcase"
+  },
+  {
+    "name": "briefcase-fill",
+    "css_class": "bi bi-briefcase-fill"
+  },
+  {
+    "name": "brightness-alt-high",
+    "css_class": "bi bi-brightness-alt-high"
+  },
+  {
+    "name": "brightness-alt-high-fill",
+    "css_class": "bi bi-brightness-alt-high-fill"
+  },
+  {
+    "name": "brightness-alt-low",
+    "css_class": "bi bi-brightness-alt-low"
+  },
+  {
+    "name": "brightness-alt-low-fill",
+    "css_class": "bi bi-brightness-alt-low-fill"
+  },
+  {
+    "name": "brightness-high",
+    "css_class": "bi bi-brightness-high"
+  },
+  {
+    "name": "brightness-high-fill",
+    "css_class": "bi bi-brightness-high-fill"
+  },
+  {
+    "name": "brightness-low",
+    "css_class": "bi bi-brightness-low"
+  },
+  {
+    "name": "brightness-low-fill",
+    "css_class": "bi bi-brightness-low-fill"
+  },
+  {
+    "name": "brilliance",
+    "css_class": "bi bi-brilliance"
+  },
+  {
+    "name": "broadcast",
+    "css_class": "bi bi-broadcast"
+  },
+  {
+    "name": "broadcast-pin",
+    "css_class": "bi bi-broadcast-pin"
+  },
+  {
+    "name": "browser-chrome",
+    "css_class": "bi bi-browser-chrome"
+  },
+  {
+    "name": "browser-edge",
+    "css_class": "bi bi-browser-edge"
+  },
+  {
+    "name": "browser-firefox",
+    "css_class": "bi bi-browser-firefox"
+  },
+  {
+    "name": "browser-safari",
+    "css_class": "bi bi-browser-safari"
+  },
+  {
+    "name": "brush",
+    "css_class": "bi bi-brush"
+  },
+  {
+    "name": "brush-fill",
+    "css_class": "bi bi-brush-fill"
+  },
+  {
+    "name": "bucket",
+    "css_class": "bi bi-bucket"
+  },
+  {
+    "name": "bucket-fill",
+    "css_class": "bi bi-bucket-fill"
+  },
+  {
+    "name": "bug",
+    "css_class": "bi bi-bug"
+  },
+  {
+    "name": "bug-fill",
+    "css_class": "bi bi-bug-fill"
+  },
+  {
+    "name": "building",
+    "css_class": "bi bi-building"
+  },
+  {
+    "name": "building-add",
+    "css_class": "bi bi-building-add"
+  },
+  {
+    "name": "building-check",
+    "css_class": "bi bi-building-check"
+  },
+  {
+    "name": "building-dash",
+    "css_class": "bi bi-building-dash"
+  },
+  {
+    "name": "building-down",
+    "css_class": "bi bi-building-down"
+  },
+  {
+    "name": "building-exclamation",
+    "css_class": "bi bi-building-exclamation"
+  },
+  {
+    "name": "building-fill",
+    "css_class": "bi bi-building-fill"
+  },
+  {
+    "name": "building-fill-add",
+    "css_class": "bi bi-building-fill-add"
+  },
+  {
+    "name": "building-fill-check",
+    "css_class": "bi bi-building-fill-check"
+  },
+  {
+    "name": "building-fill-dash",
+    "css_class": "bi bi-building-fill-dash"
+  },
+  {
+    "name": "building-fill-down",
+    "css_class": "bi bi-building-fill-down"
+  },
+  {
+    "name": "building-fill-exclamation",
+    "css_class": "bi bi-building-fill-exclamation"
+  },
+  {
+    "name": "building-fill-gear",
+    "css_class": "bi bi-building-fill-gear"
+  },
+  {
+    "name": "building-fill-lock",
+    "css_class": "bi bi-building-fill-lock"
+  },
+  {
+    "name": "building-fill-slash",
+    "css_class": "bi bi-building-fill-slash"
+  },
+  {
+    "name": "building-fill-up",
+    "css_class": "bi bi-building-fill-up"
+  },
+  {
+    "name": "building-fill-x",
+    "css_class": "bi bi-building-fill-x"
+  },
+  {
+    "name": "building-gear",
+    "css_class": "bi bi-building-gear"
+  },
+  {
+    "name": "building-lock",
+    "css_class": "bi bi-building-lock"
+  },
+  {
+    "name": "building-slash",
+    "css_class": "bi bi-building-slash"
+  },
+  {
+    "name": "building-up",
+    "css_class": "bi bi-building-up"
+  },
+  {
+    "name": "building-x",
+    "css_class": "bi bi-building-x"
+  },
+  {
+    "name": "buildings",
+    "css_class": "bi bi-buildings"
+  },
+  {
+    "name": "buildings-fill",
+    "css_class": "bi bi-buildings-fill"
+  },
+  {
+    "name": "bullseye",
+    "css_class": "bi bi-bullseye"
+  },
+  {
+    "name": "bus-front",
+    "css_class": "bi bi-bus-front"
+  },
+  {
+    "name": "bus-front-fill",
+    "css_class": "bi bi-bus-front-fill"
+  },
+  {
+    "name": "c-circle",
+    "css_class": "bi bi-c-circle"
+  },
+  {
+    "name": "c-circle-fill",
+    "css_class": "bi bi-c-circle-fill"
+  },
+  {
+    "name": "c-square",
+    "css_class": "bi bi-c-square"
+  },
+  {
+    "name": "c-square-fill",
+    "css_class": "bi bi-c-square-fill"
+  },
+  {
+    "name": "cake",
+    "css_class": "bi bi-cake"
+  },
+  {
+    "name": "cake-fill",
+    "css_class": "bi bi-cake-fill"
+  },
+  {
+    "name": "cake2",
+    "css_class": "bi bi-cake2"
+  },
+  {
+    "name": "cake2-fill",
+    "css_class": "bi bi-cake2-fill"
+  },
+  {
+    "name": "calculator",
+    "css_class": "bi bi-calculator"
+  },
+  {
+    "name": "calculator-fill",
+    "css_class": "bi bi-calculator-fill"
+  },
+  {
+    "name": "calendar",
+    "css_class": "bi bi-calendar"
+  },
+  {
+    "name": "calendar-check",
+    "css_class": "bi bi-calendar-check"
+  },
+  {
+    "name": "calendar-check-fill",
+    "css_class": "bi bi-calendar-check-fill"
+  },
+  {
+    "name": "calendar-date",
+    "css_class": "bi bi-calendar-date"
+  },
+  {
+    "name": "calendar-date-fill",
+    "css_class": "bi bi-calendar-date-fill"
+  },
+  {
+    "name": "calendar-day",
+    "css_class": "bi bi-calendar-day"
+  },
+  {
+    "name": "calendar-day-fill",
+    "css_class": "bi bi-calendar-day-fill"
+  },
+  {
+    "name": "calendar-event",
+    "css_class": "bi bi-calendar-event"
+  },
+  {
+    "name": "calendar-event-fill",
+    "css_class": "bi bi-calendar-event-fill"
+  },
+  {
+    "name": "calendar-fill",
+    "css_class": "bi bi-calendar-fill"
+  },
+  {
+    "name": "calendar-heart",
+    "css_class": "bi bi-calendar-heart"
+  },
+  {
+    "name": "calendar-heart-fill",
+    "css_class": "bi bi-calendar-heart-fill"
+  },
+  {
+    "name": "calendar-minus",
+    "css_class": "bi bi-calendar-minus"
+  },
+  {
+    "name": "calendar-minus-fill",
+    "css_class": "bi bi-calendar-minus-fill"
+  },
+  {
+    "name": "calendar-month",
+    "css_class": "bi bi-calendar-month"
+  },
+  {
+    "name": "calendar-month-fill",
+    "css_class": "bi bi-calendar-month-fill"
+  },
+  {
+    "name": "calendar-plus",
+    "css_class": "bi bi-calendar-plus"
+  },
+  {
+    "name": "calendar-plus-fill",
+    "css_class": "bi bi-calendar-plus-fill"
+  },
+  {
+    "name": "calendar-range",
+    "css_class": "bi bi-calendar-range"
+  },
+  {
+    "name": "calendar-range-fill",
+    "css_class": "bi bi-calendar-range-fill"
+  },
+  {
+    "name": "calendar-week",
+    "css_class": "bi bi-calendar-week"
+  },
+  {
+    "name": "calendar-week-fill",
+    "css_class": "bi bi-calendar-week-fill"
+  },
+  {
+    "name": "calendar-x",
+    "css_class": "bi bi-calendar-x"
+  },
+  {
+    "name": "calendar-x-fill",
+    "css_class": "bi bi-calendar-x-fill"
+  },
+  {
+    "name": "calendar2",
+    "css_class": "bi bi-calendar2"
+  },
+  {
+    "name": "calendar2-check",
+    "css_class": "bi bi-calendar2-check"
+  },
+  {
+    "name": "calendar2-check-fill",
+    "css_class": "bi bi-calendar2-check-fill"
+  },
+  {
+    "name": "calendar2-date",
+    "css_class": "bi bi-calendar2-date"
+  },
+  {
+    "name": "calendar2-date-fill",
+    "css_class": "bi bi-calendar2-date-fill"
+  },
+  {
+    "name": "calendar2-day",
+    "css_class": "bi bi-calendar2-day"
+  },
+  {
+    "name": "calendar2-day-fill",
+    "css_class": "bi bi-calendar2-day-fill"
+  },
+  {
+    "name": "calendar2-event",
+    "css_class": "bi bi-calendar2-event"
+  },
+  {
+    "name": "calendar2-event-fill",
+    "css_class": "bi bi-calendar2-event-fill"
+  },
+  {
+    "name": "calendar2-fill",
+    "css_class": "bi bi-calendar2-fill"
+  },
+  {
+    "name": "calendar2-heart",
+    "css_class": "bi bi-calendar2-heart"
+  },
+  {
+    "name": "calendar2-heart-fill",
+    "css_class": "bi bi-calendar2-heart-fill"
+  },
+  {
+    "name": "calendar2-minus",
+    "css_class": "bi bi-calendar2-minus"
+  },
+  {
+    "name": "calendar2-minus-fill",
+    "css_class": "bi bi-calendar2-minus-fill"
+  },
+  {
+    "name": "calendar2-month",
+    "css_class": "bi bi-calendar2-month"
+  },
+  {
+    "name": "calendar2-month-fill",
+    "css_class": "bi bi-calendar2-month-fill"
+  },
+  {
+    "name": "calendar2-plus",
+    "css_class": "bi bi-calendar2-plus"
+  },
+  {
+    "name": "calendar2-plus-fill",
+    "css_class": "bi bi-calendar2-plus-fill"
+  },
+  {
+    "name": "calendar2-range",
+    "css_class": "bi bi-calendar2-range"
+  },
+  {
+    "name": "calendar2-range-fill",
+    "css_class": "bi bi-calendar2-range-fill"
+  },
+  {
+    "name": "calendar2-week",
+    "css_class": "bi bi-calendar2-week"
+  },
+  {
+    "name": "calendar2-week-fill",
+    "css_class": "bi bi-calendar2-week-fill"
+  },
+  {
+    "name": "calendar2-x",
+    "css_class": "bi bi-calendar2-x"
+  },
+  {
+    "name": "calendar2-x-fill",
+    "css_class": "bi bi-calendar2-x-fill"
+  },
+  {
+    "name": "calendar3",
+    "css_class": "bi bi-calendar3"
+  },
+  {
+    "name": "calendar3-event",
+    "css_class": "bi bi-calendar3-event"
+  },
+  {
+    "name": "calendar3-event-fill",
+    "css_class": "bi bi-calendar3-event-fill"
+  },
+  {
+    "name": "calendar3-fill",
+    "css_class": "bi bi-calendar3-fill"
+  },
+  {
+    "name": "calendar3-range",
+    "css_class": "bi bi-calendar3-range"
+  },
+  {
+    "name": "calendar3-range-fill",
+    "css_class": "bi bi-calendar3-range-fill"
+  },
+  {
+    "name": "calendar3-week",
+    "css_class": "bi bi-calendar3-week"
+  },
+  {
+    "name": "calendar3-week-fill",
+    "css_class": "bi bi-calendar3-week-fill"
+  },
+  {
+    "name": "calendar4",
+    "css_class": "bi bi-calendar4"
+  },
+  {
+    "name": "calendar4-event",
+    "css_class": "bi bi-calendar4-event"
+  },
+  {
+    "name": "calendar4-range",
+    "css_class": "bi bi-calendar4-range"
+  },
+  {
+    "name": "calendar4-week",
+    "css_class": "bi bi-calendar4-week"
+  },
+  {
+    "name": "camera",
+    "css_class": "bi bi-camera"
+  },
+  {
+    "name": "camera-fill",
+    "css_class": "bi bi-camera-fill"
+  },
+  {
+    "name": "camera-reels",
+    "css_class": "bi bi-camera-reels"
+  },
+  {
+    "name": "camera-reels-fill",
+    "css_class": "bi bi-camera-reels-fill"
+  },
+  {
+    "name": "camera-video",
+    "css_class": "bi bi-camera-video"
+  },
+  {
+    "name": "camera-video-fill",
+    "css_class": "bi bi-camera-video-fill"
+  },
+  {
+    "name": "camera-video-off",
+    "css_class": "bi bi-camera-video-off"
+  },
+  {
+    "name": "camera-video-off-fill",
+    "css_class": "bi bi-camera-video-off-fill"
+  },
+  {
+    "name": "camera2",
+    "css_class": "bi bi-camera2"
+  },
+  {
+    "name": "capslock",
+    "css_class": "bi bi-capslock"
+  },
+  {
+    "name": "capslock-fill",
+    "css_class": "bi bi-capslock-fill"
+  },
+  {
+    "name": "capsule",
+    "css_class": "bi bi-capsule"
+  },
+  {
+    "name": "capsule-pill",
+    "css_class": "bi bi-capsule-pill"
+  },
+  {
+    "name": "car-front",
+    "css_class": "bi bi-car-front"
+  },
+  {
+    "name": "car-front-fill",
+    "css_class": "bi bi-car-front-fill"
+  },
+  {
+    "name": "card-checklist",
+    "css_class": "bi bi-card-checklist"
+  },
+  {
+    "name": "card-heading",
+    "css_class": "bi bi-card-heading"
+  },
+  {
+    "name": "card-image",
+    "css_class": "bi bi-card-image"
+  },
+  {
+    "name": "card-list",
+    "css_class": "bi bi-card-list"
+  },
+  {
+    "name": "card-text",
+    "css_class": "bi bi-card-text"
+  },
+  {
+    "name": "caret-down",
+    "css_class": "bi bi-caret-down"
+  },
+  {
+    "name": "caret-down-fill",
+    "css_class": "bi bi-caret-down-fill"
+  },
+  {
+    "name": "caret-down-square",
+    "css_class": "bi bi-caret-down-square"
+  },
+  {
+    "name": "caret-down-square-fill",
+    "css_class": "bi bi-caret-down-square-fill"
+  },
+  {
+    "name": "caret-left",
+    "css_class": "bi bi-caret-left"
+  },
+  {
+    "name": "caret-left-fill",
+    "css_class": "bi bi-caret-left-fill"
+  },
+  {
+    "name": "caret-left-square",
+    "css_class": "bi bi-caret-left-square"
+  },
+  {
+    "name": "caret-left-square-fill",
+    "css_class": "bi bi-caret-left-square-fill"
+  },
+  {
+    "name": "caret-right",
+    "css_class": "bi bi-caret-right"
+  },
+  {
+    "name": "caret-right-fill",
+    "css_class": "bi bi-caret-right-fill"
+  },
+  {
+    "name": "caret-right-square",
+    "css_class": "bi bi-caret-right-square"
+  },
+  {
+    "name": "caret-right-square-fill",
+    "css_class": "bi bi-caret-right-square-fill"
+  },
+  {
+    "name": "caret-up",
+    "css_class": "bi bi-caret-up"
+  },
+  {
+    "name": "caret-up-fill",
+    "css_class": "bi bi-caret-up-fill"
+  },
+  {
+    "name": "caret-up-square",
+    "css_class": "bi bi-caret-up-square"
+  },
+  {
+    "name": "caret-up-square-fill",
+    "css_class": "bi bi-caret-up-square-fill"
+  },
+  {
+    "name": "cart",
+    "css_class": "bi bi-cart"
+  },
+  {
+    "name": "cart-check",
+    "css_class": "bi bi-cart-check"
+  },
+  {
+    "name": "cart-check-fill",
+    "css_class": "bi bi-cart-check-fill"
+  },
+  {
+    "name": "cart-dash",
+    "css_class": "bi bi-cart-dash"
+  },
+  {
+    "name": "cart-dash-fill",
+    "css_class": "bi bi-cart-dash-fill"
+  },
+  {
+    "name": "cart-fill",
+    "css_class": "bi bi-cart-fill"
+  },
+  {
+    "name": "cart-plus",
+    "css_class": "bi bi-cart-plus"
+  },
+  {
+    "name": "cart-plus-fill",
+    "css_class": "bi bi-cart-plus-fill"
+  },
+  {
+    "name": "cart-x",
+    "css_class": "bi bi-cart-x"
+  },
+  {
+    "name": "cart-x-fill",
+    "css_class": "bi bi-cart-x-fill"
+  },
+  {
+    "name": "cart2",
+    "css_class": "bi bi-cart2"
+  },
+  {
+    "name": "cart3",
+    "css_class": "bi bi-cart3"
+  },
+  {
+    "name": "cart4",
+    "css_class": "bi bi-cart4"
+  },
+  {
+    "name": "cash",
+    "css_class": "bi bi-cash"
+  },
+  {
+    "name": "cash-coin",
+    "css_class": "bi bi-cash-coin"
+  },
+  {
+    "name": "cash-stack",
+    "css_class": "bi bi-cash-stack"
+  },
+  {
+    "name": "cassette",
+    "css_class": "bi bi-cassette"
+  },
+  {
+    "name": "cassette-fill",
+    "css_class": "bi bi-cassette-fill"
+  },
+  {
+    "name": "cast",
+    "css_class": "bi bi-cast"
+  },
+  {
+    "name": "cc-circle",
+    "css_class": "bi bi-cc-circle"
+  },
+  {
+    "name": "cc-circle-fill",
+    "css_class": "bi bi-cc-circle-fill"
+  },
+  {
+    "name": "cc-square",
+    "css_class": "bi bi-cc-square"
+  },
+  {
+    "name": "cc-square-fill",
+    "css_class": "bi bi-cc-square-fill"
+  },
+  {
+    "name": "chat",
+    "css_class": "bi bi-chat"
+  },
+  {
+    "name": "chat-dots",
+    "css_class": "bi bi-chat-dots"
+  },
+  {
+    "name": "chat-dots-fill",
+    "css_class": "bi bi-chat-dots-fill"
+  },
+  {
+    "name": "chat-fill",
+    "css_class": "bi bi-chat-fill"
+  },
+  {
+    "name": "chat-heart",
+    "css_class": "bi bi-chat-heart"
+  },
+  {
+    "name": "chat-heart-fill",
+    "css_class": "bi bi-chat-heart-fill"
+  },
+  {
+    "name": "chat-left",
+    "css_class": "bi bi-chat-left"
+  },
+  {
+    "name": "chat-left-dots",
+    "css_class": "bi bi-chat-left-dots"
+  },
+  {
+    "name": "chat-left-dots-fill",
+    "css_class": "bi bi-chat-left-dots-fill"
+  },
+  {
+    "name": "chat-left-fill",
+    "css_class": "bi bi-chat-left-fill"
+  },
+  {
+    "name": "chat-left-heart",
+    "css_class": "bi bi-chat-left-heart"
+  },
+  {
+    "name": "chat-left-heart-fill",
+    "css_class": "bi bi-chat-left-heart-fill"
+  },
+  {
+    "name": "chat-left-quote",
+    "css_class": "bi bi-chat-left-quote"
+  },
+  {
+    "name": "chat-left-quote-fill",
+    "css_class": "bi bi-chat-left-quote-fill"
+  },
+  {
+    "name": "chat-left-text",
+    "css_class": "bi bi-chat-left-text"
+  },
+  {
+    "name": "chat-left-text-fill",
+    "css_class": "bi bi-chat-left-text-fill"
+  },
+  {
+    "name": "chat-quote",
+    "css_class": "bi bi-chat-quote"
+  },
+  {
+    "name": "chat-quote-fill",
+    "css_class": "bi bi-chat-quote-fill"
+  },
+  {
+    "name": "chat-right",
+    "css_class": "bi bi-chat-right"
+  },
+  {
+    "name": "chat-right-dots",
+    "css_class": "bi bi-chat-right-dots"
+  },
+  {
+    "name": "chat-right-dots-fill",
+    "css_class": "bi bi-chat-right-dots-fill"
+  },
+  {
+    "name": "chat-right-fill",
+    "css_class": "bi bi-chat-right-fill"
+  },
+  {
+    "name": "chat-right-heart",
+    "css_class": "bi bi-chat-right-heart"
+  },
+  {
+    "name": "chat-right-heart-fill",
+    "css_class": "bi bi-chat-right-heart-fill"
+  },
+  {
+    "name": "chat-right-quote",
+    "css_class": "bi bi-chat-right-quote"
+  },
+  {
+    "name": "chat-right-quote-fill",
+    "css_class": "bi bi-chat-right-quote-fill"
+  },
+  {
+    "name": "chat-right-text",
+    "css_class": "bi bi-chat-right-text"
+  },
+  {
+    "name": "chat-right-text-fill",
+    "css_class": "bi bi-chat-right-text-fill"
+  },
+  {
+    "name": "chat-square",
+    "css_class": "bi bi-chat-square"
+  },
+  {
+    "name": "chat-square-dots",
+    "css_class": "bi bi-chat-square-dots"
+  },
+  {
+    "name": "chat-square-dots-fill",
+    "css_class": "bi bi-chat-square-dots-fill"
+  },
+  {
+    "name": "chat-square-fill",
+    "css_class": "bi bi-chat-square-fill"
+  },
+  {
+    "name": "chat-square-heart",
+    "css_class": "bi bi-chat-square-heart"
+  },
+  {
+    "name": "chat-square-heart-fill",
+    "css_class": "bi bi-chat-square-heart-fill"
+  },
+  {
+    "name": "chat-square-quote",
+    "css_class": "bi bi-chat-square-quote"
+  },
+  {
+    "name": "chat-square-quote-fill",
+    "css_class": "bi bi-chat-square-quote-fill"
+  },
+  {
+    "name": "chat-square-text",
+    "css_class": "bi bi-chat-square-text"
+  },
+  {
+    "name": "chat-square-text-fill",
+    "css_class": "bi bi-chat-square-text-fill"
+  },
+  {
+    "name": "chat-text",
+    "css_class": "bi bi-chat-text"
+  },
+  {
+    "name": "chat-text-fill",
+    "css_class": "bi bi-chat-text-fill"
+  },
+  {
+    "name": "check",
+    "css_class": "bi bi-check"
+  },
+  {
+    "name": "check-all",
+    "css_class": "bi bi-check-all"
+  },
+  {
+    "name": "check-circle",
+    "css_class": "bi bi-check-circle"
+  },
+  {
+    "name": "check-circle-fill",
+    "css_class": "bi bi-check-circle-fill"
+  },
+  {
+    "name": "check-lg",
+    "css_class": "bi bi-check-lg"
+  },
+  {
+    "name": "check-square",
+    "css_class": "bi bi-check-square"
+  },
+  {
+    "name": "check-square-fill",
+    "css_class": "bi bi-check-square-fill"
+  },
+  {
+    "name": "check2",
+    "css_class": "bi bi-check2"
+  },
+  {
+    "name": "check2-all",
+    "css_class": "bi bi-check2-all"
+  },
+  {
+    "name": "check2-circle",
+    "css_class": "bi bi-check2-circle"
+  },
+  {
+    "name": "check2-square",
+    "css_class": "bi bi-check2-square"
+  },
+  {
+    "name": "chevron-bar-contract",
+    "css_class": "bi bi-chevron-bar-contract"
+  },
+  {
+    "name": "chevron-bar-down",
+    "css_class": "bi bi-chevron-bar-down"
+  },
+  {
+    "name": "chevron-bar-expand",
+    "css_class": "bi bi-chevron-bar-expand"
+  },
+  {
+    "name": "chevron-bar-left",
+    "css_class": "bi bi-chevron-bar-left"
+  },
+  {
+    "name": "chevron-bar-right",
+    "css_class": "bi bi-chevron-bar-right"
+  },
+  {
+    "name": "chevron-bar-up",
+    "css_class": "bi bi-chevron-bar-up"
+  },
+  {
+    "name": "chevron-compact-down",
+    "css_class": "bi bi-chevron-compact-down"
+  },
+  {
+    "name": "chevron-compact-left",
+    "css_class": "bi bi-chevron-compact-left"
+  },
+  {
+    "name": "chevron-compact-right",
+    "css_class": "bi bi-chevron-compact-right"
+  },
+  {
+    "name": "chevron-compact-up",
+    "css_class": "bi bi-chevron-compact-up"
+  },
+  {
+    "name": "chevron-contract",
+    "css_class": "bi bi-chevron-contract"
+  },
+  {
+    "name": "chevron-double-down",
+    "css_class": "bi bi-chevron-double-down"
+  },
+  {
+    "name": "chevron-double-left",
+    "css_class": "bi bi-chevron-double-left"
+  },
+  {
+    "name": "chevron-double-right",
+    "css_class": "bi bi-chevron-double-right"
+  },
+  {
+    "name": "chevron-double-up",
+    "css_class": "bi bi-chevron-double-up"
+  },
+  {
+    "name": "chevron-down",
+    "css_class": "bi bi-chevron-down"
+  },
+  {
+    "name": "chevron-expand",
+    "css_class": "bi bi-chevron-expand"
+  },
+  {
+    "name": "chevron-left",
+    "css_class": "bi bi-chevron-left"
+  },
+  {
+    "name": "chevron-right",
+    "css_class": "bi bi-chevron-right"
+  },
+  {
+    "name": "chevron-up",
+    "css_class": "bi bi-chevron-up"
+  },
+  {
+    "name": "circle",
+    "css_class": "bi bi-circle"
+  },
+  {
+    "name": "circle-fill",
+    "css_class": "bi bi-circle-fill"
+  },
+  {
+    "name": "circle-half",
+    "css_class": "bi bi-circle-half"
+  },
+  {
+    "name": "circle-square",
+    "css_class": "bi bi-circle-square"
+  },
+  {
+    "name": "claude",
+    "css_class": "bi bi-claude"
+  },
+  {
+    "name": "clipboard",
+    "css_class": "bi bi-clipboard"
+  },
+  {
+    "name": "clipboard-check",
+    "css_class": "bi bi-clipboard-check"
+  },
+  {
+    "name": "clipboard-check-fill",
+    "css_class": "bi bi-clipboard-check-fill"
+  },
+  {
+    "name": "clipboard-data",
+    "css_class": "bi bi-clipboard-data"
+  },
+  {
+    "name": "clipboard-data-fill",
+    "css_class": "bi bi-clipboard-data-fill"
+  },
+  {
+    "name": "clipboard-fill",
+    "css_class": "bi bi-clipboard-fill"
+  },
+  {
+    "name": "clipboard-heart",
+    "css_class": "bi bi-clipboard-heart"
+  },
+  {
+    "name": "clipboard-heart-fill",
+    "css_class": "bi bi-clipboard-heart-fill"
+  },
+  {
+    "name": "clipboard-minus",
+    "css_class": "bi bi-clipboard-minus"
+  },
+  {
+    "name": "clipboard-minus-fill",
+    "css_class": "bi bi-clipboard-minus-fill"
+  },
+  {
+    "name": "clipboard-plus",
+    "css_class": "bi bi-clipboard-plus"
+  },
+  {
+    "name": "clipboard-plus-fill",
+    "css_class": "bi bi-clipboard-plus-fill"
+  },
+  {
+    "name": "clipboard-pulse",
+    "css_class": "bi bi-clipboard-pulse"
+  },
+  {
+    "name": "clipboard-x",
+    "css_class": "bi bi-clipboard-x"
+  },
+  {
+    "name": "clipboard-x-fill",
+    "css_class": "bi bi-clipboard-x-fill"
+  },
+  {
+    "name": "clipboard2",
+    "css_class": "bi bi-clipboard2"
+  },
+  {
+    "name": "clipboard2-check",
+    "css_class": "bi bi-clipboard2-check"
+  },
+  {
+    "name": "clipboard2-check-fill",
+    "css_class": "bi bi-clipboard2-check-fill"
+  },
+  {
+    "name": "clipboard2-data",
+    "css_class": "bi bi-clipboard2-data"
+  },
+  {
+    "name": "clipboard2-data-fill",
+    "css_class": "bi bi-clipboard2-data-fill"
+  },
+  {
+    "name": "clipboard2-fill",
+    "css_class": "bi bi-clipboard2-fill"
+  },
+  {
+    "name": "clipboard2-heart",
+    "css_class": "bi bi-clipboard2-heart"
+  },
+  {
+    "name": "clipboard2-heart-fill",
+    "css_class": "bi bi-clipboard2-heart-fill"
+  },
+  {
+    "name": "clipboard2-minus",
+    "css_class": "bi bi-clipboard2-minus"
+  },
+  {
+    "name": "clipboard2-minus-fill",
+    "css_class": "bi bi-clipboard2-minus-fill"
+  },
+  {
+    "name": "clipboard2-plus",
+    "css_class": "bi bi-clipboard2-plus"
+  },
+  {
+    "name": "clipboard2-plus-fill",
+    "css_class": "bi bi-clipboard2-plus-fill"
+  },
+  {
+    "name": "clipboard2-pulse",
+    "css_class": "bi bi-clipboard2-pulse"
+  },
+  {
+    "name": "clipboard2-pulse-fill",
+    "css_class": "bi bi-clipboard2-pulse-fill"
+  },
+  {
+    "name": "clipboard2-x",
+    "css_class": "bi bi-clipboard2-x"
+  },
+  {
+    "name": "clipboard2-x-fill",
+    "css_class": "bi bi-clipboard2-x-fill"
+  },
+  {
+    "name": "clock",
+    "css_class": "bi bi-clock"
+  },
+  {
+    "name": "clock-fill",
+    "css_class": "bi bi-clock-fill"
+  },
+  {
+    "name": "clock-history",
+    "css_class": "bi bi-clock-history"
+  },
+  {
+    "name": "cloud",
+    "css_class": "bi bi-cloud"
+  },
+  {
+    "name": "cloud-arrow-down",
+    "css_class": "bi bi-cloud-arrow-down"
+  },
+  {
+    "name": "cloud-arrow-down-fill",
+    "css_class": "bi bi-cloud-arrow-down-fill"
+  },
+  {
+    "name": "cloud-arrow-up",
+    "css_class": "bi bi-cloud-arrow-up"
+  },
+  {
+    "name": "cloud-arrow-up-fill",
+    "css_class": "bi bi-cloud-arrow-up-fill"
+  },
+  {
+    "name": "cloud-check",
+    "css_class": "bi bi-cloud-check"
+  },
+  {
+    "name": "cloud-check-fill",
+    "css_class": "bi bi-cloud-check-fill"
+  },
+  {
+    "name": "cloud-download",
+    "css_class": "bi bi-cloud-download"
+  },
+  {
+    "name": "cloud-download-fill",
+    "css_class": "bi bi-cloud-download-fill"
+  },
+  {
+    "name": "cloud-drizzle",
+    "css_class": "bi bi-cloud-drizzle"
+  },
+  {
+    "name": "cloud-drizzle-fill",
+    "css_class": "bi bi-cloud-drizzle-fill"
+  },
+  {
+    "name": "cloud-fill",
+    "css_class": "bi bi-cloud-fill"
+  },
+  {
+    "name": "cloud-fog",
+    "css_class": "bi bi-cloud-fog"
+  },
+  {
+    "name": "cloud-fog-fill",
+    "css_class": "bi bi-cloud-fog-fill"
+  },
+  {
+    "name": "cloud-fog2",
+    "css_class": "bi bi-cloud-fog2"
+  },
+  {
+    "name": "cloud-fog2-fill",
+    "css_class": "bi bi-cloud-fog2-fill"
+  },
+  {
+    "name": "cloud-hail",
+    "css_class": "bi bi-cloud-hail"
+  },
+  {
+    "name": "cloud-hail-fill",
+    "css_class": "bi bi-cloud-hail-fill"
+  },
+  {
+    "name": "cloud-haze",
+    "css_class": "bi bi-cloud-haze"
+  },
+  {
+    "name": "cloud-haze-fill",
+    "css_class": "bi bi-cloud-haze-fill"
+  },
+  {
+    "name": "cloud-haze2",
+    "css_class": "bi bi-cloud-haze2"
+  },
+  {
+    "name": "cloud-haze2-fill",
+    "css_class": "bi bi-cloud-haze2-fill"
+  },
+  {
+    "name": "cloud-lightning",
+    "css_class": "bi bi-cloud-lightning"
+  },
+  {
+    "name": "cloud-lightning-fill",
+    "css_class": "bi bi-cloud-lightning-fill"
+  },
+  {
+    "name": "cloud-lightning-rain",
+    "css_class": "bi bi-cloud-lightning-rain"
+  },
+  {
+    "name": "cloud-lightning-rain-fill",
+    "css_class": "bi bi-cloud-lightning-rain-fill"
+  },
+  {
+    "name": "cloud-minus",
+    "css_class": "bi bi-cloud-minus"
+  },
+  {
+    "name": "cloud-minus-fill",
+    "css_class": "bi bi-cloud-minus-fill"
+  },
+  {
+    "name": "cloud-moon",
+    "css_class": "bi bi-cloud-moon"
+  },
+  {
+    "name": "cloud-moon-fill",
+    "css_class": "bi bi-cloud-moon-fill"
+  },
+  {
+    "name": "cloud-plus",
+    "css_class": "bi bi-cloud-plus"
+  },
+  {
+    "name": "cloud-plus-fill",
+    "css_class": "bi bi-cloud-plus-fill"
+  },
+  {
+    "name": "cloud-rain",
+    "css_class": "bi bi-cloud-rain"
+  },
+  {
+    "name": "cloud-rain-fill",
+    "css_class": "bi bi-cloud-rain-fill"
+  },
+  {
+    "name": "cloud-rain-heavy",
+    "css_class": "bi bi-cloud-rain-heavy"
+  },
+  {
+    "name": "cloud-rain-heavy-fill",
+    "css_class": "bi bi-cloud-rain-heavy-fill"
+  },
+  {
+    "name": "cloud-slash",
+    "css_class": "bi bi-cloud-slash"
+  },
+  {
+    "name": "cloud-slash-fill",
+    "css_class": "bi bi-cloud-slash-fill"
+  },
+  {
+    "name": "cloud-sleet",
+    "css_class": "bi bi-cloud-sleet"
+  },
+  {
+    "name": "cloud-sleet-fill",
+    "css_class": "bi bi-cloud-sleet-fill"
+  },
+  {
+    "name": "cloud-snow",
+    "css_class": "bi bi-cloud-snow"
+  },
+  {
+    "name": "cloud-snow-fill",
+    "css_class": "bi bi-cloud-snow-fill"
+  },
+  {
+    "name": "cloud-sun",
+    "css_class": "bi bi-cloud-sun"
+  },
+  {
+    "name": "cloud-sun-fill",
+    "css_class": "bi bi-cloud-sun-fill"
+  },
+  {
+    "name": "cloud-upload",
+    "css_class": "bi bi-cloud-upload"
+  },
+  {
+    "name": "cloud-upload-fill",
+    "css_class": "bi bi-cloud-upload-fill"
+  },
+  {
+    "name": "clouds",
+    "css_class": "bi bi-clouds"
+  },
+  {
+    "name": "clouds-fill",
+    "css_class": "bi bi-clouds-fill"
+  },
+  {
+    "name": "cloudy",
+    "css_class": "bi bi-cloudy"
+  },
+  {
+    "name": "cloudy-fill",
+    "css_class": "bi bi-cloudy-fill"
+  },
+  {
+    "name": "code",
+    "css_class": "bi bi-code"
+  },
+  {
+    "name": "code-slash",
+    "css_class": "bi bi-code-slash"
+  },
+  {
+    "name": "code-square",
+    "css_class": "bi bi-code-square"
+  },
+  {
+    "name": "coin",
+    "css_class": "bi bi-coin"
+  },
+  {
+    "name": "collection",
+    "css_class": "bi bi-collection"
+  },
+  {
+    "name": "collection-fill",
+    "css_class": "bi bi-collection-fill"
+  },
+  {
+    "name": "collection-play",
+    "css_class": "bi bi-collection-play"
+  },
+  {
+    "name": "collection-play-fill",
+    "css_class": "bi bi-collection-play-fill"
+  },
+  {
+    "name": "columns",
+    "css_class": "bi bi-columns"
+  },
+  {
+    "name": "columns-gap",
+    "css_class": "bi bi-columns-gap"
+  },
+  {
+    "name": "command",
+    "css_class": "bi bi-command"
+  },
+  {
+    "name": "compass",
+    "css_class": "bi bi-compass"
+  },
+  {
+    "name": "compass-fill",
+    "css_class": "bi bi-compass-fill"
+  },
+  {
+    "name": "cone",
+    "css_class": "bi bi-cone"
+  },
+  {
+    "name": "cone-striped",
+    "css_class": "bi bi-cone-striped"
+  },
+  {
+    "name": "controller",
+    "css_class": "bi bi-controller"
+  },
+  {
+    "name": "cookie",
+    "css_class": "bi bi-cookie"
+  },
+  {
+    "name": "copy",
+    "css_class": "bi bi-copy"
+  },
+  {
+    "name": "cpu",
+    "css_class": "bi bi-cpu"
+  },
+  {
+    "name": "cpu-fill",
+    "css_class": "bi bi-cpu-fill"
+  },
+  {
+    "name": "credit-card",
+    "css_class": "bi bi-credit-card"
+  },
+  {
+    "name": "credit-card-2-back",
+    "css_class": "bi bi-credit-card-2-back"
+  },
+  {
+    "name": "credit-card-2-back-fill",
+    "css_class": "bi bi-credit-card-2-back-fill"
+  },
+  {
+    "name": "credit-card-2-front",
+    "css_class": "bi bi-credit-card-2-front"
+  },
+  {
+    "name": "credit-card-2-front-fill",
+    "css_class": "bi bi-credit-card-2-front-fill"
+  },
+  {
+    "name": "credit-card-fill",
+    "css_class": "bi bi-credit-card-fill"
+  },
+  {
+    "name": "crop",
+    "css_class": "bi bi-crop"
+  },
+  {
+    "name": "crosshair",
+    "css_class": "bi bi-crosshair"
+  },
+  {
+    "name": "crosshair2",
+    "css_class": "bi bi-crosshair2"
+  },
+  {
+    "name": "css",
+    "css_class": "bi bi-css"
+  },
+  {
+    "name": "cup",
+    "css_class": "bi bi-cup"
+  },
+  {
+    "name": "cup-fill",
+    "css_class": "bi bi-cup-fill"
+  },
+  {
+    "name": "cup-hot",
+    "css_class": "bi bi-cup-hot"
+  },
+  {
+    "name": "cup-hot-fill",
+    "css_class": "bi bi-cup-hot-fill"
+  },
+  {
+    "name": "cup-straw",
+    "css_class": "bi bi-cup-straw"
+  },
+  {
+    "name": "currency-bitcoin",
+    "css_class": "bi bi-currency-bitcoin"
+  },
+  {
+    "name": "currency-dollar",
+    "css_class": "bi bi-currency-dollar"
+  },
+  {
+    "name": "currency-euro",
+    "css_class": "bi bi-currency-euro"
+  },
+  {
+    "name": "currency-exchange",
+    "css_class": "bi bi-currency-exchange"
+  },
+  {
+    "name": "currency-pound",
+    "css_class": "bi bi-currency-pound"
+  },
+  {
+    "name": "currency-rupee",
+    "css_class": "bi bi-currency-rupee"
+  },
+  {
+    "name": "currency-yen",
+    "css_class": "bi bi-currency-yen"
+  },
+  {
+    "name": "cursor",
+    "css_class": "bi bi-cursor"
+  },
+  {
+    "name": "cursor-fill",
+    "css_class": "bi bi-cursor-fill"
+  },
+  {
+    "name": "cursor-text",
+    "css_class": "bi bi-cursor-text"
+  },
+  {
+    "name": "dash",
+    "css_class": "bi bi-dash"
+  },
+  {
+    "name": "dash-circle",
+    "css_class": "bi bi-dash-circle"
+  },
+  {
+    "name": "dash-circle-dotted",
+    "css_class": "bi bi-dash-circle-dotted"
+  },
+  {
+    "name": "dash-circle-fill",
+    "css_class": "bi bi-dash-circle-fill"
+  },
+  {
+    "name": "dash-lg",
+    "css_class": "bi bi-dash-lg"
+  },
+  {
+    "name": "dash-square",
+    "css_class": "bi bi-dash-square"
+  },
+  {
+    "name": "dash-square-dotted",
+    "css_class": "bi bi-dash-square-dotted"
+  },
+  {
+    "name": "dash-square-fill",
+    "css_class": "bi bi-dash-square-fill"
+  },
+  {
+    "name": "database",
+    "css_class": "bi bi-database"
+  },
+  {
+    "name": "database-add",
+    "css_class": "bi bi-database-add"
+  },
+  {
+    "name": "database-check",
+    "css_class": "bi bi-database-check"
+  },
+  {
+    "name": "database-dash",
+    "css_class": "bi bi-database-dash"
+  },
+  {
+    "name": "database-down",
+    "css_class": "bi bi-database-down"
+  },
+  {
+    "name": "database-exclamation",
+    "css_class": "bi bi-database-exclamation"
+  },
+  {
+    "name": "database-fill",
+    "css_class": "bi bi-database-fill"
+  },
+  {
+    "name": "database-fill-add",
+    "css_class": "bi bi-database-fill-add"
+  },
+  {
+    "name": "database-fill-check",
+    "css_class": "bi bi-database-fill-check"
+  },
+  {
+    "name": "database-fill-dash",
+    "css_class": "bi bi-database-fill-dash"
+  },
+  {
+    "name": "database-fill-down",
+    "css_class": "bi bi-database-fill-down"
+  },
+  {
+    "name": "database-fill-exclamation",
+    "css_class": "bi bi-database-fill-exclamation"
+  },
+  {
+    "name": "database-fill-gear",
+    "css_class": "bi bi-database-fill-gear"
+  },
+  {
+    "name": "database-fill-lock",
+    "css_class": "bi bi-database-fill-lock"
+  },
+  {
+    "name": "database-fill-slash",
+    "css_class": "bi bi-database-fill-slash"
+  },
+  {
+    "name": "database-fill-up",
+    "css_class": "bi bi-database-fill-up"
+  },
+  {
+    "name": "database-fill-x",
+    "css_class": "bi bi-database-fill-x"
+  },
+  {
+    "name": "database-gear",
+    "css_class": "bi bi-database-gear"
+  },
+  {
+    "name": "database-lock",
+    "css_class": "bi bi-database-lock"
+  },
+  {
+    "name": "database-slash",
+    "css_class": "bi bi-database-slash"
+  },
+  {
+    "name": "database-up",
+    "css_class": "bi bi-database-up"
+  },
+  {
+    "name": "database-x",
+    "css_class": "bi bi-database-x"
+  },
+  {
+    "name": "device-hdd",
+    "css_class": "bi bi-device-hdd"
+  },
+  {
+    "name": "device-hdd-fill",
+    "css_class": "bi bi-device-hdd-fill"
+  },
+  {
+    "name": "device-ssd",
+    "css_class": "bi bi-device-ssd"
+  },
+  {
+    "name": "device-ssd-fill",
+    "css_class": "bi bi-device-ssd-fill"
+  },
+  {
+    "name": "diagram-2",
+    "css_class": "bi bi-diagram-2"
+  },
+  {
+    "name": "diagram-2-fill",
+    "css_class": "bi bi-diagram-2-fill"
+  },
+  {
+    "name": "diagram-3",
+    "css_class": "bi bi-diagram-3"
+  },
+  {
+    "name": "diagram-3-fill",
+    "css_class": "bi bi-diagram-3-fill"
+  },
+  {
+    "name": "diamond",
+    "css_class": "bi bi-diamond"
+  },
+  {
+    "name": "diamond-fill",
+    "css_class": "bi bi-diamond-fill"
+  },
+  {
+    "name": "diamond-half",
+    "css_class": "bi bi-diamond-half"
+  },
+  {
+    "name": "dice-1",
+    "css_class": "bi bi-dice-1"
+  },
+  {
+    "name": "dice-1-fill",
+    "css_class": "bi bi-dice-1-fill"
+  },
+  {
+    "name": "dice-2",
+    "css_class": "bi bi-dice-2"
+  },
+  {
+    "name": "dice-2-fill",
+    "css_class": "bi bi-dice-2-fill"
+  },
+  {
+    "name": "dice-3",
+    "css_class": "bi bi-dice-3"
+  },
+  {
+    "name": "dice-3-fill",
+    "css_class": "bi bi-dice-3-fill"
+  },
+  {
+    "name": "dice-4",
+    "css_class": "bi bi-dice-4"
+  },
+  {
+    "name": "dice-4-fill",
+    "css_class": "bi bi-dice-4-fill"
+  },
+  {
+    "name": "dice-5",
+    "css_class": "bi bi-dice-5"
+  },
+  {
+    "name": "dice-5-fill",
+    "css_class": "bi bi-dice-5-fill"
+  },
+  {
+    "name": "dice-6",
+    "css_class": "bi bi-dice-6"
+  },
+  {
+    "name": "dice-6-fill",
+    "css_class": "bi bi-dice-6-fill"
+  },
+  {
+    "name": "disc",
+    "css_class": "bi bi-disc"
+  },
+  {
+    "name": "disc-fill",
+    "css_class": "bi bi-disc-fill"
+  },
+  {
+    "name": "discord",
+    "css_class": "bi bi-discord"
+  },
+  {
+    "name": "display",
+    "css_class": "bi bi-display"
+  },
+  {
+    "name": "display-fill",
+    "css_class": "bi bi-display-fill"
+  },
+  {
+    "name": "displayport",
+    "css_class": "bi bi-displayport"
+  },
+  {
+    "name": "displayport-fill",
+    "css_class": "bi bi-displayport-fill"
+  },
+  {
+    "name": "distribute-horizontal",
+    "css_class": "bi bi-distribute-horizontal"
+  },
+  {
+    "name": "distribute-vertical",
+    "css_class": "bi bi-distribute-vertical"
+  },
+  {
+    "name": "door-closed",
+    "css_class": "bi bi-door-closed"
+  },
+  {
+    "name": "door-closed-fill",
+    "css_class": "bi bi-door-closed-fill"
+  },
+  {
+    "name": "door-open",
+    "css_class": "bi bi-door-open"
+  },
+  {
+    "name": "door-open-fill",
+    "css_class": "bi bi-door-open-fill"
+  },
+  {
+    "name": "dot",
+    "css_class": "bi bi-dot"
+  },
+  {
+    "name": "download",
+    "css_class": "bi bi-download"
+  },
+  {
+    "name": "dpad",
+    "css_class": "bi bi-dpad"
+  },
+  {
+    "name": "dpad-fill",
+    "css_class": "bi bi-dpad-fill"
+  },
+  {
+    "name": "dribbble",
+    "css_class": "bi bi-dribbble"
+  },
+  {
+    "name": "dropbox",
+    "css_class": "bi bi-dropbox"
+  },
+  {
+    "name": "droplet",
+    "css_class": "bi bi-droplet"
+  },
+  {
+    "name": "droplet-fill",
+    "css_class": "bi bi-droplet-fill"
+  },
+  {
+    "name": "droplet-half",
+    "css_class": "bi bi-droplet-half"
+  },
+  {
+    "name": "duffle",
+    "css_class": "bi bi-duffle"
+  },
+  {
+    "name": "duffle-fill",
+    "css_class": "bi bi-duffle-fill"
+  },
+  {
+    "name": "ear",
+    "css_class": "bi bi-ear"
+  },
+  {
+    "name": "ear-fill",
+    "css_class": "bi bi-ear-fill"
+  },
+  {
+    "name": "earbuds",
+    "css_class": "bi bi-earbuds"
+  },
+  {
+    "name": "easel",
+    "css_class": "bi bi-easel"
+  },
+  {
+    "name": "easel-fill",
+    "css_class": "bi bi-easel-fill"
+  },
+  {
+    "name": "easel2",
+    "css_class": "bi bi-easel2"
+  },
+  {
+    "name": "easel2-fill",
+    "css_class": "bi bi-easel2-fill"
+  },
+  {
+    "name": "easel3",
+    "css_class": "bi bi-easel3"
+  },
+  {
+    "name": "easel3-fill",
+    "css_class": "bi bi-easel3-fill"
+  },
+  {
+    "name": "egg",
+    "css_class": "bi bi-egg"
+  },
+  {
+    "name": "egg-fill",
+    "css_class": "bi bi-egg-fill"
+  },
+  {
+    "name": "egg-fried",
+    "css_class": "bi bi-egg-fried"
+  },
+  {
+    "name": "eject",
+    "css_class": "bi bi-eject"
+  },
+  {
+    "name": "eject-fill",
+    "css_class": "bi bi-eject-fill"
+  },
+  {
+    "name": "emoji-angry",
+    "css_class": "bi bi-emoji-angry"
+  },
+  {
+    "name": "emoji-angry-fill",
+    "css_class": "bi bi-emoji-angry-fill"
+  },
+  {
+    "name": "emoji-astonished",
+    "css_class": "bi bi-emoji-astonished"
+  },
+  {
+    "name": "emoji-astonished-fill",
+    "css_class": "bi bi-emoji-astonished-fill"
+  },
+  {
+    "name": "emoji-dizzy",
+    "css_class": "bi bi-emoji-dizzy"
+  },
+  {
+    "name": "emoji-dizzy-fill",
+    "css_class": "bi bi-emoji-dizzy-fill"
+  },
+  {
+    "name": "emoji-expressionless",
+    "css_class": "bi bi-emoji-expressionless"
+  },
+  {
+    "name": "emoji-expressionless-fill",
+    "css_class": "bi bi-emoji-expressionless-fill"
+  },
+  {
+    "name": "emoji-frown",
+    "css_class": "bi bi-emoji-frown"
+  },
+  {
+    "name": "emoji-frown-fill",
+    "css_class": "bi bi-emoji-frown-fill"
+  },
+  {
+    "name": "emoji-grimace",
+    "css_class": "bi bi-emoji-grimace"
+  },
+  {
+    "name": "emoji-grimace-fill",
+    "css_class": "bi bi-emoji-grimace-fill"
+  },
+  {
+    "name": "emoji-grin",
+    "css_class": "bi bi-emoji-grin"
+  },
+  {
+    "name": "emoji-grin-fill",
+    "css_class": "bi bi-emoji-grin-fill"
+  },
+  {
+    "name": "emoji-heart-eyes",
+    "css_class": "bi bi-emoji-heart-eyes"
+  },
+  {
+    "name": "emoji-heart-eyes-fill",
+    "css_class": "bi bi-emoji-heart-eyes-fill"
+  },
+  {
+    "name": "emoji-kiss",
+    "css_class": "bi bi-emoji-kiss"
+  },
+  {
+    "name": "emoji-kiss-fill",
+    "css_class": "bi bi-emoji-kiss-fill"
+  },
+  {
+    "name": "emoji-laughing",
+    "css_class": "bi bi-emoji-laughing"
+  },
+  {
+    "name": "emoji-laughing-fill",
+    "css_class": "bi bi-emoji-laughing-fill"
+  },
+  {
+    "name": "emoji-neutral",
+    "css_class": "bi bi-emoji-neutral"
+  },
+  {
+    "name": "emoji-neutral-fill",
+    "css_class": "bi bi-emoji-neutral-fill"
+  },
+  {
+    "name": "emoji-smile",
+    "css_class": "bi bi-emoji-smile"
+  },
+  {
+    "name": "emoji-smile-fill",
+    "css_class": "bi bi-emoji-smile-fill"
+  },
+  {
+    "name": "emoji-smile-upside-down",
+    "css_class": "bi bi-emoji-smile-upside-down"
+  },
+  {
+    "name": "emoji-smile-upside-down-fill",
+    "css_class": "bi bi-emoji-smile-upside-down-fill"
+  },
+  {
+    "name": "emoji-sunglasses",
+    "css_class": "bi bi-emoji-sunglasses"
+  },
+  {
+    "name": "emoji-sunglasses-fill",
+    "css_class": "bi bi-emoji-sunglasses-fill"
+  },
+  {
+    "name": "emoji-surprise",
+    "css_class": "bi bi-emoji-surprise"
+  },
+  {
+    "name": "emoji-surprise-fill",
+    "css_class": "bi bi-emoji-surprise-fill"
+  },
+  {
+    "name": "emoji-tear",
+    "css_class": "bi bi-emoji-tear"
+  },
+  {
+    "name": "emoji-tear-fill",
+    "css_class": "bi bi-emoji-tear-fill"
+  },
+  {
+    "name": "emoji-wink",
+    "css_class": "bi bi-emoji-wink"
+  },
+  {
+    "name": "emoji-wink-fill",
+    "css_class": "bi bi-emoji-wink-fill"
+  },
+  {
+    "name": "envelope",
+    "css_class": "bi bi-envelope"
+  },
+  {
+    "name": "envelope-arrow-down",
+    "css_class": "bi bi-envelope-arrow-down"
+  },
+  {
+    "name": "envelope-arrow-down-fill",
+    "css_class": "bi bi-envelope-arrow-down-fill"
+  },
+  {
+    "name": "envelope-arrow-up",
+    "css_class": "bi bi-envelope-arrow-up"
+  },
+  {
+    "name": "envelope-arrow-up-fill",
+    "css_class": "bi bi-envelope-arrow-up-fill"
+  },
+  {
+    "name": "envelope-at",
+    "css_class": "bi bi-envelope-at"
+  },
+  {
+    "name": "envelope-at-fill",
+    "css_class": "bi bi-envelope-at-fill"
+  },
+  {
+    "name": "envelope-check",
+    "css_class": "bi bi-envelope-check"
+  },
+  {
+    "name": "envelope-check-fill",
+    "css_class": "bi bi-envelope-check-fill"
+  },
+  {
+    "name": "envelope-dash",
+    "css_class": "bi bi-envelope-dash"
+  },
+  {
+    "name": "envelope-dash-fill",
+    "css_class": "bi bi-envelope-dash-fill"
+  },
+  {
+    "name": "envelope-exclamation",
+    "css_class": "bi bi-envelope-exclamation"
+  },
+  {
+    "name": "envelope-exclamation-fill",
+    "css_class": "bi bi-envelope-exclamation-fill"
+  },
+  {
+    "name": "envelope-fill",
+    "css_class": "bi bi-envelope-fill"
+  },
+  {
+    "name": "envelope-heart",
+    "css_class": "bi bi-envelope-heart"
+  },
+  {
+    "name": "envelope-heart-fill",
+    "css_class": "bi bi-envelope-heart-fill"
+  },
+  {
+    "name": "envelope-open",
+    "css_class": "bi bi-envelope-open"
+  },
+  {
+    "name": "envelope-open-fill",
+    "css_class": "bi bi-envelope-open-fill"
+  },
+  {
+    "name": "envelope-open-heart",
+    "css_class": "bi bi-envelope-open-heart"
+  },
+  {
+    "name": "envelope-open-heart-fill",
+    "css_class": "bi bi-envelope-open-heart-fill"
+  },
+  {
+    "name": "envelope-paper",
+    "css_class": "bi bi-envelope-paper"
+  },
+  {
+    "name": "envelope-paper-fill",
+    "css_class": "bi bi-envelope-paper-fill"
+  },
+  {
+    "name": "envelope-paper-heart",
+    "css_class": "bi bi-envelope-paper-heart"
+  },
+  {
+    "name": "envelope-paper-heart-fill",
+    "css_class": "bi bi-envelope-paper-heart-fill"
+  },
+  {
+    "name": "envelope-plus",
+    "css_class": "bi bi-envelope-plus"
+  },
+  {
+    "name": "envelope-plus-fill",
+    "css_class": "bi bi-envelope-plus-fill"
+  },
+  {
+    "name": "envelope-slash",
+    "css_class": "bi bi-envelope-slash"
+  },
+  {
+    "name": "envelope-slash-fill",
+    "css_class": "bi bi-envelope-slash-fill"
+  },
+  {
+    "name": "envelope-x",
+    "css_class": "bi bi-envelope-x"
+  },
+  {
+    "name": "envelope-x-fill",
+    "css_class": "bi bi-envelope-x-fill"
+  },
+  {
+    "name": "eraser",
+    "css_class": "bi bi-eraser"
+  },
+  {
+    "name": "eraser-fill",
+    "css_class": "bi bi-eraser-fill"
+  },
+  {
+    "name": "escape",
+    "css_class": "bi bi-escape"
+  },
+  {
+    "name": "ethernet",
+    "css_class": "bi bi-ethernet"
+  },
+  {
+    "name": "ev-front",
+    "css_class": "bi bi-ev-front"
+  },
+  {
+    "name": "ev-front-fill",
+    "css_class": "bi bi-ev-front-fill"
+  },
+  {
+    "name": "ev-station",
+    "css_class": "bi bi-ev-station"
+  },
+  {
+    "name": "ev-station-fill",
+    "css_class": "bi bi-ev-station-fill"
+  },
+  {
+    "name": "exclamation",
+    "css_class": "bi bi-exclamation"
+  },
+  {
+    "name": "exclamation-circle",
+    "css_class": "bi bi-exclamation-circle"
+  },
+  {
+    "name": "exclamation-circle-fill",
+    "css_class": "bi bi-exclamation-circle-fill"
+  },
+  {
+    "name": "exclamation-diamond",
+    "css_class": "bi bi-exclamation-diamond"
+  },
+  {
+    "name": "exclamation-diamond-fill",
+    "css_class": "bi bi-exclamation-diamond-fill"
+  },
+  {
+    "name": "exclamation-lg",
+    "css_class": "bi bi-exclamation-lg"
+  },
+  {
+    "name": "exclamation-octagon",
+    "css_class": "bi bi-exclamation-octagon"
+  },
+  {
+    "name": "exclamation-octagon-fill",
+    "css_class": "bi bi-exclamation-octagon-fill"
+  },
+  {
+    "name": "exclamation-square",
+    "css_class": "bi bi-exclamation-square"
+  },
+  {
+    "name": "exclamation-square-fill",
+    "css_class": "bi bi-exclamation-square-fill"
+  },
+  {
+    "name": "exclamation-triangle",
+    "css_class": "bi bi-exclamation-triangle"
+  },
+  {
+    "name": "exclamation-triangle-fill",
+    "css_class": "bi bi-exclamation-triangle-fill"
+  },
+  {
+    "name": "exclude",
+    "css_class": "bi bi-exclude"
+  },
+  {
+    "name": "explicit",
+    "css_class": "bi bi-explicit"
+  },
+  {
+    "name": "explicit-fill",
+    "css_class": "bi bi-explicit-fill"
+  },
+  {
+    "name": "exposure",
+    "css_class": "bi bi-exposure"
+  },
+  {
+    "name": "eye",
+    "css_class": "bi bi-eye"
+  },
+  {
+    "name": "eye-fill",
+    "css_class": "bi bi-eye-fill"
+  },
+  {
+    "name": "eye-slash",
+    "css_class": "bi bi-eye-slash"
+  },
+  {
+    "name": "eye-slash-fill",
+    "css_class": "bi bi-eye-slash-fill"
+  },
+  {
+    "name": "eyedropper",
+    "css_class": "bi bi-eyedropper"
+  },
+  {
+    "name": "eyeglasses",
+    "css_class": "bi bi-eyeglasses"
+  },
+  {
+    "name": "facebook",
+    "css_class": "bi bi-facebook"
+  },
+  {
+    "name": "fan",
+    "css_class": "bi bi-fan"
+  },
+  {
+    "name": "fast-forward",
+    "css_class": "bi bi-fast-forward"
+  },
+  {
+    "name": "fast-forward-btn",
+    "css_class": "bi bi-fast-forward-btn"
+  },
+  {
+    "name": "fast-forward-btn-fill",
+    "css_class": "bi bi-fast-forward-btn-fill"
+  },
+  {
+    "name": "fast-forward-circle",
+    "css_class": "bi bi-fast-forward-circle"
+  },
+  {
+    "name": "fast-forward-circle-fill",
+    "css_class": "bi bi-fast-forward-circle-fill"
+  },
+  {
+    "name": "fast-forward-fill",
+    "css_class": "bi bi-fast-forward-fill"
+  },
+  {
+    "name": "feather",
+    "css_class": "bi bi-feather"
+  },
+  {
+    "name": "feather2",
+    "css_class": "bi bi-feather2"
+  },
+  {
+    "name": "file",
+    "css_class": "bi bi-file"
+  },
+  {
+    "name": "file-arrow-down",
+    "css_class": "bi bi-file-arrow-down"
+  },
+  {
+    "name": "file-arrow-down-fill",
+    "css_class": "bi bi-file-arrow-down-fill"
+  },
+  {
+    "name": "file-arrow-up",
+    "css_class": "bi bi-file-arrow-up"
+  },
+  {
+    "name": "file-arrow-up-fill",
+    "css_class": "bi bi-file-arrow-up-fill"
+  },
+  {
+    "name": "file-bar-graph",
+    "css_class": "bi bi-file-bar-graph"
+  },
+  {
+    "name": "file-bar-graph-fill",
+    "css_class": "bi bi-file-bar-graph-fill"
+  },
+  {
+    "name": "file-binary",
+    "css_class": "bi bi-file-binary"
+  },
+  {
+    "name": "file-binary-fill",
+    "css_class": "bi bi-file-binary-fill"
+  },
+  {
+    "name": "file-break",
+    "css_class": "bi bi-file-break"
+  },
+  {
+    "name": "file-break-fill",
+    "css_class": "bi bi-file-break-fill"
+  },
+  {
+    "name": "file-check",
+    "css_class": "bi bi-file-check"
+  },
+  {
+    "name": "file-check-fill",
+    "css_class": "bi bi-file-check-fill"
+  },
+  {
+    "name": "file-code",
+    "css_class": "bi bi-file-code"
+  },
+  {
+    "name": "file-code-fill",
+    "css_class": "bi bi-file-code-fill"
+  },
+  {
+    "name": "file-diff",
+    "css_class": "bi bi-file-diff"
+  },
+  {
+    "name": "file-diff-fill",
+    "css_class": "bi bi-file-diff-fill"
+  },
+  {
+    "name": "file-earmark",
+    "css_class": "bi bi-file-earmark"
+  },
+  {
+    "name": "file-earmark-arrow-down",
+    "css_class": "bi bi-file-earmark-arrow-down"
+  },
+  {
+    "name": "file-earmark-arrow-down-fill",
+    "css_class": "bi bi-file-earmark-arrow-down-fill"
+  },
+  {
+    "name": "file-earmark-arrow-up",
+    "css_class": "bi bi-file-earmark-arrow-up"
+  },
+  {
+    "name": "file-earmark-arrow-up-fill",
+    "css_class": "bi bi-file-earmark-arrow-up-fill"
+  },
+  {
+    "name": "file-earmark-bar-graph",
+    "css_class": "bi bi-file-earmark-bar-graph"
+  },
+  {
+    "name": "file-earmark-bar-graph-fill",
+    "css_class": "bi bi-file-earmark-bar-graph-fill"
+  },
+  {
+    "name": "file-earmark-binary",
+    "css_class": "bi bi-file-earmark-binary"
+  },
+  {
+    "name": "file-earmark-binary-fill",
+    "css_class": "bi bi-file-earmark-binary-fill"
+  },
+  {
+    "name": "file-earmark-break",
+    "css_class": "bi bi-file-earmark-break"
+  },
+  {
+    "name": "file-earmark-break-fill",
+    "css_class": "bi bi-file-earmark-break-fill"
+  },
+  {
+    "name": "file-earmark-check",
+    "css_class": "bi bi-file-earmark-check"
+  },
+  {
+    "name": "file-earmark-check-fill",
+    "css_class": "bi bi-file-earmark-check-fill"
+  },
+  {
+    "name": "file-earmark-code",
+    "css_class": "bi bi-file-earmark-code"
+  },
+  {
+    "name": "file-earmark-code-fill",
+    "css_class": "bi bi-file-earmark-code-fill"
+  },
+  {
+    "name": "file-earmark-diff",
+    "css_class": "bi bi-file-earmark-diff"
+  },
+  {
+    "name": "file-earmark-diff-fill",
+    "css_class": "bi bi-file-earmark-diff-fill"
+  },
+  {
+    "name": "file-earmark-easel",
+    "css_class": "bi bi-file-earmark-easel"
+  },
+  {
+    "name": "file-earmark-easel-fill",
+    "css_class": "bi bi-file-earmark-easel-fill"
+  },
+  {
+    "name": "file-earmark-excel",
+    "css_class": "bi bi-file-earmark-excel"
+  },
+  {
+    "name": "file-earmark-excel-fill",
+    "css_class": "bi bi-file-earmark-excel-fill"
+  },
+  {
+    "name": "file-earmark-fill",
+    "css_class": "bi bi-file-earmark-fill"
+  },
+  {
+    "name": "file-earmark-font",
+    "css_class": "bi bi-file-earmark-font"
+  },
+  {
+    "name": "file-earmark-font-fill",
+    "css_class": "bi bi-file-earmark-font-fill"
+  },
+  {
+    "name": "file-earmark-image",
+    "css_class": "bi bi-file-earmark-image"
+  },
+  {
+    "name": "file-earmark-image-fill",
+    "css_class": "bi bi-file-earmark-image-fill"
+  },
+  {
+    "name": "file-earmark-lock",
+    "css_class": "bi bi-file-earmark-lock"
+  },
+  {
+    "name": "file-earmark-lock-fill",
+    "css_class": "bi bi-file-earmark-lock-fill"
+  },
+  {
+    "name": "file-earmark-lock2",
+    "css_class": "bi bi-file-earmark-lock2"
+  },
+  {
+    "name": "file-earmark-lock2-fill",
+    "css_class": "bi bi-file-earmark-lock2-fill"
+  },
+  {
+    "name": "file-earmark-medical",
+    "css_class": "bi bi-file-earmark-medical"
+  },
+  {
+    "name": "file-earmark-medical-fill",
+    "css_class": "bi bi-file-earmark-medical-fill"
+  },
+  {
+    "name": "file-earmark-minus",
+    "css_class": "bi bi-file-earmark-minus"
+  },
+  {
+    "name": "file-earmark-minus-fill",
+    "css_class": "bi bi-file-earmark-minus-fill"
+  },
+  {
+    "name": "file-earmark-music",
+    "css_class": "bi bi-file-earmark-music"
+  },
+  {
+    "name": "file-earmark-music-fill",
+    "css_class": "bi bi-file-earmark-music-fill"
+  },
+  {
+    "name": "file-earmark-pdf",
+    "css_class": "bi bi-file-earmark-pdf"
+  },
+  {
+    "name": "file-earmark-pdf-fill",
+    "css_class": "bi bi-file-earmark-pdf-fill"
+  },
+  {
+    "name": "file-earmark-person",
+    "css_class": "bi bi-file-earmark-person"
+  },
+  {
+    "name": "file-earmark-person-fill",
+    "css_class": "bi bi-file-earmark-person-fill"
+  },
+  {
+    "name": "file-earmark-play",
+    "css_class": "bi bi-file-earmark-play"
+  },
+  {
+    "name": "file-earmark-play-fill",
+    "css_class": "bi bi-file-earmark-play-fill"
+  },
+  {
+    "name": "file-earmark-plus",
+    "css_class": "bi bi-file-earmark-plus"
+  },
+  {
+    "name": "file-earmark-plus-fill",
+    "css_class": "bi bi-file-earmark-plus-fill"
+  },
+  {
+    "name": "file-earmark-post",
+    "css_class": "bi bi-file-earmark-post"
+  },
+  {
+    "name": "file-earmark-post-fill",
+    "css_class": "bi bi-file-earmark-post-fill"
+  },
+  {
+    "name": "file-earmark-ppt",
+    "css_class": "bi bi-file-earmark-ppt"
+  },
+  {
+    "name": "file-earmark-ppt-fill",
+    "css_class": "bi bi-file-earmark-ppt-fill"
+  },
+  {
+    "name": "file-earmark-richtext",
+    "css_class": "bi bi-file-earmark-richtext"
+  },
+  {
+    "name": "file-earmark-richtext-fill",
+    "css_class": "bi bi-file-earmark-richtext-fill"
+  },
+  {
+    "name": "file-earmark-ruled",
+    "css_class": "bi bi-file-earmark-ruled"
+  },
+  {
+    "name": "file-earmark-ruled-fill",
+    "css_class": "bi bi-file-earmark-ruled-fill"
+  },
+  {
+    "name": "file-earmark-slides",
+    "css_class": "bi bi-file-earmark-slides"
+  },
+  {
+    "name": "file-earmark-slides-fill",
+    "css_class": "bi bi-file-earmark-slides-fill"
+  },
+  {
+    "name": "file-earmark-spreadsheet",
+    "css_class": "bi bi-file-earmark-spreadsheet"
+  },
+  {
+    "name": "file-earmark-spreadsheet-fill",
+    "css_class": "bi bi-file-earmark-spreadsheet-fill"
+  },
+  {
+    "name": "file-earmark-text",
+    "css_class": "bi bi-file-earmark-text"
+  },
+  {
+    "name": "file-earmark-text-fill",
+    "css_class": "bi bi-file-earmark-text-fill"
+  },
+  {
+    "name": "file-earmark-word",
+    "css_class": "bi bi-file-earmark-word"
+  },
+  {
+    "name": "file-earmark-word-fill",
+    "css_class": "bi bi-file-earmark-word-fill"
+  },
+  {
+    "name": "file-earmark-x",
+    "css_class": "bi bi-file-earmark-x"
+  },
+  {
+    "name": "file-earmark-x-fill",
+    "css_class": "bi bi-file-earmark-x-fill"
+  },
+  {
+    "name": "file-earmark-zip",
+    "css_class": "bi bi-file-earmark-zip"
+  },
+  {
+    "name": "file-earmark-zip-fill",
+    "css_class": "bi bi-file-earmark-zip-fill"
+  },
+  {
+    "name": "file-easel",
+    "css_class": "bi bi-file-easel"
+  },
+  {
+    "name": "file-easel-fill",
+    "css_class": "bi bi-file-easel-fill"
+  },
+  {
+    "name": "file-excel",
+    "css_class": "bi bi-file-excel"
+  },
+  {
+    "name": "file-excel-fill",
+    "css_class": "bi bi-file-excel-fill"
+  },
+  {
+    "name": "file-fill",
+    "css_class": "bi bi-file-fill"
+  },
+  {
+    "name": "file-font",
+    "css_class": "bi bi-file-font"
+  },
+  {
+    "name": "file-font-fill",
+    "css_class": "bi bi-file-font-fill"
+  },
+  {
+    "name": "file-image",
+    "css_class": "bi bi-file-image"
+  },
+  {
+    "name": "file-image-fill",
+    "css_class": "bi bi-file-image-fill"
+  },
+  {
+    "name": "file-lock",
+    "css_class": "bi bi-file-lock"
+  },
+  {
+    "name": "file-lock-fill",
+    "css_class": "bi bi-file-lock-fill"
+  },
+  {
+    "name": "file-lock2",
+    "css_class": "bi bi-file-lock2"
+  },
+  {
+    "name": "file-lock2-fill",
+    "css_class": "bi bi-file-lock2-fill"
+  },
+  {
+    "name": "file-medical",
+    "css_class": "bi bi-file-medical"
+  },
+  {
+    "name": "file-medical-fill",
+    "css_class": "bi bi-file-medical-fill"
+  },
+  {
+    "name": "file-minus",
+    "css_class": "bi bi-file-minus"
+  },
+  {
+    "name": "file-minus-fill",
+    "css_class": "bi bi-file-minus-fill"
+  },
+  {
+    "name": "file-music",
+    "css_class": "bi bi-file-music"
+  },
+  {
+    "name": "file-music-fill",
+    "css_class": "bi bi-file-music-fill"
+  },
+  {
+    "name": "file-pdf",
+    "css_class": "bi bi-file-pdf"
+  },
+  {
+    "name": "file-pdf-fill",
+    "css_class": "bi bi-file-pdf-fill"
+  },
+  {
+    "name": "file-person",
+    "css_class": "bi bi-file-person"
+  },
+  {
+    "name": "file-person-fill",
+    "css_class": "bi bi-file-person-fill"
+  },
+  {
+    "name": "file-play",
+    "css_class": "bi bi-file-play"
+  },
+  {
+    "name": "file-play-fill",
+    "css_class": "bi bi-file-play-fill"
+  },
+  {
+    "name": "file-plus",
+    "css_class": "bi bi-file-plus"
+  },
+  {
+    "name": "file-plus-fill",
+    "css_class": "bi bi-file-plus-fill"
+  },
+  {
+    "name": "file-post",
+    "css_class": "bi bi-file-post"
+  },
+  {
+    "name": "file-post-fill",
+    "css_class": "bi bi-file-post-fill"
+  },
+  {
+    "name": "file-ppt",
+    "css_class": "bi bi-file-ppt"
+  },
+  {
+    "name": "file-ppt-fill",
+    "css_class": "bi bi-file-ppt-fill"
+  },
+  {
+    "name": "file-richtext",
+    "css_class": "bi bi-file-richtext"
+  },
+  {
+    "name": "file-richtext-fill",
+    "css_class": "bi bi-file-richtext-fill"
+  },
+  {
+    "name": "file-ruled",
+    "css_class": "bi bi-file-ruled"
+  },
+  {
+    "name": "file-ruled-fill",
+    "css_class": "bi bi-file-ruled-fill"
+  },
+  {
+    "name": "file-slides",
+    "css_class": "bi bi-file-slides"
+  },
+  {
+    "name": "file-slides-fill",
+    "css_class": "bi bi-file-slides-fill"
+  },
+  {
+    "name": "file-spreadsheet",
+    "css_class": "bi bi-file-spreadsheet"
+  },
+  {
+    "name": "file-spreadsheet-fill",
+    "css_class": "bi bi-file-spreadsheet-fill"
+  },
+  {
+    "name": "file-text",
+    "css_class": "bi bi-file-text"
+  },
+  {
+    "name": "file-text-fill",
+    "css_class": "bi bi-file-text-fill"
+  },
+  {
+    "name": "file-word",
+    "css_class": "bi bi-file-word"
+  },
+  {
+    "name": "file-word-fill",
+    "css_class": "bi bi-file-word-fill"
+  },
+  {
+    "name": "file-x",
+    "css_class": "bi bi-file-x"
+  },
+  {
+    "name": "file-x-fill",
+    "css_class": "bi bi-file-x-fill"
+  },
+  {
+    "name": "file-zip",
+    "css_class": "bi bi-file-zip"
+  },
+  {
+    "name": "file-zip-fill",
+    "css_class": "bi bi-file-zip-fill"
+  },
+  {
+    "name": "files",
+    "css_class": "bi bi-files"
+  },
+  {
+    "name": "files-alt",
+    "css_class": "bi bi-files-alt"
+  },
+  {
+    "name": "filetype-aac",
+    "css_class": "bi bi-filetype-aac"
+  },
+  {
+    "name": "filetype-ai",
+    "css_class": "bi bi-filetype-ai"
+  },
+  {
+    "name": "filetype-bmp",
+    "css_class": "bi bi-filetype-bmp"
+  },
+  {
+    "name": "filetype-cs",
+    "css_class": "bi bi-filetype-cs"
+  },
+  {
+    "name": "filetype-css",
+    "css_class": "bi bi-filetype-css"
+  },
+  {
+    "name": "filetype-csv",
+    "css_class": "bi bi-filetype-csv"
+  },
+  {
+    "name": "filetype-doc",
+    "css_class": "bi bi-filetype-doc"
+  },
+  {
+    "name": "filetype-docx",
+    "css_class": "bi bi-filetype-docx"
+  },
+  {
+    "name": "filetype-exe",
+    "css_class": "bi bi-filetype-exe"
+  },
+  {
+    "name": "filetype-gif",
+    "css_class": "bi bi-filetype-gif"
+  },
+  {
+    "name": "filetype-heic",
+    "css_class": "bi bi-filetype-heic"
+  },
+  {
+    "name": "filetype-html",
+    "css_class": "bi bi-filetype-html"
+  },
+  {
+    "name": "filetype-java",
+    "css_class": "bi bi-filetype-java"
+  },
+  {
+    "name": "filetype-jpg",
+    "css_class": "bi bi-filetype-jpg"
+  },
+  {
+    "name": "filetype-js",
+    "css_class": "bi bi-filetype-js"
+  },
+  {
+    "name": "filetype-json",
+    "css_class": "bi bi-filetype-json"
+  },
+  {
+    "name": "filetype-jsx",
+    "css_class": "bi bi-filetype-jsx"
+  },
+  {
+    "name": "filetype-key",
+    "css_class": "bi bi-filetype-key"
+  },
+  {
+    "name": "filetype-m4p",
+    "css_class": "bi bi-filetype-m4p"
+  },
+  {
+    "name": "filetype-md",
+    "css_class": "bi bi-filetype-md"
+  },
+  {
+    "name": "filetype-mdx",
+    "css_class": "bi bi-filetype-mdx"
+  },
+  {
+    "name": "filetype-mov",
+    "css_class": "bi bi-filetype-mov"
+  },
+  {
+    "name": "filetype-mp3",
+    "css_class": "bi bi-filetype-mp3"
+  },
+  {
+    "name": "filetype-mp4",
+    "css_class": "bi bi-filetype-mp4"
+  },
+  {
+    "name": "filetype-otf",
+    "css_class": "bi bi-filetype-otf"
+  },
+  {
+    "name": "filetype-pdf",
+    "css_class": "bi bi-filetype-pdf"
+  },
+  {
+    "name": "filetype-php",
+    "css_class": "bi bi-filetype-php"
+  },
+  {
+    "name": "filetype-png",
+    "css_class": "bi bi-filetype-png"
+  },
+  {
+    "name": "filetype-ppt",
+    "css_class": "bi bi-filetype-ppt"
+  },
+  {
+    "name": "filetype-pptx",
+    "css_class": "bi bi-filetype-pptx"
+  },
+  {
+    "name": "filetype-psd",
+    "css_class": "bi bi-filetype-psd"
+  },
+  {
+    "name": "filetype-py",
+    "css_class": "bi bi-filetype-py"
+  },
+  {
+    "name": "filetype-raw",
+    "css_class": "bi bi-filetype-raw"
+  },
+  {
+    "name": "filetype-rb",
+    "css_class": "bi bi-filetype-rb"
+  },
+  {
+    "name": "filetype-sass",
+    "css_class": "bi bi-filetype-sass"
+  },
+  {
+    "name": "filetype-scss",
+    "css_class": "bi bi-filetype-scss"
+  },
+  {
+    "name": "filetype-sh",
+    "css_class": "bi bi-filetype-sh"
+  },
+  {
+    "name": "filetype-sql",
+    "css_class": "bi bi-filetype-sql"
+  },
+  {
+    "name": "filetype-svg",
+    "css_class": "bi bi-filetype-svg"
+  },
+  {
+    "name": "filetype-tiff",
+    "css_class": "bi bi-filetype-tiff"
+  },
+  {
+    "name": "filetype-tsx",
+    "css_class": "bi bi-filetype-tsx"
+  },
+  {
+    "name": "filetype-ttf",
+    "css_class": "bi bi-filetype-ttf"
+  },
+  {
+    "name": "filetype-txt",
+    "css_class": "bi bi-filetype-txt"
+  },
+  {
+    "name": "filetype-wav",
+    "css_class": "bi bi-filetype-wav"
+  },
+  {
+    "name": "filetype-woff",
+    "css_class": "bi bi-filetype-woff"
+  },
+  {
+    "name": "filetype-xls",
+    "css_class": "bi bi-filetype-xls"
+  },
+  {
+    "name": "filetype-xlsx",
+    "css_class": "bi bi-filetype-xlsx"
+  },
+  {
+    "name": "filetype-xml",
+    "css_class": "bi bi-filetype-xml"
+  },
+  {
+    "name": "filetype-yml",
+    "css_class": "bi bi-filetype-yml"
+  },
+  {
+    "name": "film",
+    "css_class": "bi bi-film"
+  },
+  {
+    "name": "filter",
+    "css_class": "bi bi-filter"
+  },
+  {
+    "name": "filter-circle",
+    "css_class": "bi bi-filter-circle"
+  },
+  {
+    "name": "filter-circle-fill",
+    "css_class": "bi bi-filter-circle-fill"
+  },
+  {
+    "name": "filter-left",
+    "css_class": "bi bi-filter-left"
+  },
+  {
+    "name": "filter-right",
+    "css_class": "bi bi-filter-right"
+  },
+  {
+    "name": "filter-square",
+    "css_class": "bi bi-filter-square"
+  },
+  {
+    "name": "filter-square-fill",
+    "css_class": "bi bi-filter-square-fill"
+  },
+  {
+    "name": "fingerprint",
+    "css_class": "bi bi-fingerprint"
+  },
+  {
+    "name": "fire",
+    "css_class": "bi bi-fire"
+  },
+  {
+    "name": "flag",
+    "css_class": "bi bi-flag"
+  },
+  {
+    "name": "flag-fill",
+    "css_class": "bi bi-flag-fill"
+  },
+  {
+    "name": "flask",
+    "css_class": "bi bi-flask"
+  },
+  {
+    "name": "flask-fill",
+    "css_class": "bi bi-flask-fill"
+  },
+  {
+    "name": "flask-florence",
+    "css_class": "bi bi-flask-florence"
+  },
+  {
+    "name": "flask-florence-fill",
+    "css_class": "bi bi-flask-florence-fill"
+  },
+  {
+    "name": "floppy",
+    "css_class": "bi bi-floppy"
+  },
+  {
+    "name": "floppy-fill",
+    "css_class": "bi bi-floppy-fill"
+  },
+  {
+    "name": "floppy2",
+    "css_class": "bi bi-floppy2"
+  },
+  {
+    "name": "floppy2-fill",
+    "css_class": "bi bi-floppy2-fill"
+  },
+  {
+    "name": "flower1",
+    "css_class": "bi bi-flower1"
+  },
+  {
+    "name": "flower2",
+    "css_class": "bi bi-flower2"
+  },
+  {
+    "name": "flower3",
+    "css_class": "bi bi-flower3"
+  },
+  {
+    "name": "folder",
+    "css_class": "bi bi-folder"
+  },
+  {
+    "name": "folder-check",
+    "css_class": "bi bi-folder-check"
+  },
+  {
+    "name": "folder-fill",
+    "css_class": "bi bi-folder-fill"
+  },
+  {
+    "name": "folder-minus",
+    "css_class": "bi bi-folder-minus"
+  },
+  {
+    "name": "folder-plus",
+    "css_class": "bi bi-folder-plus"
+  },
+  {
+    "name": "folder-symlink",
+    "css_class": "bi bi-folder-symlink"
+  },
+  {
+    "name": "folder-symlink-fill",
+    "css_class": "bi bi-folder-symlink-fill"
+  },
+  {
+    "name": "folder-x",
+    "css_class": "bi bi-folder-x"
+  },
+  {
+    "name": "folder2",
+    "css_class": "bi bi-folder2"
+  },
+  {
+    "name": "folder2-open",
+    "css_class": "bi bi-folder2-open"
+  },
+  {
+    "name": "fonts",
+    "css_class": "bi bi-fonts"
+  },
+  {
+    "name": "fork-knife",
+    "css_class": "bi bi-fork-knife"
+  },
+  {
+    "name": "forward",
+    "css_class": "bi bi-forward"
+  },
+  {
+    "name": "forward-fill",
+    "css_class": "bi bi-forward-fill"
+  },
+  {
+    "name": "front",
+    "css_class": "bi bi-front"
+  },
+  {
+    "name": "fuel-pump",
+    "css_class": "bi bi-fuel-pump"
+  },
+  {
+    "name": "fuel-pump-diesel",
+    "css_class": "bi bi-fuel-pump-diesel"
+  },
+  {
+    "name": "fuel-pump-diesel-fill",
+    "css_class": "bi bi-fuel-pump-diesel-fill"
+  },
+  {
+    "name": "fuel-pump-fill",
+    "css_class": "bi bi-fuel-pump-fill"
+  },
+  {
+    "name": "fullscreen",
+    "css_class": "bi bi-fullscreen"
+  },
+  {
+    "name": "fullscreen-exit",
+    "css_class": "bi bi-fullscreen-exit"
+  },
+  {
+    "name": "funnel",
+    "css_class": "bi bi-funnel"
+  },
+  {
+    "name": "funnel-fill",
+    "css_class": "bi bi-funnel-fill"
+  },
+  {
+    "name": "gear",
+    "css_class": "bi bi-gear"
+  },
+  {
+    "name": "gear-fill",
+    "css_class": "bi bi-gear-fill"
+  },
+  {
+    "name": "gear-wide",
+    "css_class": "bi bi-gear-wide"
+  },
+  {
+    "name": "gear-wide-connected",
+    "css_class": "bi bi-gear-wide-connected"
+  },
+  {
+    "name": "gem",
+    "css_class": "bi bi-gem"
+  },
+  {
+    "name": "gender-ambiguous",
+    "css_class": "bi bi-gender-ambiguous"
+  },
+  {
+    "name": "gender-female",
+    "css_class": "bi bi-gender-female"
+  },
+  {
+    "name": "gender-male",
+    "css_class": "bi bi-gender-male"
+  },
+  {
+    "name": "gender-neuter",
+    "css_class": "bi bi-gender-neuter"
+  },
+  {
+    "name": "gender-trans",
+    "css_class": "bi bi-gender-trans"
+  },
+  {
+    "name": "geo",
+    "css_class": "bi bi-geo"
+  },
+  {
+    "name": "geo-alt",
+    "css_class": "bi bi-geo-alt"
+  },
+  {
+    "name": "geo-alt-fill",
+    "css_class": "bi bi-geo-alt-fill"
+  },
+  {
+    "name": "geo-fill",
+    "css_class": "bi bi-geo-fill"
+  },
+  {
+    "name": "gift",
+    "css_class": "bi bi-gift"
+  },
+  {
+    "name": "gift-fill",
+    "css_class": "bi bi-gift-fill"
+  },
+  {
+    "name": "git",
+    "css_class": "bi bi-git"
+  },
+  {
+    "name": "github",
+    "css_class": "bi bi-github"
+  },
+  {
+    "name": "gitlab",
+    "css_class": "bi bi-gitlab"
+  },
+  {
+    "name": "globe",
+    "css_class": "bi bi-globe"
+  },
+  {
+    "name": "globe-americas",
+    "css_class": "bi bi-globe-americas"
+  },
+  {
+    "name": "globe-americas-fill",
+    "css_class": "bi bi-globe-americas-fill"
+  },
+  {
+    "name": "globe-asia-australia",
+    "css_class": "bi bi-globe-asia-australia"
+  },
+  {
+    "name": "globe-asia-australia-fill",
+    "css_class": "bi bi-globe-asia-australia-fill"
+  },
+  {
+    "name": "globe-central-south-asia",
+    "css_class": "bi bi-globe-central-south-asia"
+  },
+  {
+    "name": "globe-central-south-asia-fill",
+    "css_class": "bi bi-globe-central-south-asia-fill"
+  },
+  {
+    "name": "globe-europe-africa",
+    "css_class": "bi bi-globe-europe-africa"
+  },
+  {
+    "name": "globe-europe-africa-fill",
+    "css_class": "bi bi-globe-europe-africa-fill"
+  },
+  {
+    "name": "globe2",
+    "css_class": "bi bi-globe2"
+  },
+  {
+    "name": "google",
+    "css_class": "bi bi-google"
+  },
+  {
+    "name": "google-play",
+    "css_class": "bi bi-google-play"
+  },
+  {
+    "name": "gpu-card",
+    "css_class": "bi bi-gpu-card"
+  },
+  {
+    "name": "graph-down",
+    "css_class": "bi bi-graph-down"
+  },
+  {
+    "name": "graph-down-arrow",
+    "css_class": "bi bi-graph-down-arrow"
+  },
+  {
+    "name": "graph-up",
+    "css_class": "bi bi-graph-up"
+  },
+  {
+    "name": "graph-up-arrow",
+    "css_class": "bi bi-graph-up-arrow"
+  },
+  {
+    "name": "grid",
+    "css_class": "bi bi-grid"
+  },
+  {
+    "name": "grid-1x2",
+    "css_class": "bi bi-grid-1x2"
+  },
+  {
+    "name": "grid-1x2-fill",
+    "css_class": "bi bi-grid-1x2-fill"
+  },
+  {
+    "name": "grid-3x2",
+    "css_class": "bi bi-grid-3x2"
+  },
+  {
+    "name": "grid-3x2-gap",
+    "css_class": "bi bi-grid-3x2-gap"
+  },
+  {
+    "name": "grid-3x2-gap-fill",
+    "css_class": "bi bi-grid-3x2-gap-fill"
+  },
+  {
+    "name": "grid-3x3",
+    "css_class": "bi bi-grid-3x3"
+  },
+  {
+    "name": "grid-3x3-gap",
+    "css_class": "bi bi-grid-3x3-gap"
+  },
+  {
+    "name": "grid-3x3-gap-fill",
+    "css_class": "bi bi-grid-3x3-gap-fill"
+  },
+  {
+    "name": "grid-fill",
+    "css_class": "bi bi-grid-fill"
+  },
+  {
+    "name": "grip-horizontal",
+    "css_class": "bi bi-grip-horizontal"
+  },
+  {
+    "name": "grip-vertical",
+    "css_class": "bi bi-grip-vertical"
+  },
+  {
+    "name": "h-circle",
+    "css_class": "bi bi-h-circle"
+  },
+  {
+    "name": "h-circle-fill",
+    "css_class": "bi bi-h-circle-fill"
+  },
+  {
+    "name": "h-square",
+    "css_class": "bi bi-h-square"
+  },
+  {
+    "name": "h-square-fill",
+    "css_class": "bi bi-h-square-fill"
+  },
+  {
+    "name": "hammer",
+    "css_class": "bi bi-hammer"
+  },
+  {
+    "name": "hand-index",
+    "css_class": "bi bi-hand-index"
+  },
+  {
+    "name": "hand-index-fill",
+    "css_class": "bi bi-hand-index-fill"
+  },
+  {
+    "name": "hand-index-thumb",
+    "css_class": "bi bi-hand-index-thumb"
+  },
+  {
+    "name": "hand-index-thumb-fill",
+    "css_class": "bi bi-hand-index-thumb-fill"
+  },
+  {
+    "name": "hand-thumbs-down",
+    "css_class": "bi bi-hand-thumbs-down"
+  },
+  {
+    "name": "hand-thumbs-down-fill",
+    "css_class": "bi bi-hand-thumbs-down-fill"
+  },
+  {
+    "name": "hand-thumbs-up",
+    "css_class": "bi bi-hand-thumbs-up"
+  },
+  {
+    "name": "hand-thumbs-up-fill",
+    "css_class": "bi bi-hand-thumbs-up-fill"
+  },
+  {
+    "name": "handbag",
+    "css_class": "bi bi-handbag"
+  },
+  {
+    "name": "handbag-fill",
+    "css_class": "bi bi-handbag-fill"
+  },
+  {
+    "name": "hash",
+    "css_class": "bi bi-hash"
+  },
+  {
+    "name": "hdd",
+    "css_class": "bi bi-hdd"
+  },
+  {
+    "name": "hdd-fill",
+    "css_class": "bi bi-hdd-fill"
+  },
+  {
+    "name": "hdd-network",
+    "css_class": "bi bi-hdd-network"
+  },
+  {
+    "name": "hdd-network-fill",
+    "css_class": "bi bi-hdd-network-fill"
+  },
+  {
+    "name": "hdd-rack",
+    "css_class": "bi bi-hdd-rack"
+  },
+  {
+    "name": "hdd-rack-fill",
+    "css_class": "bi bi-hdd-rack-fill"
+  },
+  {
+    "name": "hdd-stack",
+    "css_class": "bi bi-hdd-stack"
+  },
+  {
+    "name": "hdd-stack-fill",
+    "css_class": "bi bi-hdd-stack-fill"
+  },
+  {
+    "name": "hdmi",
+    "css_class": "bi bi-hdmi"
+  },
+  {
+    "name": "hdmi-fill",
+    "css_class": "bi bi-hdmi-fill"
+  },
+  {
+    "name": "headphones",
+    "css_class": "bi bi-headphones"
+  },
+  {
+    "name": "headset",
+    "css_class": "bi bi-headset"
+  },
+  {
+    "name": "headset-vr",
+    "css_class": "bi bi-headset-vr"
+  },
+  {
+    "name": "heart",
+    "css_class": "bi bi-heart"
+  },
+  {
+    "name": "heart-arrow",
+    "css_class": "bi bi-heart-arrow"
+  },
+  {
+    "name": "heart-fill",
+    "css_class": "bi bi-heart-fill"
+  },
+  {
+    "name": "heart-half",
+    "css_class": "bi bi-heart-half"
+  },
+  {
+    "name": "heart-pulse",
+    "css_class": "bi bi-heart-pulse"
+  },
+  {
+    "name": "heart-pulse-fill",
+    "css_class": "bi bi-heart-pulse-fill"
+  },
+  {
+    "name": "heartbreak",
+    "css_class": "bi bi-heartbreak"
+  },
+  {
+    "name": "heartbreak-fill",
+    "css_class": "bi bi-heartbreak-fill"
+  },
+  {
+    "name": "hearts",
+    "css_class": "bi bi-hearts"
+  },
+  {
+    "name": "heptagon",
+    "css_class": "bi bi-heptagon"
+  },
+  {
+    "name": "heptagon-fill",
+    "css_class": "bi bi-heptagon-fill"
+  },
+  {
+    "name": "heptagon-half",
+    "css_class": "bi bi-heptagon-half"
+  },
+  {
+    "name": "hexagon",
+    "css_class": "bi bi-hexagon"
+  },
+  {
+    "name": "hexagon-fill",
+    "css_class": "bi bi-hexagon-fill"
+  },
+  {
+    "name": "hexagon-half",
+    "css_class": "bi bi-hexagon-half"
+  },
+  {
+    "name": "highlighter",
+    "css_class": "bi bi-highlighter"
+  },
+  {
+    "name": "highlights",
+    "css_class": "bi bi-highlights"
+  },
+  {
+    "name": "hospital",
+    "css_class": "bi bi-hospital"
+  },
+  {
+    "name": "hospital-fill",
+    "css_class": "bi bi-hospital-fill"
+  },
+  {
+    "name": "hourglass",
+    "css_class": "bi bi-hourglass"
+  },
+  {
+    "name": "hourglass-bottom",
+    "css_class": "bi bi-hourglass-bottom"
+  },
+  {
+    "name": "hourglass-split",
+    "css_class": "bi bi-hourglass-split"
+  },
+  {
+    "name": "hourglass-top",
+    "css_class": "bi bi-hourglass-top"
+  },
+  {
+    "name": "house",
+    "css_class": "bi bi-house"
+  },
+  {
+    "name": "house-add",
+    "css_class": "bi bi-house-add"
+  },
+  {
+    "name": "house-add-fill",
+    "css_class": "bi bi-house-add-fill"
+  },
+  {
+    "name": "house-check",
+    "css_class": "bi bi-house-check"
+  },
+  {
+    "name": "house-check-fill",
+    "css_class": "bi bi-house-check-fill"
+  },
+  {
+    "name": "house-dash",
+    "css_class": "bi bi-house-dash"
+  },
+  {
+    "name": "house-dash-fill",
+    "css_class": "bi bi-house-dash-fill"
+  },
+  {
+    "name": "house-door",
+    "css_class": "bi bi-house-door"
+  },
+  {
+    "name": "house-door-fill",
+    "css_class": "bi bi-house-door-fill"
+  },
+  {
+    "name": "house-down",
+    "css_class": "bi bi-house-down"
+  },
+  {
+    "name": "house-down-fill",
+    "css_class": "bi bi-house-down-fill"
+  },
+  {
+    "name": "house-exclamation",
+    "css_class": "bi bi-house-exclamation"
+  },
+  {
+    "name": "house-exclamation-fill",
+    "css_class": "bi bi-house-exclamation-fill"
+  },
+  {
+    "name": "house-fill",
+    "css_class": "bi bi-house-fill"
+  },
+  {
+    "name": "house-gear",
+    "css_class": "bi bi-house-gear"
+  },
+  {
+    "name": "house-gear-fill",
+    "css_class": "bi bi-house-gear-fill"
+  },
+  {
+    "name": "house-heart",
+    "css_class": "bi bi-house-heart"
+  },
+  {
+    "name": "house-heart-fill",
+    "css_class": "bi bi-house-heart-fill"
+  },
+  {
+    "name": "house-lock",
+    "css_class": "bi bi-house-lock"
+  },
+  {
+    "name": "house-lock-fill",
+    "css_class": "bi bi-house-lock-fill"
+  },
+  {
+    "name": "house-slash",
+    "css_class": "bi bi-house-slash"
+  },
+  {
+    "name": "house-slash-fill",
+    "css_class": "bi bi-house-slash-fill"
+  },
+  {
+    "name": "house-up",
+    "css_class": "bi bi-house-up"
+  },
+  {
+    "name": "house-up-fill",
+    "css_class": "bi bi-house-up-fill"
+  },
+  {
+    "name": "house-x",
+    "css_class": "bi bi-house-x"
+  },
+  {
+    "name": "house-x-fill",
+    "css_class": "bi bi-house-x-fill"
+  },
+  {
+    "name": "houses",
+    "css_class": "bi bi-houses"
+  },
+  {
+    "name": "houses-fill",
+    "css_class": "bi bi-houses-fill"
+  },
+  {
+    "name": "hr",
+    "css_class": "bi bi-hr"
+  },
+  {
+    "name": "hurricane",
+    "css_class": "bi bi-hurricane"
+  },
+  {
+    "name": "hypnotize",
+    "css_class": "bi bi-hypnotize"
+  },
+  {
+    "name": "image",
+    "css_class": "bi bi-image"
+  },
+  {
+    "name": "image-alt",
+    "css_class": "bi bi-image-alt"
+  },
+  {
+    "name": "image-fill",
+    "css_class": "bi bi-image-fill"
+  },
+  {
+    "name": "images",
+    "css_class": "bi bi-images"
+  },
+  {
+    "name": "inbox",
+    "css_class": "bi bi-inbox"
+  },
+  {
+    "name": "inbox-fill",
+    "css_class": "bi bi-inbox-fill"
+  },
+  {
+    "name": "inboxes",
+    "css_class": "bi bi-inboxes"
+  },
+  {
+    "name": "inboxes-fill",
+    "css_class": "bi bi-inboxes-fill"
+  },
+  {
+    "name": "incognito",
+    "css_class": "bi bi-incognito"
+  },
+  {
+    "name": "indent",
+    "css_class": "bi bi-indent"
+  },
+  {
+    "name": "infinity",
+    "css_class": "bi bi-infinity"
+  },
+  {
+    "name": "info",
+    "css_class": "bi bi-info"
+  },
+  {
+    "name": "info-circle",
+    "css_class": "bi bi-info-circle"
+  },
+  {
+    "name": "info-circle-fill",
+    "css_class": "bi bi-info-circle-fill"
+  },
+  {
+    "name": "info-lg",
+    "css_class": "bi bi-info-lg"
+  },
+  {
+    "name": "info-square",
+    "css_class": "bi bi-info-square"
+  },
+  {
+    "name": "info-square-fill",
+    "css_class": "bi bi-info-square-fill"
+  },
+  {
+    "name": "input-cursor",
+    "css_class": "bi bi-input-cursor"
+  },
+  {
+    "name": "input-cursor-text",
+    "css_class": "bi bi-input-cursor-text"
+  },
+  {
+    "name": "instagram",
+    "css_class": "bi bi-instagram"
+  },
+  {
+    "name": "intersect",
+    "css_class": "bi bi-intersect"
+  },
+  {
+    "name": "javascript",
+    "css_class": "bi bi-javascript"
+  },
+  {
+    "name": "journal",
+    "css_class": "bi bi-journal"
+  },
+  {
+    "name": "journal-album",
+    "css_class": "bi bi-journal-album"
+  },
+  {
+    "name": "journal-arrow-down",
+    "css_class": "bi bi-journal-arrow-down"
+  },
+  {
+    "name": "journal-arrow-up",
+    "css_class": "bi bi-journal-arrow-up"
+  },
+  {
+    "name": "journal-bookmark",
+    "css_class": "bi bi-journal-bookmark"
+  },
+  {
+    "name": "journal-bookmark-fill",
+    "css_class": "bi bi-journal-bookmark-fill"
+  },
+  {
+    "name": "journal-check",
+    "css_class": "bi bi-journal-check"
+  },
+  {
+    "name": "journal-code",
+    "css_class": "bi bi-journal-code"
+  },
+  {
+    "name": "journal-medical",
+    "css_class": "bi bi-journal-medical"
+  },
+  {
+    "name": "journal-minus",
+    "css_class": "bi bi-journal-minus"
+  },
+  {
+    "name": "journal-plus",
+    "css_class": "bi bi-journal-plus"
+  },
+  {
+    "name": "journal-richtext",
+    "css_class": "bi bi-journal-richtext"
+  },
+  {
+    "name": "journal-text",
+    "css_class": "bi bi-journal-text"
+  },
+  {
+    "name": "journal-x",
+    "css_class": "bi bi-journal-x"
+  },
+  {
+    "name": "journals",
+    "css_class": "bi bi-journals"
+  },
+  {
+    "name": "joystick",
+    "css_class": "bi bi-joystick"
+  },
+  {
+    "name": "justify",
+    "css_class": "bi bi-justify"
+  },
+  {
+    "name": "justify-left",
+    "css_class": "bi bi-justify-left"
+  },
+  {
+    "name": "justify-right",
+    "css_class": "bi bi-justify-right"
+  },
+  {
+    "name": "kanban",
+    "css_class": "bi bi-kanban"
+  },
+  {
+    "name": "kanban-fill",
+    "css_class": "bi bi-kanban-fill"
+  },
+  {
+    "name": "key",
+    "css_class": "bi bi-key"
+  },
+  {
+    "name": "key-fill",
+    "css_class": "bi bi-key-fill"
+  },
+  {
+    "name": "keyboard",
+    "css_class": "bi bi-keyboard"
+  },
+  {
+    "name": "keyboard-fill",
+    "css_class": "bi bi-keyboard-fill"
+  },
+  {
+    "name": "ladder",
+    "css_class": "bi bi-ladder"
+  },
+  {
+    "name": "lamp",
+    "css_class": "bi bi-lamp"
+  },
+  {
+    "name": "lamp-fill",
+    "css_class": "bi bi-lamp-fill"
+  },
+  {
+    "name": "laptop",
+    "css_class": "bi bi-laptop"
+  },
+  {
+    "name": "laptop-fill",
+    "css_class": "bi bi-laptop-fill"
+  },
+  {
+    "name": "layer-backward",
+    "css_class": "bi bi-layer-backward"
+  },
+  {
+    "name": "layer-forward",
+    "css_class": "bi bi-layer-forward"
+  },
+  {
+    "name": "layers",
+    "css_class": "bi bi-layers"
+  },
+  {
+    "name": "layers-fill",
+    "css_class": "bi bi-layers-fill"
+  },
+  {
+    "name": "layers-half",
+    "css_class": "bi bi-layers-half"
+  },
+  {
+    "name": "layout-sidebar",
+    "css_class": "bi bi-layout-sidebar"
+  },
+  {
+    "name": "layout-sidebar-inset",
+    "css_class": "bi bi-layout-sidebar-inset"
+  },
+  {
+    "name": "layout-sidebar-inset-reverse",
+    "css_class": "bi bi-layout-sidebar-inset-reverse"
+  },
+  {
+    "name": "layout-sidebar-reverse",
+    "css_class": "bi bi-layout-sidebar-reverse"
+  },
+  {
+    "name": "layout-split",
+    "css_class": "bi bi-layout-split"
+  },
+  {
+    "name": "layout-text-sidebar",
+    "css_class": "bi bi-layout-text-sidebar"
+  },
+  {
+    "name": "layout-text-sidebar-reverse",
+    "css_class": "bi bi-layout-text-sidebar-reverse"
+  },
+  {
+    "name": "layout-text-window",
+    "css_class": "bi bi-layout-text-window"
+  },
+  {
+    "name": "layout-text-window-reverse",
+    "css_class": "bi bi-layout-text-window-reverse"
+  },
+  {
+    "name": "layout-three-columns",
+    "css_class": "bi bi-layout-three-columns"
+  },
+  {
+    "name": "layout-wtf",
+    "css_class": "bi bi-layout-wtf"
+  },
+  {
+    "name": "leaf",
+    "css_class": "bi bi-leaf"
+  },
+  {
+    "name": "leaf-fill",
+    "css_class": "bi bi-leaf-fill"
+  },
+  {
+    "name": "life-preserver",
+    "css_class": "bi bi-life-preserver"
+  },
+  {
+    "name": "lightbulb",
+    "css_class": "bi bi-lightbulb"
+  },
+  {
+    "name": "lightbulb-fill",
+    "css_class": "bi bi-lightbulb-fill"
+  },
+  {
+    "name": "lightbulb-off",
+    "css_class": "bi bi-lightbulb-off"
+  },
+  {
+    "name": "lightbulb-off-fill",
+    "css_class": "bi bi-lightbulb-off-fill"
+  },
+  {
+    "name": "lightning",
+    "css_class": "bi bi-lightning"
+  },
+  {
+    "name": "lightning-charge",
+    "css_class": "bi bi-lightning-charge"
+  },
+  {
+    "name": "lightning-charge-fill",
+    "css_class": "bi bi-lightning-charge-fill"
+  },
+  {
+    "name": "lightning-fill",
+    "css_class": "bi bi-lightning-fill"
+  },
+  {
+    "name": "line",
+    "css_class": "bi bi-line"
+  },
+  {
+    "name": "link",
+    "css_class": "bi bi-link"
+  },
+  {
+    "name": "link-45deg",
+    "css_class": "bi bi-link-45deg"
+  },
+  {
+    "name": "linkedin",
+    "css_class": "bi bi-linkedin"
+  },
+  {
+    "name": "list",
+    "css_class": "bi bi-list"
+  },
+  {
+    "name": "list-check",
+    "css_class": "bi bi-list-check"
+  },
+  {
+    "name": "list-columns",
+    "css_class": "bi bi-list-columns"
+  },
+  {
+    "name": "list-columns-reverse",
+    "css_class": "bi bi-list-columns-reverse"
+  },
+  {
+    "name": "list-nested",
+    "css_class": "bi bi-list-nested"
+  },
+  {
+    "name": "list-ol",
+    "css_class": "bi bi-list-ol"
+  },
+  {
+    "name": "list-stars",
+    "css_class": "bi bi-list-stars"
+  },
+  {
+    "name": "list-task",
+    "css_class": "bi bi-list-task"
+  },
+  {
+    "name": "list-ul",
+    "css_class": "bi bi-list-ul"
+  },
+  {
+    "name": "lock",
+    "css_class": "bi bi-lock"
+  },
+  {
+    "name": "lock-fill",
+    "css_class": "bi bi-lock-fill"
+  },
+  {
+    "name": "luggage",
+    "css_class": "bi bi-luggage"
+  },
+  {
+    "name": "luggage-fill",
+    "css_class": "bi bi-luggage-fill"
+  },
+  {
+    "name": "lungs",
+    "css_class": "bi bi-lungs"
+  },
+  {
+    "name": "lungs-fill",
+    "css_class": "bi bi-lungs-fill"
+  },
+  {
+    "name": "magic",
+    "css_class": "bi bi-magic"
+  },
+  {
+    "name": "magnet",
+    "css_class": "bi bi-magnet"
+  },
+  {
+    "name": "magnet-fill",
+    "css_class": "bi bi-magnet-fill"
+  },
+  {
+    "name": "mailbox",
+    "css_class": "bi bi-mailbox"
+  },
+  {
+    "name": "mailbox-flag",
+    "css_class": "bi bi-mailbox-flag"
+  },
+  {
+    "name": "mailbox2",
+    "css_class": "bi bi-mailbox2"
+  },
+  {
+    "name": "mailbox2-flag",
+    "css_class": "bi bi-mailbox2-flag"
+  },
+  {
+    "name": "map",
+    "css_class": "bi bi-map"
+  },
+  {
+    "name": "map-fill",
+    "css_class": "bi bi-map-fill"
+  },
+  {
+    "name": "markdown",
+    "css_class": "bi bi-markdown"
+  },
+  {
+    "name": "markdown-fill",
+    "css_class": "bi bi-markdown-fill"
+  },
+  {
+    "name": "marker-tip",
+    "css_class": "bi bi-marker-tip"
+  },
+  {
+    "name": "mask",
+    "css_class": "bi bi-mask"
+  },
+  {
+    "name": "mastodon",
+    "css_class": "bi bi-mastodon"
+  },
+  {
+    "name": "measuring-cup",
+    "css_class": "bi bi-measuring-cup"
+  },
+  {
+    "name": "measuring-cup-fill",
+    "css_class": "bi bi-measuring-cup-fill"
+  },
+  {
+    "name": "medium",
+    "css_class": "bi bi-medium"
+  },
+  {
+    "name": "megaphone",
+    "css_class": "bi bi-megaphone"
+  },
+  {
+    "name": "megaphone-fill",
+    "css_class": "bi bi-megaphone-fill"
+  },
+  {
+    "name": "memory",
+    "css_class": "bi bi-memory"
+  },
+  {
+    "name": "menu-app",
+    "css_class": "bi bi-menu-app"
+  },
+  {
+    "name": "menu-app-fill",
+    "css_class": "bi bi-menu-app-fill"
+  },
+  {
+    "name": "menu-button",
+    "css_class": "bi bi-menu-button"
+  },
+  {
+    "name": "menu-button-fill",
+    "css_class": "bi bi-menu-button-fill"
+  },
+  {
+    "name": "menu-button-wide",
+    "css_class": "bi bi-menu-button-wide"
+  },
+  {
+    "name": "menu-button-wide-fill",
+    "css_class": "bi bi-menu-button-wide-fill"
+  },
+  {
+    "name": "menu-down",
+    "css_class": "bi bi-menu-down"
+  },
+  {
+    "name": "menu-up",
+    "css_class": "bi bi-menu-up"
+  },
+  {
+    "name": "messenger",
+    "css_class": "bi bi-messenger"
+  },
+  {
+    "name": "meta",
+    "css_class": "bi bi-meta"
+  },
+  {
+    "name": "mic",
+    "css_class": "bi bi-mic"
+  },
+  {
+    "name": "mic-fill",
+    "css_class": "bi bi-mic-fill"
+  },
+  {
+    "name": "mic-mute",
+    "css_class": "bi bi-mic-mute"
+  },
+  {
+    "name": "mic-mute-fill",
+    "css_class": "bi bi-mic-mute-fill"
+  },
+  {
+    "name": "microsoft",
+    "css_class": "bi bi-microsoft"
+  },
+  {
+    "name": "microsoft-teams",
+    "css_class": "bi bi-microsoft-teams"
+  },
+  {
+    "name": "minecart",
+    "css_class": "bi bi-minecart"
+  },
+  {
+    "name": "minecart-loaded",
+    "css_class": "bi bi-minecart-loaded"
+  },
+  {
+    "name": "modem",
+    "css_class": "bi bi-modem"
+  },
+  {
+    "name": "modem-fill",
+    "css_class": "bi bi-modem-fill"
+  },
+  {
+    "name": "moisture",
+    "css_class": "bi bi-moisture"
+  },
+  {
+    "name": "moon",
+    "css_class": "bi bi-moon"
+  },
+  {
+    "name": "moon-fill",
+    "css_class": "bi bi-moon-fill"
+  },
+  {
+    "name": "moon-stars",
+    "css_class": "bi bi-moon-stars"
+  },
+  {
+    "name": "moon-stars-fill",
+    "css_class": "bi bi-moon-stars-fill"
+  },
+  {
+    "name": "mortarboard",
+    "css_class": "bi bi-mortarboard"
+  },
+  {
+    "name": "mortarboard-fill",
+    "css_class": "bi bi-mortarboard-fill"
+  },
+  {
+    "name": "motherboard",
+    "css_class": "bi bi-motherboard"
+  },
+  {
+    "name": "motherboard-fill",
+    "css_class": "bi bi-motherboard-fill"
+  },
+  {
+    "name": "mouse",
+    "css_class": "bi bi-mouse"
+  },
+  {
+    "name": "mouse-fill",
+    "css_class": "bi bi-mouse-fill"
+  },
+  {
+    "name": "mouse2",
+    "css_class": "bi bi-mouse2"
+  },
+  {
+    "name": "mouse2-fill",
+    "css_class": "bi bi-mouse2-fill"
+  },
+  {
+    "name": "mouse3",
+    "css_class": "bi bi-mouse3"
+  },
+  {
+    "name": "mouse3-fill",
+    "css_class": "bi bi-mouse3-fill"
+  },
+  {
+    "name": "music-note",
+    "css_class": "bi bi-music-note"
+  },
+  {
+    "name": "music-note-beamed",
+    "css_class": "bi bi-music-note-beamed"
+  },
+  {
+    "name": "music-note-list",
+    "css_class": "bi bi-music-note-list"
+  },
+  {
+    "name": "music-player",
+    "css_class": "bi bi-music-player"
+  },
+  {
+    "name": "music-player-fill",
+    "css_class": "bi bi-music-player-fill"
+  },
+  {
+    "name": "newspaper",
+    "css_class": "bi bi-newspaper"
+  },
+  {
+    "name": "nintendo-switch",
+    "css_class": "bi bi-nintendo-switch"
+  },
+  {
+    "name": "node-minus",
+    "css_class": "bi bi-node-minus"
+  },
+  {
+    "name": "node-minus-fill",
+    "css_class": "bi bi-node-minus-fill"
+  },
+  {
+    "name": "node-plus",
+    "css_class": "bi bi-node-plus"
+  },
+  {
+    "name": "node-plus-fill",
+    "css_class": "bi bi-node-plus-fill"
+  },
+  {
+    "name": "noise-reduction",
+    "css_class": "bi bi-noise-reduction"
+  },
+  {
+    "name": "nut",
+    "css_class": "bi bi-nut"
+  },
+  {
+    "name": "nut-fill",
+    "css_class": "bi bi-nut-fill"
+  },
+  {
+    "name": "nvidia",
+    "css_class": "bi bi-nvidia"
+  },
+  {
+    "name": "nvme",
+    "css_class": "bi bi-nvme"
+  },
+  {
+    "name": "nvme-fill",
+    "css_class": "bi bi-nvme-fill"
+  },
+  {
+    "name": "octagon",
+    "css_class": "bi bi-octagon"
+  },
+  {
+    "name": "octagon-fill",
+    "css_class": "bi bi-octagon-fill"
+  },
+  {
+    "name": "octagon-half",
+    "css_class": "bi bi-octagon-half"
+  },
+  {
+    "name": "openai",
+    "css_class": "bi bi-openai"
+  },
+  {
+    "name": "opencollective",
+    "css_class": "bi bi-opencollective"
+  },
+  {
+    "name": "optical-audio",
+    "css_class": "bi bi-optical-audio"
+  },
+  {
+    "name": "optical-audio-fill",
+    "css_class": "bi bi-optical-audio-fill"
+  },
+  {
+    "name": "option",
+    "css_class": "bi bi-option"
+  },
+  {
+    "name": "outlet",
+    "css_class": "bi bi-outlet"
+  },
+  {
+    "name": "p-circle",
+    "css_class": "bi bi-p-circle"
+  },
+  {
+    "name": "p-circle-fill",
+    "css_class": "bi bi-p-circle-fill"
+  },
+  {
+    "name": "p-square",
+    "css_class": "bi bi-p-square"
+  },
+  {
+    "name": "p-square-fill",
+    "css_class": "bi bi-p-square-fill"
+  },
+  {
+    "name": "paint-bucket",
+    "css_class": "bi bi-paint-bucket"
+  },
+  {
+    "name": "palette",
+    "css_class": "bi bi-palette"
+  },
+  {
+    "name": "palette-fill",
+    "css_class": "bi bi-palette-fill"
+  },
+  {
+    "name": "palette2",
+    "css_class": "bi bi-palette2"
+  },
+  {
+    "name": "paperclip",
+    "css_class": "bi bi-paperclip"
+  },
+  {
+    "name": "paragraph",
+    "css_class": "bi bi-paragraph"
+  },
+  {
+    "name": "pass",
+    "css_class": "bi bi-pass"
+  },
+  {
+    "name": "pass-fill",
+    "css_class": "bi bi-pass-fill"
+  },
+  {
+    "name": "passport",
+    "css_class": "bi bi-passport"
+  },
+  {
+    "name": "passport-fill",
+    "css_class": "bi bi-passport-fill"
+  },
+  {
+    "name": "patch-check",
+    "css_class": "bi bi-patch-check"
+  },
+  {
+    "name": "patch-check-fill",
+    "css_class": "bi bi-patch-check-fill"
+  },
+  {
+    "name": "patch-exclamation",
+    "css_class": "bi bi-patch-exclamation"
+  },
+  {
+    "name": "patch-exclamation-fill",
+    "css_class": "bi bi-patch-exclamation-fill"
+  },
+  {
+    "name": "patch-minus",
+    "css_class": "bi bi-patch-minus"
+  },
+  {
+    "name": "patch-minus-fill",
+    "css_class": "bi bi-patch-minus-fill"
+  },
+  {
+    "name": "patch-plus",
+    "css_class": "bi bi-patch-plus"
+  },
+  {
+    "name": "patch-plus-fill",
+    "css_class": "bi bi-patch-plus-fill"
+  },
+  {
+    "name": "patch-question",
+    "css_class": "bi bi-patch-question"
+  },
+  {
+    "name": "patch-question-fill",
+    "css_class": "bi bi-patch-question-fill"
+  },
+  {
+    "name": "pause",
+    "css_class": "bi bi-pause"
+  },
+  {
+    "name": "pause-btn",
+    "css_class": "bi bi-pause-btn"
+  },
+  {
+    "name": "pause-btn-fill",
+    "css_class": "bi bi-pause-btn-fill"
+  },
+  {
+    "name": "pause-circle",
+    "css_class": "bi bi-pause-circle"
+  },
+  {
+    "name": "pause-circle-fill",
+    "css_class": "bi bi-pause-circle-fill"
+  },
+  {
+    "name": "pause-fill",
+    "css_class": "bi bi-pause-fill"
+  },
+  {
+    "name": "paypal",
+    "css_class": "bi bi-paypal"
+  },
+  {
+    "name": "pc",
+    "css_class": "bi bi-pc"
+  },
+  {
+    "name": "pc-display",
+    "css_class": "bi bi-pc-display"
+  },
+  {
+    "name": "pc-display-horizontal",
+    "css_class": "bi bi-pc-display-horizontal"
+  },
+  {
+    "name": "pc-horizontal",
+    "css_class": "bi bi-pc-horizontal"
+  },
+  {
+    "name": "pci-card",
+    "css_class": "bi bi-pci-card"
+  },
+  {
+    "name": "pci-card-network",
+    "css_class": "bi bi-pci-card-network"
+  },
+  {
+    "name": "pci-card-sound",
+    "css_class": "bi bi-pci-card-sound"
+  },
+  {
+    "name": "peace",
+    "css_class": "bi bi-peace"
+  },
+  {
+    "name": "peace-fill",
+    "css_class": "bi bi-peace-fill"
+  },
+  {
+    "name": "pen",
+    "css_class": "bi bi-pen"
+  },
+  {
+    "name": "pen-fill",
+    "css_class": "bi bi-pen-fill"
+  },
+  {
+    "name": "pencil",
+    "css_class": "bi bi-pencil"
+  },
+  {
+    "name": "pencil-fill",
+    "css_class": "bi bi-pencil-fill"
+  },
+  {
+    "name": "pencil-square",
+    "css_class": "bi bi-pencil-square"
+  },
+  {
+    "name": "pentagon",
+    "css_class": "bi bi-pentagon"
+  },
+  {
+    "name": "pentagon-fill",
+    "css_class": "bi bi-pentagon-fill"
+  },
+  {
+    "name": "pentagon-half",
+    "css_class": "bi bi-pentagon-half"
+  },
+  {
+    "name": "people",
+    "css_class": "bi bi-people"
+  },
+  {
+    "name": "people-fill",
+    "css_class": "bi bi-people-fill"
+  },
+  {
+    "name": "percent",
+    "css_class": "bi bi-percent"
+  },
+  {
+    "name": "perplexity",
+    "css_class": "bi bi-perplexity"
+  },
+  {
+    "name": "person",
+    "css_class": "bi bi-person"
+  },
+  {
+    "name": "person-add",
+    "css_class": "bi bi-person-add"
+  },
+  {
+    "name": "person-arms-up",
+    "css_class": "bi bi-person-arms-up"
+  },
+  {
+    "name": "person-badge",
+    "css_class": "bi bi-person-badge"
+  },
+  {
+    "name": "person-badge-fill",
+    "css_class": "bi bi-person-badge-fill"
+  },
+  {
+    "name": "person-bounding-box",
+    "css_class": "bi bi-person-bounding-box"
+  },
+  {
+    "name": "person-check",
+    "css_class": "bi bi-person-check"
+  },
+  {
+    "name": "person-check-fill",
+    "css_class": "bi bi-person-check-fill"
+  },
+  {
+    "name": "person-circle",
+    "css_class": "bi bi-person-circle"
+  },
+  {
+    "name": "person-dash",
+    "css_class": "bi bi-person-dash"
+  },
+  {
+    "name": "person-dash-fill",
+    "css_class": "bi bi-person-dash-fill"
+  },
+  {
+    "name": "person-down",
+    "css_class": "bi bi-person-down"
+  },
+  {
+    "name": "person-exclamation",
+    "css_class": "bi bi-person-exclamation"
+  },
+  {
+    "name": "person-fill",
+    "css_class": "bi bi-person-fill"
+  },
+  {
+    "name": "person-fill-add",
+    "css_class": "bi bi-person-fill-add"
+  },
+  {
+    "name": "person-fill-check",
+    "css_class": "bi bi-person-fill-check"
+  },
+  {
+    "name": "person-fill-dash",
+    "css_class": "bi bi-person-fill-dash"
+  },
+  {
+    "name": "person-fill-down",
+    "css_class": "bi bi-person-fill-down"
+  },
+  {
+    "name": "person-fill-exclamation",
+    "css_class": "bi bi-person-fill-exclamation"
+  },
+  {
+    "name": "person-fill-gear",
+    "css_class": "bi bi-person-fill-gear"
+  },
+  {
+    "name": "person-fill-lock",
+    "css_class": "bi bi-person-fill-lock"
+  },
+  {
+    "name": "person-fill-slash",
+    "css_class": "bi bi-person-fill-slash"
+  },
+  {
+    "name": "person-fill-up",
+    "css_class": "bi bi-person-fill-up"
+  },
+  {
+    "name": "person-fill-x",
+    "css_class": "bi bi-person-fill-x"
+  },
+  {
+    "name": "person-gear",
+    "css_class": "bi bi-person-gear"
+  },
+  {
+    "name": "person-heart",
+    "css_class": "bi bi-person-heart"
+  },
+  {
+    "name": "person-hearts",
+    "css_class": "bi bi-person-hearts"
+  },
+  {
+    "name": "person-lines-fill",
+    "css_class": "bi bi-person-lines-fill"
+  },
+  {
+    "name": "person-lock",
+    "css_class": "bi bi-person-lock"
+  },
+  {
+    "name": "person-plus",
+    "css_class": "bi bi-person-plus"
+  },
+  {
+    "name": "person-plus-fill",
+    "css_class": "bi bi-person-plus-fill"
+  },
+  {
+    "name": "person-raised-hand",
+    "css_class": "bi bi-person-raised-hand"
+  },
+  {
+    "name": "person-rolodex",
+    "css_class": "bi bi-person-rolodex"
+  },
+  {
+    "name": "person-slash",
+    "css_class": "bi bi-person-slash"
+  },
+  {
+    "name": "person-square",
+    "css_class": "bi bi-person-square"
+  },
+  {
+    "name": "person-standing",
+    "css_class": "bi bi-person-standing"
+  },
+  {
+    "name": "person-standing-dress",
+    "css_class": "bi bi-person-standing-dress"
+  },
+  {
+    "name": "person-up",
+    "css_class": "bi bi-person-up"
+  },
+  {
+    "name": "person-vcard",
+    "css_class": "bi bi-person-vcard"
+  },
+  {
+    "name": "person-vcard-fill",
+    "css_class": "bi bi-person-vcard-fill"
+  },
+  {
+    "name": "person-video",
+    "css_class": "bi bi-person-video"
+  },
+  {
+    "name": "person-video2",
+    "css_class": "bi bi-person-video2"
+  },
+  {
+    "name": "person-video3",
+    "css_class": "bi bi-person-video3"
+  },
+  {
+    "name": "person-walking",
+    "css_class": "bi bi-person-walking"
+  },
+  {
+    "name": "person-wheelchair",
+    "css_class": "bi bi-person-wheelchair"
+  },
+  {
+    "name": "person-workspace",
+    "css_class": "bi bi-person-workspace"
+  },
+  {
+    "name": "person-x",
+    "css_class": "bi bi-person-x"
+  },
+  {
+    "name": "person-x-fill",
+    "css_class": "bi bi-person-x-fill"
+  },
+  {
+    "name": "phone",
+    "css_class": "bi bi-phone"
+  },
+  {
+    "name": "phone-fill",
+    "css_class": "bi bi-phone-fill"
+  },
+  {
+    "name": "phone-flip",
+    "css_class": "bi bi-phone-flip"
+  },
+  {
+    "name": "phone-landscape",
+    "css_class": "bi bi-phone-landscape"
+  },
+  {
+    "name": "phone-landscape-fill",
+    "css_class": "bi bi-phone-landscape-fill"
+  },
+  {
+    "name": "phone-vibrate",
+    "css_class": "bi bi-phone-vibrate"
+  },
+  {
+    "name": "phone-vibrate-fill",
+    "css_class": "bi bi-phone-vibrate-fill"
+  },
+  {
+    "name": "pie-chart",
+    "css_class": "bi bi-pie-chart"
+  },
+  {
+    "name": "pie-chart-fill",
+    "css_class": "bi bi-pie-chart-fill"
+  },
+  {
+    "name": "piggy-bank",
+    "css_class": "bi bi-piggy-bank"
+  },
+  {
+    "name": "piggy-bank-fill",
+    "css_class": "bi bi-piggy-bank-fill"
+  },
+  {
+    "name": "pin",
+    "css_class": "bi bi-pin"
+  },
+  {
+    "name": "pin-angle",
+    "css_class": "bi bi-pin-angle"
+  },
+  {
+    "name": "pin-angle-fill",
+    "css_class": "bi bi-pin-angle-fill"
+  },
+  {
+    "name": "pin-fill",
+    "css_class": "bi bi-pin-fill"
+  },
+  {
+    "name": "pin-map",
+    "css_class": "bi bi-pin-map"
+  },
+  {
+    "name": "pin-map-fill",
+    "css_class": "bi bi-pin-map-fill"
+  },
+  {
+    "name": "pinterest",
+    "css_class": "bi bi-pinterest"
+  },
+  {
+    "name": "pip",
+    "css_class": "bi bi-pip"
+  },
+  {
+    "name": "pip-fill",
+    "css_class": "bi bi-pip-fill"
+  },
+  {
+    "name": "play",
+    "css_class": "bi bi-play"
+  },
+  {
+    "name": "play-btn",
+    "css_class": "bi bi-play-btn"
+  },
+  {
+    "name": "play-btn-fill",
+    "css_class": "bi bi-play-btn-fill"
+  },
+  {
+    "name": "play-circle",
+    "css_class": "bi bi-play-circle"
+  },
+  {
+    "name": "play-circle-fill",
+    "css_class": "bi bi-play-circle-fill"
+  },
+  {
+    "name": "play-fill",
+    "css_class": "bi bi-play-fill"
+  },
+  {
+    "name": "playstation",
+    "css_class": "bi bi-playstation"
+  },
+  {
+    "name": "plug",
+    "css_class": "bi bi-plug"
+  },
+  {
+    "name": "plug-fill",
+    "css_class": "bi bi-plug-fill"
+  },
+  {
+    "name": "plugin",
+    "css_class": "bi bi-plugin"
+  },
+  {
+    "name": "plus",
+    "css_class": "bi bi-plus"
+  },
+  {
+    "name": "plus-circle",
+    "css_class": "bi bi-plus-circle"
+  },
+  {
+    "name": "plus-circle-dotted",
+    "css_class": "bi bi-plus-circle-dotted"
+  },
+  {
+    "name": "plus-circle-fill",
+    "css_class": "bi bi-plus-circle-fill"
+  },
+  {
+    "name": "plus-lg",
+    "css_class": "bi bi-plus-lg"
+  },
+  {
+    "name": "plus-slash-minus",
+    "css_class": "bi bi-plus-slash-minus"
+  },
+  {
+    "name": "plus-square",
+    "css_class": "bi bi-plus-square"
+  },
+  {
+    "name": "plus-square-dotted",
+    "css_class": "bi bi-plus-square-dotted"
+  },
+  {
+    "name": "plus-square-fill",
+    "css_class": "bi bi-plus-square-fill"
+  },
+  {
+    "name": "postage",
+    "css_class": "bi bi-postage"
+  },
+  {
+    "name": "postage-fill",
+    "css_class": "bi bi-postage-fill"
+  },
+  {
+    "name": "postage-heart",
+    "css_class": "bi bi-postage-heart"
+  },
+  {
+    "name": "postage-heart-fill",
+    "css_class": "bi bi-postage-heart-fill"
+  },
+  {
+    "name": "postcard",
+    "css_class": "bi bi-postcard"
+  },
+  {
+    "name": "postcard-fill",
+    "css_class": "bi bi-postcard-fill"
+  },
+  {
+    "name": "postcard-heart",
+    "css_class": "bi bi-postcard-heart"
+  },
+  {
+    "name": "postcard-heart-fill",
+    "css_class": "bi bi-postcard-heart-fill"
+  },
+  {
+    "name": "power",
+    "css_class": "bi bi-power"
+  },
+  {
+    "name": "prescription",
+    "css_class": "bi bi-prescription"
+  },
+  {
+    "name": "prescription2",
+    "css_class": "bi bi-prescription2"
+  },
+  {
+    "name": "printer",
+    "css_class": "bi bi-printer"
+  },
+  {
+    "name": "printer-fill",
+    "css_class": "bi bi-printer-fill"
+  },
+  {
+    "name": "projector",
+    "css_class": "bi bi-projector"
+  },
+  {
+    "name": "projector-fill",
+    "css_class": "bi bi-projector-fill"
+  },
+  {
+    "name": "puzzle",
+    "css_class": "bi bi-puzzle"
+  },
+  {
+    "name": "puzzle-fill",
+    "css_class": "bi bi-puzzle-fill"
+  },
+  {
+    "name": "qr-code",
+    "css_class": "bi bi-qr-code"
+  },
+  {
+    "name": "qr-code-scan",
+    "css_class": "bi bi-qr-code-scan"
+  },
+  {
+    "name": "question",
+    "css_class": "bi bi-question"
+  },
+  {
+    "name": "question-circle",
+    "css_class": "bi bi-question-circle"
+  },
+  {
+    "name": "question-circle-fill",
+    "css_class": "bi bi-question-circle-fill"
+  },
+  {
+    "name": "question-diamond",
+    "css_class": "bi bi-question-diamond"
+  },
+  {
+    "name": "question-diamond-fill",
+    "css_class": "bi bi-question-diamond-fill"
+  },
+  {
+    "name": "question-lg",
+    "css_class": "bi bi-question-lg"
+  },
+  {
+    "name": "question-octagon",
+    "css_class": "bi bi-question-octagon"
+  },
+  {
+    "name": "question-octagon-fill",
+    "css_class": "bi bi-question-octagon-fill"
+  },
+  {
+    "name": "question-square",
+    "css_class": "bi bi-question-square"
+  },
+  {
+    "name": "question-square-fill",
+    "css_class": "bi bi-question-square-fill"
+  },
+  {
+    "name": "quora",
+    "css_class": "bi bi-quora"
+  },
+  {
+    "name": "quote",
+    "css_class": "bi bi-quote"
+  },
+  {
+    "name": "r-circle",
+    "css_class": "bi bi-r-circle"
+  },
+  {
+    "name": "r-circle-fill",
+    "css_class": "bi bi-r-circle-fill"
+  },
+  {
+    "name": "r-square",
+    "css_class": "bi bi-r-square"
+  },
+  {
+    "name": "r-square-fill",
+    "css_class": "bi bi-r-square-fill"
+  },
+  {
+    "name": "radar",
+    "css_class": "bi bi-radar"
+  },
+  {
+    "name": "radioactive",
+    "css_class": "bi bi-radioactive"
+  },
+  {
+    "name": "rainbow",
+    "css_class": "bi bi-rainbow"
+  },
+  {
+    "name": "receipt",
+    "css_class": "bi bi-receipt"
+  },
+  {
+    "name": "receipt-cutoff",
+    "css_class": "bi bi-receipt-cutoff"
+  },
+  {
+    "name": "reception-0",
+    "css_class": "bi bi-reception-0"
+  },
+  {
+    "name": "reception-1",
+    "css_class": "bi bi-reception-1"
+  },
+  {
+    "name": "reception-2",
+    "css_class": "bi bi-reception-2"
+  },
+  {
+    "name": "reception-3",
+    "css_class": "bi bi-reception-3"
+  },
+  {
+    "name": "reception-4",
+    "css_class": "bi bi-reception-4"
+  },
+  {
+    "name": "record",
+    "css_class": "bi bi-record"
+  },
+  {
+    "name": "record-btn",
+    "css_class": "bi bi-record-btn"
+  },
+  {
+    "name": "record-btn-fill",
+    "css_class": "bi bi-record-btn-fill"
+  },
+  {
+    "name": "record-circle",
+    "css_class": "bi bi-record-circle"
+  },
+  {
+    "name": "record-circle-fill",
+    "css_class": "bi bi-record-circle-fill"
+  },
+  {
+    "name": "record-fill",
+    "css_class": "bi bi-record-fill"
+  },
+  {
+    "name": "record2",
+    "css_class": "bi bi-record2"
+  },
+  {
+    "name": "record2-fill",
+    "css_class": "bi bi-record2-fill"
+  },
+  {
+    "name": "recycle",
+    "css_class": "bi bi-recycle"
+  },
+  {
+    "name": "reddit",
+    "css_class": "bi bi-reddit"
+  },
+  {
+    "name": "regex",
+    "css_class": "bi bi-regex"
+  },
+  {
+    "name": "repeat",
+    "css_class": "bi bi-repeat"
+  },
+  {
+    "name": "repeat-1",
+    "css_class": "bi bi-repeat-1"
+  },
+  {
+    "name": "reply",
+    "css_class": "bi bi-reply"
+  },
+  {
+    "name": "reply-all",
+    "css_class": "bi bi-reply-all"
+  },
+  {
+    "name": "reply-all-fill",
+    "css_class": "bi bi-reply-all-fill"
+  },
+  {
+    "name": "reply-fill",
+    "css_class": "bi bi-reply-fill"
+  },
+  {
+    "name": "rewind",
+    "css_class": "bi bi-rewind"
+  },
+  {
+    "name": "rewind-btn",
+    "css_class": "bi bi-rewind-btn"
+  },
+  {
+    "name": "rewind-btn-fill",
+    "css_class": "bi bi-rewind-btn-fill"
+  },
+  {
+    "name": "rewind-circle",
+    "css_class": "bi bi-rewind-circle"
+  },
+  {
+    "name": "rewind-circle-fill",
+    "css_class": "bi bi-rewind-circle-fill"
+  },
+  {
+    "name": "rewind-fill",
+    "css_class": "bi bi-rewind-fill"
+  },
+  {
+    "name": "robot",
+    "css_class": "bi bi-robot"
+  },
+  {
+    "name": "rocket",
+    "css_class": "bi bi-rocket"
+  },
+  {
+    "name": "rocket-fill",
+    "css_class": "bi bi-rocket-fill"
+  },
+  {
+    "name": "rocket-takeoff",
+    "css_class": "bi bi-rocket-takeoff"
+  },
+  {
+    "name": "rocket-takeoff-fill",
+    "css_class": "bi bi-rocket-takeoff-fill"
+  },
+  {
+    "name": "router",
+    "css_class": "bi bi-router"
+  },
+  {
+    "name": "router-fill",
+    "css_class": "bi bi-router-fill"
+  },
+  {
+    "name": "rss",
+    "css_class": "bi bi-rss"
+  },
+  {
+    "name": "rss-fill",
+    "css_class": "bi bi-rss-fill"
+  },
+  {
+    "name": "rulers",
+    "css_class": "bi bi-rulers"
+  },
+  {
+    "name": "safe",
+    "css_class": "bi bi-safe"
+  },
+  {
+    "name": "safe-fill",
+    "css_class": "bi bi-safe-fill"
+  },
+  {
+    "name": "safe2",
+    "css_class": "bi bi-safe2"
+  },
+  {
+    "name": "safe2-fill",
+    "css_class": "bi bi-safe2-fill"
+  },
+  {
+    "name": "save",
+    "css_class": "bi bi-save"
+  },
+  {
+    "name": "save-fill",
+    "css_class": "bi bi-save-fill"
+  },
+  {
+    "name": "save2",
+    "css_class": "bi bi-save2"
+  },
+  {
+    "name": "save2-fill",
+    "css_class": "bi bi-save2-fill"
+  },
+  {
+    "name": "scissors",
+    "css_class": "bi bi-scissors"
+  },
+  {
+    "name": "scooter",
+    "css_class": "bi bi-scooter"
+  },
+  {
+    "name": "screwdriver",
+    "css_class": "bi bi-screwdriver"
+  },
+  {
+    "name": "sd-card",
+    "css_class": "bi bi-sd-card"
+  },
+  {
+    "name": "sd-card-fill",
+    "css_class": "bi bi-sd-card-fill"
+  },
+  {
+    "name": "search",
+    "css_class": "bi bi-search"
+  },
+  {
+    "name": "search-heart",
+    "css_class": "bi bi-search-heart"
+  },
+  {
+    "name": "search-heart-fill",
+    "css_class": "bi bi-search-heart-fill"
+  },
+  {
+    "name": "segmented-nav",
+    "css_class": "bi bi-segmented-nav"
+  },
+  {
+    "name": "send",
+    "css_class": "bi bi-send"
+  },
+  {
+    "name": "send-arrow-down",
+    "css_class": "bi bi-send-arrow-down"
+  },
+  {
+    "name": "send-arrow-down-fill",
+    "css_class": "bi bi-send-arrow-down-fill"
+  },
+  {
+    "name": "send-arrow-up",
+    "css_class": "bi bi-send-arrow-up"
+  },
+  {
+    "name": "send-arrow-up-fill",
+    "css_class": "bi bi-send-arrow-up-fill"
+  },
+  {
+    "name": "send-check",
+    "css_class": "bi bi-send-check"
+  },
+  {
+    "name": "send-check-fill",
+    "css_class": "bi bi-send-check-fill"
+  },
+  {
+    "name": "send-dash",
+    "css_class": "bi bi-send-dash"
+  },
+  {
+    "name": "send-dash-fill",
+    "css_class": "bi bi-send-dash-fill"
+  },
+  {
+    "name": "send-exclamation",
+    "css_class": "bi bi-send-exclamation"
+  },
+  {
+    "name": "send-exclamation-fill",
+    "css_class": "bi bi-send-exclamation-fill"
+  },
+  {
+    "name": "send-fill",
+    "css_class": "bi bi-send-fill"
+  },
+  {
+    "name": "send-plus",
+    "css_class": "bi bi-send-plus"
+  },
+  {
+    "name": "send-plus-fill",
+    "css_class": "bi bi-send-plus-fill"
+  },
+  {
+    "name": "send-slash",
+    "css_class": "bi bi-send-slash"
+  },
+  {
+    "name": "send-slash-fill",
+    "css_class": "bi bi-send-slash-fill"
+  },
+  {
+    "name": "send-x",
+    "css_class": "bi bi-send-x"
+  },
+  {
+    "name": "send-x-fill",
+    "css_class": "bi bi-send-x-fill"
+  },
+  {
+    "name": "server",
+    "css_class": "bi bi-server"
+  },
+  {
+    "name": "shadows",
+    "css_class": "bi bi-shadows"
+  },
+  {
+    "name": "share",
+    "css_class": "bi bi-share"
+  },
+  {
+    "name": "share-fill",
+    "css_class": "bi bi-share-fill"
+  },
+  {
+    "name": "shield",
+    "css_class": "bi bi-shield"
+  },
+  {
+    "name": "shield-check",
+    "css_class": "bi bi-shield-check"
+  },
+  {
+    "name": "shield-exclamation",
+    "css_class": "bi bi-shield-exclamation"
+  },
+  {
+    "name": "shield-fill",
+    "css_class": "bi bi-shield-fill"
+  },
+  {
+    "name": "shield-fill-check",
+    "css_class": "bi bi-shield-fill-check"
+  },
+  {
+    "name": "shield-fill-exclamation",
+    "css_class": "bi bi-shield-fill-exclamation"
+  },
+  {
+    "name": "shield-fill-minus",
+    "css_class": "bi bi-shield-fill-minus"
+  },
+  {
+    "name": "shield-fill-plus",
+    "css_class": "bi bi-shield-fill-plus"
+  },
+  {
+    "name": "shield-fill-x",
+    "css_class": "bi bi-shield-fill-x"
+  },
+  {
+    "name": "shield-lock",
+    "css_class": "bi bi-shield-lock"
+  },
+  {
+    "name": "shield-lock-fill",
+    "css_class": "bi bi-shield-lock-fill"
+  },
+  {
+    "name": "shield-minus",
+    "css_class": "bi bi-shield-minus"
+  },
+  {
+    "name": "shield-plus",
+    "css_class": "bi bi-shield-plus"
+  },
+  {
+    "name": "shield-shaded",
+    "css_class": "bi bi-shield-shaded"
+  },
+  {
+    "name": "shield-slash",
+    "css_class": "bi bi-shield-slash"
+  },
+  {
+    "name": "shield-slash-fill",
+    "css_class": "bi bi-shield-slash-fill"
+  },
+  {
+    "name": "shield-x",
+    "css_class": "bi bi-shield-x"
+  },
+  {
+    "name": "shift",
+    "css_class": "bi bi-shift"
+  },
+  {
+    "name": "shift-fill",
+    "css_class": "bi bi-shift-fill"
+  },
+  {
+    "name": "shop",
+    "css_class": "bi bi-shop"
+  },
+  {
+    "name": "shop-window",
+    "css_class": "bi bi-shop-window"
+  },
+  {
+    "name": "shuffle",
+    "css_class": "bi bi-shuffle"
+  },
+  {
+    "name": "sign-dead-end",
+    "css_class": "bi bi-sign-dead-end"
+  },
+  {
+    "name": "sign-dead-end-fill",
+    "css_class": "bi bi-sign-dead-end-fill"
+  },
+  {
+    "name": "sign-do-not-enter",
+    "css_class": "bi bi-sign-do-not-enter"
+  },
+  {
+    "name": "sign-do-not-enter-fill",
+    "css_class": "bi bi-sign-do-not-enter-fill"
+  },
+  {
+    "name": "sign-intersection",
+    "css_class": "bi bi-sign-intersection"
+  },
+  {
+    "name": "sign-intersection-fill",
+    "css_class": "bi bi-sign-intersection-fill"
+  },
+  {
+    "name": "sign-intersection-side",
+    "css_class": "bi bi-sign-intersection-side"
+  },
+  {
+    "name": "sign-intersection-side-fill",
+    "css_class": "bi bi-sign-intersection-side-fill"
+  },
+  {
+    "name": "sign-intersection-t",
+    "css_class": "bi bi-sign-intersection-t"
+  },
+  {
+    "name": "sign-intersection-t-fill",
+    "css_class": "bi bi-sign-intersection-t-fill"
+  },
+  {
+    "name": "sign-intersection-y",
+    "css_class": "bi bi-sign-intersection-y"
+  },
+  {
+    "name": "sign-intersection-y-fill",
+    "css_class": "bi bi-sign-intersection-y-fill"
+  },
+  {
+    "name": "sign-merge-left",
+    "css_class": "bi bi-sign-merge-left"
+  },
+  {
+    "name": "sign-merge-left-fill",
+    "css_class": "bi bi-sign-merge-left-fill"
+  },
+  {
+    "name": "sign-merge-right",
+    "css_class": "bi bi-sign-merge-right"
+  },
+  {
+    "name": "sign-merge-right-fill",
+    "css_class": "bi bi-sign-merge-right-fill"
+  },
+  {
+    "name": "sign-no-left-turn",
+    "css_class": "bi bi-sign-no-left-turn"
+  },
+  {
+    "name": "sign-no-left-turn-fill",
+    "css_class": "bi bi-sign-no-left-turn-fill"
+  },
+  {
+    "name": "sign-no-parking",
+    "css_class": "bi bi-sign-no-parking"
+  },
+  {
+    "name": "sign-no-parking-fill",
+    "css_class": "bi bi-sign-no-parking-fill"
+  },
+  {
+    "name": "sign-no-right-turn",
+    "css_class": "bi bi-sign-no-right-turn"
+  },
+  {
+    "name": "sign-no-right-turn-fill",
+    "css_class": "bi bi-sign-no-right-turn-fill"
+  },
+  {
+    "name": "sign-railroad",
+    "css_class": "bi bi-sign-railroad"
+  },
+  {
+    "name": "sign-railroad-fill",
+    "css_class": "bi bi-sign-railroad-fill"
+  },
+  {
+    "name": "sign-stop",
+    "css_class": "bi bi-sign-stop"
+  },
+  {
+    "name": "sign-stop-fill",
+    "css_class": "bi bi-sign-stop-fill"
+  },
+  {
+    "name": "sign-stop-lights",
+    "css_class": "bi bi-sign-stop-lights"
+  },
+  {
+    "name": "sign-stop-lights-fill",
+    "css_class": "bi bi-sign-stop-lights-fill"
+  },
+  {
+    "name": "sign-turn-left",
+    "css_class": "bi bi-sign-turn-left"
+  },
+  {
+    "name": "sign-turn-left-fill",
+    "css_class": "bi bi-sign-turn-left-fill"
+  },
+  {
+    "name": "sign-turn-right",
+    "css_class": "bi bi-sign-turn-right"
+  },
+  {
+    "name": "sign-turn-right-fill",
+    "css_class": "bi bi-sign-turn-right-fill"
+  },
+  {
+    "name": "sign-turn-slight-left",
+    "css_class": "bi bi-sign-turn-slight-left"
+  },
+  {
+    "name": "sign-turn-slight-left-fill",
+    "css_class": "bi bi-sign-turn-slight-left-fill"
+  },
+  {
+    "name": "sign-turn-slight-right",
+    "css_class": "bi bi-sign-turn-slight-right"
+  },
+  {
+    "name": "sign-turn-slight-right-fill",
+    "css_class": "bi bi-sign-turn-slight-right-fill"
+  },
+  {
+    "name": "sign-yield",
+    "css_class": "bi bi-sign-yield"
+  },
+  {
+    "name": "sign-yield-fill",
+    "css_class": "bi bi-sign-yield-fill"
+  },
+  {
+    "name": "signal",
+    "css_class": "bi bi-signal"
+  },
+  {
+    "name": "signpost",
+    "css_class": "bi bi-signpost"
+  },
+  {
+    "name": "signpost-2",
+    "css_class": "bi bi-signpost-2"
+  },
+  {
+    "name": "signpost-2-fill",
+    "css_class": "bi bi-signpost-2-fill"
+  },
+  {
+    "name": "signpost-fill",
+    "css_class": "bi bi-signpost-fill"
+  },
+  {
+    "name": "signpost-split",
+    "css_class": "bi bi-signpost-split"
+  },
+  {
+    "name": "signpost-split-fill",
+    "css_class": "bi bi-signpost-split-fill"
+  },
+  {
+    "name": "sim",
+    "css_class": "bi bi-sim"
+  },
+  {
+    "name": "sim-fill",
+    "css_class": "bi bi-sim-fill"
+  },
+  {
+    "name": "sim-slash",
+    "css_class": "bi bi-sim-slash"
+  },
+  {
+    "name": "sim-slash-fill",
+    "css_class": "bi bi-sim-slash-fill"
+  },
+  {
+    "name": "sina-weibo",
+    "css_class": "bi bi-sina-weibo"
+  },
+  {
+    "name": "skip-backward",
+    "css_class": "bi bi-skip-backward"
+  },
+  {
+    "name": "skip-backward-btn",
+    "css_class": "bi bi-skip-backward-btn"
+  },
+  {
+    "name": "skip-backward-btn-fill",
+    "css_class": "bi bi-skip-backward-btn-fill"
+  },
+  {
+    "name": "skip-backward-circle",
+    "css_class": "bi bi-skip-backward-circle"
+  },
+  {
+    "name": "skip-backward-circle-fill",
+    "css_class": "bi bi-skip-backward-circle-fill"
+  },
+  {
+    "name": "skip-backward-fill",
+    "css_class": "bi bi-skip-backward-fill"
+  },
+  {
+    "name": "skip-end",
+    "css_class": "bi bi-skip-end"
+  },
+  {
+    "name": "skip-end-btn",
+    "css_class": "bi bi-skip-end-btn"
+  },
+  {
+    "name": "skip-end-btn-fill",
+    "css_class": "bi bi-skip-end-btn-fill"
+  },
+  {
+    "name": "skip-end-circle",
+    "css_class": "bi bi-skip-end-circle"
+  },
+  {
+    "name": "skip-end-circle-fill",
+    "css_class": "bi bi-skip-end-circle-fill"
+  },
+  {
+    "name": "skip-end-fill",
+    "css_class": "bi bi-skip-end-fill"
+  },
+  {
+    "name": "skip-forward",
+    "css_class": "bi bi-skip-forward"
+  },
+  {
+    "name": "skip-forward-btn",
+    "css_class": "bi bi-skip-forward-btn"
+  },
+  {
+    "name": "skip-forward-btn-fill",
+    "css_class": "bi bi-skip-forward-btn-fill"
+  },
+  {
+    "name": "skip-forward-circle",
+    "css_class": "bi bi-skip-forward-circle"
+  },
+  {
+    "name": "skip-forward-circle-fill",
+    "css_class": "bi bi-skip-forward-circle-fill"
+  },
+  {
+    "name": "skip-forward-fill",
+    "css_class": "bi bi-skip-forward-fill"
+  },
+  {
+    "name": "skip-start",
+    "css_class": "bi bi-skip-start"
+  },
+  {
+    "name": "skip-start-btn",
+    "css_class": "bi bi-skip-start-btn"
+  },
+  {
+    "name": "skip-start-btn-fill",
+    "css_class": "bi bi-skip-start-btn-fill"
+  },
+  {
+    "name": "skip-start-circle",
+    "css_class": "bi bi-skip-start-circle"
+  },
+  {
+    "name": "skip-start-circle-fill",
+    "css_class": "bi bi-skip-start-circle-fill"
+  },
+  {
+    "name": "skip-start-fill",
+    "css_class": "bi bi-skip-start-fill"
+  },
+  {
+    "name": "skype",
+    "css_class": "bi bi-skype"
+  },
+  {
+    "name": "slack",
+    "css_class": "bi bi-slack"
+  },
+  {
+    "name": "slash",
+    "css_class": "bi bi-slash"
+  },
+  {
+    "name": "slash-circle",
+    "css_class": "bi bi-slash-circle"
+  },
+  {
+    "name": "slash-circle-fill",
+    "css_class": "bi bi-slash-circle-fill"
+  },
+  {
+    "name": "slash-lg",
+    "css_class": "bi bi-slash-lg"
+  },
+  {
+    "name": "slash-square",
+    "css_class": "bi bi-slash-square"
+  },
+  {
+    "name": "slash-square-fill",
+    "css_class": "bi bi-slash-square-fill"
+  },
+  {
+    "name": "sliders",
+    "css_class": "bi bi-sliders"
+  },
+  {
+    "name": "sliders2",
+    "css_class": "bi bi-sliders2"
+  },
+  {
+    "name": "sliders2-vertical",
+    "css_class": "bi bi-sliders2-vertical"
+  },
+  {
+    "name": "smartwatch",
+    "css_class": "bi bi-smartwatch"
+  },
+  {
+    "name": "snapchat",
+    "css_class": "bi bi-snapchat"
+  },
+  {
+    "name": "snow",
+    "css_class": "bi bi-snow"
+  },
+  {
+    "name": "snow2",
+    "css_class": "bi bi-snow2"
+  },
+  {
+    "name": "snow3",
+    "css_class": "bi bi-snow3"
+  },
+  {
+    "name": "sort-alpha-down",
+    "css_class": "bi bi-sort-alpha-down"
+  },
+  {
+    "name": "sort-alpha-down-alt",
+    "css_class": "bi bi-sort-alpha-down-alt"
+  },
+  {
+    "name": "sort-alpha-up",
+    "css_class": "bi bi-sort-alpha-up"
+  },
+  {
+    "name": "sort-alpha-up-alt",
+    "css_class": "bi bi-sort-alpha-up-alt"
+  },
+  {
+    "name": "sort-down",
+    "css_class": "bi bi-sort-down"
+  },
+  {
+    "name": "sort-down-alt",
+    "css_class": "bi bi-sort-down-alt"
+  },
+  {
+    "name": "sort-numeric-down",
+    "css_class": "bi bi-sort-numeric-down"
+  },
+  {
+    "name": "sort-numeric-down-alt",
+    "css_class": "bi bi-sort-numeric-down-alt"
+  },
+  {
+    "name": "sort-numeric-up",
+    "css_class": "bi bi-sort-numeric-up"
+  },
+  {
+    "name": "sort-numeric-up-alt",
+    "css_class": "bi bi-sort-numeric-up-alt"
+  },
+  {
+    "name": "sort-up",
+    "css_class": "bi bi-sort-up"
+  },
+  {
+    "name": "sort-up-alt",
+    "css_class": "bi bi-sort-up-alt"
+  },
+  {
+    "name": "soundwave",
+    "css_class": "bi bi-soundwave"
+  },
+  {
+    "name": "sourceforge",
+    "css_class": "bi bi-sourceforge"
+  },
+  {
+    "name": "speaker",
+    "css_class": "bi bi-speaker"
+  },
+  {
+    "name": "speaker-fill",
+    "css_class": "bi bi-speaker-fill"
+  },
+  {
+    "name": "speedometer",
+    "css_class": "bi bi-speedometer"
+  },
+  {
+    "name": "speedometer2",
+    "css_class": "bi bi-speedometer2"
+  },
+  {
+    "name": "spellcheck",
+    "css_class": "bi bi-spellcheck"
+  },
+  {
+    "name": "spotify",
+    "css_class": "bi bi-spotify"
+  },
+  {
+    "name": "square",
+    "css_class": "bi bi-square"
+  },
+  {
+    "name": "square-fill",
+    "css_class": "bi bi-square-fill"
+  },
+  {
+    "name": "square-half",
+    "css_class": "bi bi-square-half"
+  },
+  {
+    "name": "stack",
+    "css_class": "bi bi-stack"
+  },
+  {
+    "name": "stack-overflow",
+    "css_class": "bi bi-stack-overflow"
+  },
+  {
+    "name": "star",
+    "css_class": "bi bi-star"
+  },
+  {
+    "name": "star-fill",
+    "css_class": "bi bi-star-fill"
+  },
+  {
+    "name": "star-half",
+    "css_class": "bi bi-star-half"
+  },
+  {
+    "name": "stars",
+    "css_class": "bi bi-stars"
+  },
+  {
+    "name": "steam",
+    "css_class": "bi bi-steam"
+  },
+  {
+    "name": "stickies",
+    "css_class": "bi bi-stickies"
+  },
+  {
+    "name": "stickies-fill",
+    "css_class": "bi bi-stickies-fill"
+  },
+  {
+    "name": "sticky",
+    "css_class": "bi bi-sticky"
+  },
+  {
+    "name": "sticky-fill",
+    "css_class": "bi bi-sticky-fill"
+  },
+  {
+    "name": "stop",
+    "css_class": "bi bi-stop"
+  },
+  {
+    "name": "stop-btn",
+    "css_class": "bi bi-stop-btn"
+  },
+  {
+    "name": "stop-btn-fill",
+    "css_class": "bi bi-stop-btn-fill"
+  },
+  {
+    "name": "stop-circle",
+    "css_class": "bi bi-stop-circle"
+  },
+  {
+    "name": "stop-circle-fill",
+    "css_class": "bi bi-stop-circle-fill"
+  },
+  {
+    "name": "stop-fill",
+    "css_class": "bi bi-stop-fill"
+  },
+  {
+    "name": "stoplights",
+    "css_class": "bi bi-stoplights"
+  },
+  {
+    "name": "stoplights-fill",
+    "css_class": "bi bi-stoplights-fill"
+  },
+  {
+    "name": "stopwatch",
+    "css_class": "bi bi-stopwatch"
+  },
+  {
+    "name": "stopwatch-fill",
+    "css_class": "bi bi-stopwatch-fill"
+  },
+  {
+    "name": "strava",
+    "css_class": "bi bi-strava"
+  },
+  {
+    "name": "stripe",
+    "css_class": "bi bi-stripe"
+  },
+  {
+    "name": "subscript",
+    "css_class": "bi bi-subscript"
+  },
+  {
+    "name": "substack",
+    "css_class": "bi bi-substack"
+  },
+  {
+    "name": "subtract",
+    "css_class": "bi bi-subtract"
+  },
+  {
+    "name": "suit-club",
+    "css_class": "bi bi-suit-club"
+  },
+  {
+    "name": "suit-club-fill",
+    "css_class": "bi bi-suit-club-fill"
+  },
+  {
+    "name": "suit-diamond",
+    "css_class": "bi bi-suit-diamond"
+  },
+  {
+    "name": "suit-diamond-fill",
+    "css_class": "bi bi-suit-diamond-fill"
+  },
+  {
+    "name": "suit-heart",
+    "css_class": "bi bi-suit-heart"
+  },
+  {
+    "name": "suit-heart-fill",
+    "css_class": "bi bi-suit-heart-fill"
+  },
+  {
+    "name": "suit-spade",
+    "css_class": "bi bi-suit-spade"
+  },
+  {
+    "name": "suit-spade-fill",
+    "css_class": "bi bi-suit-spade-fill"
+  },
+  {
+    "name": "suitcase",
+    "css_class": "bi bi-suitcase"
+  },
+  {
+    "name": "suitcase-fill",
+    "css_class": "bi bi-suitcase-fill"
+  },
+  {
+    "name": "suitcase-lg",
+    "css_class": "bi bi-suitcase-lg"
+  },
+  {
+    "name": "suitcase-lg-fill",
+    "css_class": "bi bi-suitcase-lg-fill"
+  },
+  {
+    "name": "suitcase2",
+    "css_class": "bi bi-suitcase2"
+  },
+  {
+    "name": "suitcase2-fill",
+    "css_class": "bi bi-suitcase2-fill"
+  },
+  {
+    "name": "sun",
+    "css_class": "bi bi-sun"
+  },
+  {
+    "name": "sun-fill",
+    "css_class": "bi bi-sun-fill"
+  },
+  {
+    "name": "sunglasses",
+    "css_class": "bi bi-sunglasses"
+  },
+  {
+    "name": "sunrise",
+    "css_class": "bi bi-sunrise"
+  },
+  {
+    "name": "sunrise-fill",
+    "css_class": "bi bi-sunrise-fill"
+  },
+  {
+    "name": "sunset",
+    "css_class": "bi bi-sunset"
+  },
+  {
+    "name": "sunset-fill",
+    "css_class": "bi bi-sunset-fill"
+  },
+  {
+    "name": "superscript",
+    "css_class": "bi bi-superscript"
+  },
+  {
+    "name": "symmetry-horizontal",
+    "css_class": "bi bi-symmetry-horizontal"
+  },
+  {
+    "name": "symmetry-vertical",
+    "css_class": "bi bi-symmetry-vertical"
+  },
+  {
+    "name": "table",
+    "css_class": "bi bi-table"
+  },
+  {
+    "name": "tablet",
+    "css_class": "bi bi-tablet"
+  },
+  {
+    "name": "tablet-fill",
+    "css_class": "bi bi-tablet-fill"
+  },
+  {
+    "name": "tablet-landscape",
+    "css_class": "bi bi-tablet-landscape"
+  },
+  {
+    "name": "tablet-landscape-fill",
+    "css_class": "bi bi-tablet-landscape-fill"
+  },
+  {
+    "name": "tag",
+    "css_class": "bi bi-tag"
+  },
+  {
+    "name": "tag-fill",
+    "css_class": "bi bi-tag-fill"
+  },
+  {
+    "name": "tags",
+    "css_class": "bi bi-tags"
+  },
+  {
+    "name": "tags-fill",
+    "css_class": "bi bi-tags-fill"
+  },
+  {
+    "name": "taxi-front",
+    "css_class": "bi bi-taxi-front"
+  },
+  {
+    "name": "taxi-front-fill",
+    "css_class": "bi bi-taxi-front-fill"
+  },
+  {
+    "name": "telegram",
+    "css_class": "bi bi-telegram"
+  },
+  {
+    "name": "telephone",
+    "css_class": "bi bi-telephone"
+  },
+  {
+    "name": "telephone-fill",
+    "css_class": "bi bi-telephone-fill"
+  },
+  {
+    "name": "telephone-forward",
+    "css_class": "bi bi-telephone-forward"
+  },
+  {
+    "name": "telephone-forward-fill",
+    "css_class": "bi bi-telephone-forward-fill"
+  },
+  {
+    "name": "telephone-inbound",
+    "css_class": "bi bi-telephone-inbound"
+  },
+  {
+    "name": "telephone-inbound-fill",
+    "css_class": "bi bi-telephone-inbound-fill"
+  },
+  {
+    "name": "telephone-minus",
+    "css_class": "bi bi-telephone-minus"
+  },
+  {
+    "name": "telephone-minus-fill",
+    "css_class": "bi bi-telephone-minus-fill"
+  },
+  {
+    "name": "telephone-outbound",
+    "css_class": "bi bi-telephone-outbound"
+  },
+  {
+    "name": "telephone-outbound-fill",
+    "css_class": "bi bi-telephone-outbound-fill"
+  },
+  {
+    "name": "telephone-plus",
+    "css_class": "bi bi-telephone-plus"
+  },
+  {
+    "name": "telephone-plus-fill",
+    "css_class": "bi bi-telephone-plus-fill"
+  },
+  {
+    "name": "telephone-x",
+    "css_class": "bi bi-telephone-x"
+  },
+  {
+    "name": "telephone-x-fill",
+    "css_class": "bi bi-telephone-x-fill"
+  },
+  {
+    "name": "tencent-qq",
+    "css_class": "bi bi-tencent-qq"
+  },
+  {
+    "name": "terminal",
+    "css_class": "bi bi-terminal"
+  },
+  {
+    "name": "terminal-dash",
+    "css_class": "bi bi-terminal-dash"
+  },
+  {
+    "name": "terminal-fill",
+    "css_class": "bi bi-terminal-fill"
+  },
+  {
+    "name": "terminal-plus",
+    "css_class": "bi bi-terminal-plus"
+  },
+  {
+    "name": "terminal-split",
+    "css_class": "bi bi-terminal-split"
+  },
+  {
+    "name": "terminal-x",
+    "css_class": "bi bi-terminal-x"
+  },
+  {
+    "name": "text-center",
+    "css_class": "bi bi-text-center"
+  },
+  {
+    "name": "text-indent-left",
+    "css_class": "bi bi-text-indent-left"
+  },
+  {
+    "name": "text-indent-right",
+    "css_class": "bi bi-text-indent-right"
+  },
+  {
+    "name": "text-left",
+    "css_class": "bi bi-text-left"
+  },
+  {
+    "name": "text-paragraph",
+    "css_class": "bi bi-text-paragraph"
+  },
+  {
+    "name": "text-right",
+    "css_class": "bi bi-text-right"
+  },
+  {
+    "name": "text-wrap",
+    "css_class": "bi bi-text-wrap"
+  },
+  {
+    "name": "textarea",
+    "css_class": "bi bi-textarea"
+  },
+  {
+    "name": "textarea-resize",
+    "css_class": "bi bi-textarea-resize"
+  },
+  {
+    "name": "textarea-t",
+    "css_class": "bi bi-textarea-t"
+  },
+  {
+    "name": "thermometer",
+    "css_class": "bi bi-thermometer"
+  },
+  {
+    "name": "thermometer-half",
+    "css_class": "bi bi-thermometer-half"
+  },
+  {
+    "name": "thermometer-high",
+    "css_class": "bi bi-thermometer-high"
+  },
+  {
+    "name": "thermometer-low",
+    "css_class": "bi bi-thermometer-low"
+  },
+  {
+    "name": "thermometer-snow",
+    "css_class": "bi bi-thermometer-snow"
+  },
+  {
+    "name": "thermometer-sun",
+    "css_class": "bi bi-thermometer-sun"
+  },
+  {
+    "name": "threads",
+    "css_class": "bi bi-threads"
+  },
+  {
+    "name": "threads-fill",
+    "css_class": "bi bi-threads-fill"
+  },
+  {
+    "name": "three-dots",
+    "css_class": "bi bi-three-dots"
+  },
+  {
+    "name": "three-dots-vertical",
+    "css_class": "bi bi-three-dots-vertical"
+  },
+  {
+    "name": "thunderbolt",
+    "css_class": "bi bi-thunderbolt"
+  },
+  {
+    "name": "thunderbolt-fill",
+    "css_class": "bi bi-thunderbolt-fill"
+  },
+  {
+    "name": "ticket",
+    "css_class": "bi bi-ticket"
+  },
+  {
+    "name": "ticket-detailed",
+    "css_class": "bi bi-ticket-detailed"
+  },
+  {
+    "name": "ticket-detailed-fill",
+    "css_class": "bi bi-ticket-detailed-fill"
+  },
+  {
+    "name": "ticket-fill",
+    "css_class": "bi bi-ticket-fill"
+  },
+  {
+    "name": "ticket-perforated",
+    "css_class": "bi bi-ticket-perforated"
+  },
+  {
+    "name": "ticket-perforated-fill",
+    "css_class": "bi bi-ticket-perforated-fill"
+  },
+  {
+    "name": "tiktok",
+    "css_class": "bi bi-tiktok"
+  },
+  {
+    "name": "toggle-off",
+    "css_class": "bi bi-toggle-off"
+  },
+  {
+    "name": "toggle-on",
+    "css_class": "bi bi-toggle-on"
+  },
+  {
+    "name": "toggle2-off",
+    "css_class": "bi bi-toggle2-off"
+  },
+  {
+    "name": "toggle2-on",
+    "css_class": "bi bi-toggle2-on"
+  },
+  {
+    "name": "toggles",
+    "css_class": "bi bi-toggles"
+  },
+  {
+    "name": "toggles2",
+    "css_class": "bi bi-toggles2"
+  },
+  {
+    "name": "tools",
+    "css_class": "bi bi-tools"
+  },
+  {
+    "name": "tornado",
+    "css_class": "bi bi-tornado"
+  },
+  {
+    "name": "train-freight-front",
+    "css_class": "bi bi-train-freight-front"
+  },
+  {
+    "name": "train-freight-front-fill",
+    "css_class": "bi bi-train-freight-front-fill"
+  },
+  {
+    "name": "train-front",
+    "css_class": "bi bi-train-front"
+  },
+  {
+    "name": "train-front-fill",
+    "css_class": "bi bi-train-front-fill"
+  },
+  {
+    "name": "train-lightrail-front",
+    "css_class": "bi bi-train-lightrail-front"
+  },
+  {
+    "name": "train-lightrail-front-fill",
+    "css_class": "bi bi-train-lightrail-front-fill"
+  },
+  {
+    "name": "translate",
+    "css_class": "bi bi-translate"
+  },
+  {
+    "name": "transparency",
+    "css_class": "bi bi-transparency"
+  },
+  {
+    "name": "trash",
+    "css_class": "bi bi-trash"
+  },
+  {
+    "name": "trash-fill",
+    "css_class": "bi bi-trash-fill"
+  },
+  {
+    "name": "trash2",
+    "css_class": "bi bi-trash2"
+  },
+  {
+    "name": "trash2-fill",
+    "css_class": "bi bi-trash2-fill"
+  },
+  {
+    "name": "trash3",
+    "css_class": "bi bi-trash3"
+  },
+  {
+    "name": "trash3-fill",
+    "css_class": "bi bi-trash3-fill"
+  },
+  {
+    "name": "tree",
+    "css_class": "bi bi-tree"
+  },
+  {
+    "name": "tree-fill",
+    "css_class": "bi bi-tree-fill"
+  },
+  {
+    "name": "trello",
+    "css_class": "bi bi-trello"
+  },
+  {
+    "name": "triangle",
+    "css_class": "bi bi-triangle"
+  },
+  {
+    "name": "triangle-fill",
+    "css_class": "bi bi-triangle-fill"
+  },
+  {
+    "name": "triangle-half",
+    "css_class": "bi bi-triangle-half"
+  },
+  {
+    "name": "trophy",
+    "css_class": "bi bi-trophy"
+  },
+  {
+    "name": "trophy-fill",
+    "css_class": "bi bi-trophy-fill"
+  },
+  {
+    "name": "tropical-storm",
+    "css_class": "bi bi-tropical-storm"
+  },
+  {
+    "name": "truck",
+    "css_class": "bi bi-truck"
+  },
+  {
+    "name": "truck-flatbed",
+    "css_class": "bi bi-truck-flatbed"
+  },
+  {
+    "name": "truck-front",
+    "css_class": "bi bi-truck-front"
+  },
+  {
+    "name": "truck-front-fill",
+    "css_class": "bi bi-truck-front-fill"
+  },
+  {
+    "name": "tsunami",
+    "css_class": "bi bi-tsunami"
+  },
+  {
+    "name": "tux",
+    "css_class": "bi bi-tux"
+  },
+  {
+    "name": "tv",
+    "css_class": "bi bi-tv"
+  },
+  {
+    "name": "tv-fill",
+    "css_class": "bi bi-tv-fill"
+  },
+  {
+    "name": "twitch",
+    "css_class": "bi bi-twitch"
+  },
+  {
+    "name": "twitter",
+    "css_class": "bi bi-twitter"
+  },
+  {
+    "name": "twitter-x",
+    "css_class": "bi bi-twitter-x"
+  },
+  {
+    "name": "type",
+    "css_class": "bi bi-type"
+  },
+  {
+    "name": "type-bold",
+    "css_class": "bi bi-type-bold"
+  },
+  {
+    "name": "type-h1",
+    "css_class": "bi bi-type-h1"
+  },
+  {
+    "name": "type-h2",
+    "css_class": "bi bi-type-h2"
+  },
+  {
+    "name": "type-h3",
+    "css_class": "bi bi-type-h3"
+  },
+  {
+    "name": "type-h4",
+    "css_class": "bi bi-type-h4"
+  },
+  {
+    "name": "type-h5",
+    "css_class": "bi bi-type-h5"
+  },
+  {
+    "name": "type-h6",
+    "css_class": "bi bi-type-h6"
+  },
+  {
+    "name": "type-italic",
+    "css_class": "bi bi-type-italic"
+  },
+  {
+    "name": "type-strikethrough",
+    "css_class": "bi bi-type-strikethrough"
+  },
+  {
+    "name": "type-underline",
+    "css_class": "bi bi-type-underline"
+  },
+  {
+    "name": "typescript",
+    "css_class": "bi bi-typescript"
+  },
+  {
+    "name": "ubuntu",
+    "css_class": "bi bi-ubuntu"
+  },
+  {
+    "name": "ui-checks",
+    "css_class": "bi bi-ui-checks"
+  },
+  {
+    "name": "ui-checks-grid",
+    "css_class": "bi bi-ui-checks-grid"
+  },
+  {
+    "name": "ui-radios",
+    "css_class": "bi bi-ui-radios"
+  },
+  {
+    "name": "ui-radios-grid",
+    "css_class": "bi bi-ui-radios-grid"
+  },
+  {
+    "name": "umbrella",
+    "css_class": "bi bi-umbrella"
+  },
+  {
+    "name": "umbrella-fill",
+    "css_class": "bi bi-umbrella-fill"
+  },
+  {
+    "name": "unindent",
+    "css_class": "bi bi-unindent"
+  },
+  {
+    "name": "union",
+    "css_class": "bi bi-union"
+  },
+  {
+    "name": "unity",
+    "css_class": "bi bi-unity"
+  },
+  {
+    "name": "universal-access",
+    "css_class": "bi bi-universal-access"
+  },
+  {
+    "name": "universal-access-circle",
+    "css_class": "bi bi-universal-access-circle"
+  },
+  {
+    "name": "unlock",
+    "css_class": "bi bi-unlock"
+  },
+  {
+    "name": "unlock-fill",
+    "css_class": "bi bi-unlock-fill"
+  },
+  {
+    "name": "unlock2",
+    "css_class": "bi bi-unlock2"
+  },
+  {
+    "name": "unlock2-fill",
+    "css_class": "bi bi-unlock2-fill"
+  },
+  {
+    "name": "upc",
+    "css_class": "bi bi-upc"
+  },
+  {
+    "name": "upc-scan",
+    "css_class": "bi bi-upc-scan"
+  },
+  {
+    "name": "upload",
+    "css_class": "bi bi-upload"
+  },
+  {
+    "name": "usb",
+    "css_class": "bi bi-usb"
+  },
+  {
+    "name": "usb-c",
+    "css_class": "bi bi-usb-c"
+  },
+  {
+    "name": "usb-c-fill",
+    "css_class": "bi bi-usb-c-fill"
+  },
+  {
+    "name": "usb-drive",
+    "css_class": "bi bi-usb-drive"
+  },
+  {
+    "name": "usb-drive-fill",
+    "css_class": "bi bi-usb-drive-fill"
+  },
+  {
+    "name": "usb-fill",
+    "css_class": "bi bi-usb-fill"
+  },
+  {
+    "name": "usb-micro",
+    "css_class": "bi bi-usb-micro"
+  },
+  {
+    "name": "usb-micro-fill",
+    "css_class": "bi bi-usb-micro-fill"
+  },
+  {
+    "name": "usb-mini",
+    "css_class": "bi bi-usb-mini"
+  },
+  {
+    "name": "usb-mini-fill",
+    "css_class": "bi bi-usb-mini-fill"
+  },
+  {
+    "name": "usb-plug",
+    "css_class": "bi bi-usb-plug"
+  },
+  {
+    "name": "usb-plug-fill",
+    "css_class": "bi bi-usb-plug-fill"
+  },
+  {
+    "name": "usb-symbol",
+    "css_class": "bi bi-usb-symbol"
+  },
+  {
+    "name": "valentine",
+    "css_class": "bi bi-valentine"
+  },
+  {
+    "name": "valentine2",
+    "css_class": "bi bi-valentine2"
+  },
+  {
+    "name": "vector-pen",
+    "css_class": "bi bi-vector-pen"
+  },
+  {
+    "name": "view-list",
+    "css_class": "bi bi-view-list"
+  },
+  {
+    "name": "view-stacked",
+    "css_class": "bi bi-view-stacked"
+  },
+  {
+    "name": "vignette",
+    "css_class": "bi bi-vignette"
+  },
+  {
+    "name": "vimeo",
+    "css_class": "bi bi-vimeo"
+  },
+  {
+    "name": "vinyl",
+    "css_class": "bi bi-vinyl"
+  },
+  {
+    "name": "vinyl-fill",
+    "css_class": "bi bi-vinyl-fill"
+  },
+  {
+    "name": "virus",
+    "css_class": "bi bi-virus"
+  },
+  {
+    "name": "virus2",
+    "css_class": "bi bi-virus2"
+  },
+  {
+    "name": "voicemail",
+    "css_class": "bi bi-voicemail"
+  },
+  {
+    "name": "volume-down",
+    "css_class": "bi bi-volume-down"
+  },
+  {
+    "name": "volume-down-fill",
+    "css_class": "bi bi-volume-down-fill"
+  },
+  {
+    "name": "volume-mute",
+    "css_class": "bi bi-volume-mute"
+  },
+  {
+    "name": "volume-mute-fill",
+    "css_class": "bi bi-volume-mute-fill"
+  },
+  {
+    "name": "volume-off",
+    "css_class": "bi bi-volume-off"
+  },
+  {
+    "name": "volume-off-fill",
+    "css_class": "bi bi-volume-off-fill"
+  },
+  {
+    "name": "volume-up",
+    "css_class": "bi bi-volume-up"
+  },
+  {
+    "name": "volume-up-fill",
+    "css_class": "bi bi-volume-up-fill"
+  },
+  {
+    "name": "vr",
+    "css_class": "bi bi-vr"
+  },
+  {
+    "name": "wallet",
+    "css_class": "bi bi-wallet"
+  },
+  {
+    "name": "wallet-fill",
+    "css_class": "bi bi-wallet-fill"
+  },
+  {
+    "name": "wallet2",
+    "css_class": "bi bi-wallet2"
+  },
+  {
+    "name": "watch",
+    "css_class": "bi bi-watch"
+  },
+  {
+    "name": "water",
+    "css_class": "bi bi-water"
+  },
+  {
+    "name": "webcam",
+    "css_class": "bi bi-webcam"
+  },
+  {
+    "name": "webcam-fill",
+    "css_class": "bi bi-webcam-fill"
+  },
+  {
+    "name": "wechat",
+    "css_class": "bi bi-wechat"
+  },
+  {
+    "name": "whatsapp",
+    "css_class": "bi bi-whatsapp"
+  },
+  {
+    "name": "wifi",
+    "css_class": "bi bi-wifi"
+  },
+  {
+    "name": "wifi-1",
+    "css_class": "bi bi-wifi-1"
+  },
+  {
+    "name": "wifi-2",
+    "css_class": "bi bi-wifi-2"
+  },
+  {
+    "name": "wifi-off",
+    "css_class": "bi bi-wifi-off"
+  },
+  {
+    "name": "wikipedia",
+    "css_class": "bi bi-wikipedia"
+  },
+  {
+    "name": "wind",
+    "css_class": "bi bi-wind"
+  },
+  {
+    "name": "window",
+    "css_class": "bi bi-window"
+  },
+  {
+    "name": "window-dash",
+    "css_class": "bi bi-window-dash"
+  },
+  {
+    "name": "window-desktop",
+    "css_class": "bi bi-window-desktop"
+  },
+  {
+    "name": "window-dock",
+    "css_class": "bi bi-window-dock"
+  },
+  {
+    "name": "window-fullscreen",
+    "css_class": "bi bi-window-fullscreen"
+  },
+  {
+    "name": "window-plus",
+    "css_class": "bi bi-window-plus"
+  },
+  {
+    "name": "window-sidebar",
+    "css_class": "bi bi-window-sidebar"
+  },
+  {
+    "name": "window-split",
+    "css_class": "bi bi-window-split"
+  },
+  {
+    "name": "window-stack",
+    "css_class": "bi bi-window-stack"
+  },
+  {
+    "name": "window-x",
+    "css_class": "bi bi-window-x"
+  },
+  {
+    "name": "windows",
+    "css_class": "bi bi-windows"
+  },
+  {
+    "name": "wordpress",
+    "css_class": "bi bi-wordpress"
+  },
+  {
+    "name": "wrench",
+    "css_class": "bi bi-wrench"
+  },
+  {
+    "name": "wrench-adjustable",
+    "css_class": "bi bi-wrench-adjustable"
+  },
+  {
+    "name": "wrench-adjustable-circle",
+    "css_class": "bi bi-wrench-adjustable-circle"
+  },
+  {
+    "name": "wrench-adjustable-circle-fill",
+    "css_class": "bi bi-wrench-adjustable-circle-fill"
+  },
+  {
+    "name": "x",
+    "css_class": "bi bi-x"
+  },
+  {
+    "name": "x-circle",
+    "css_class": "bi bi-x-circle"
+  },
+  {
+    "name": "x-circle-fill",
+    "css_class": "bi bi-x-circle-fill"
+  },
+  {
+    "name": "x-diamond",
+    "css_class": "bi bi-x-diamond"
+  },
+  {
+    "name": "x-diamond-fill",
+    "css_class": "bi bi-x-diamond-fill"
+  },
+  {
+    "name": "x-lg",
+    "css_class": "bi bi-x-lg"
+  },
+  {
+    "name": "x-octagon",
+    "css_class": "bi bi-x-octagon"
+  },
+  {
+    "name": "x-octagon-fill",
+    "css_class": "bi bi-x-octagon-fill"
+  },
+  {
+    "name": "x-square",
+    "css_class": "bi bi-x-square"
+  },
+  {
+    "name": "x-square-fill",
+    "css_class": "bi bi-x-square-fill"
+  },
+  {
+    "name": "xbox",
+    "css_class": "bi bi-xbox"
+  },
+  {
+    "name": "yelp",
+    "css_class": "bi bi-yelp"
+  },
+  {
+    "name": "yin-yang",
+    "css_class": "bi bi-yin-yang"
+  },
+  {
+    "name": "youtube",
+    "css_class": "bi bi-youtube"
+  },
+  {
+    "name": "zoom-in",
+    "css_class": "bi bi-zoom-in"
+  },
+  {
+    "name": "zoom-out",
+    "css_class": "bi bi-zoom-out"
+  }
+]

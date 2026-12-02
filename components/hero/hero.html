@@ -1,0 +1,38 @@
+<section
+  id="{{ id }}"
+  class="hero {{ extra_class}}"
+  {% if bg_image %}style="--hero-bg: url('{{ bg_image }}')"{% endif %}
+>
+  
+  <div class="container {{ container_class }} col-xxl-8">
+    <div class="row flex-lg-row-reverse align-items-center">
+      {% if image %}
+      <div class="col">
+        <img src="{{ image }}" class="d-block img-fluid mx-lg-auto {{ image_class|default:"shadow-lg" }}" alt="{{ alt|default:"Hero Image" }}" width="{{ width|default:"700" }}" height="{{ height|default:"500" }}" loading="lazy">
+      </div>
+      {% endif %}
+
+      <div class="col-6">
+        <div class="content-wrapper {{ wrapper_class|default:"" }}">
+          <h1 class="display-5 fw-bold lh-1 {{ title_class|default:"" }}">{{ title }}</h1>
+          {% if divider %}
+          <hr class="border-light opacity-75">
+          {% endif %}
+
+          
+          <p class="{{ content_class|default:"lead" }}">{{ content }}</p>
+          <div class="d-grid gap-2 d-md-block justify-content-md-start">
+            {% if primary_button_text and primary_button_url %}
+            <a href="{{ primary_button_url }}" class="btn btn-primary shadow {{ primary_button_class }}">{{ primary_button_text }}</a>
+            {% endif %}
+            {% if secondary_button_text and secondary_button_url %}
+            <a href="{{ secondary_button_url }}" class="btn btn-outline-secondary  shadow {{ secondary_button_class }}">{{ secondary_button_text }}</a>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>

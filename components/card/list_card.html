@@ -1,0 +1,23 @@
+<div class="card list-card {{ extra_class }}" id="{{ id }}">
+  <div class="card-header d-flex justify-content-between align-items-center">
+    <strong>{{ title }}</strong>
+    <button class="btn btn-sm btn-primary"
+            hx-get="{% url add_form_url_name %}"
+            hx-target="#{{ card_id }}-body"
+            hx-swap="beforeend">
+      + Add
+    </button>
+  </div>
+
+  <div class="card-body" id="{{ card_id }}-body">
+    <ul class="list-group">
+      {% for row in items %}
+        <li class="list-group-item d-flex justify-content-between">
+          <span>{{ row }}</span>
+        </li>
+      {% empty %}
+        <li class="list-group-item text-muted">No entries yet.</li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>

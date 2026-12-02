@@ -1,0 +1,267 @@
+@import url("./colors.css");
+
+
+.hover-opacity-100:hover { opacity: 1 !important; }
+.transition { transition: all .2s ease-in-out; }
+.hover-zoom:hover {transform: scale(1.1);}
+
+.hover-scale:hover { transform: scale(1.05); }
+
+
+
+.bg-animation-raster {
+  --bg: #050805;
+  
+  --green: 0, 255, 120;
+
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+  color: inherit;
+  isolation: isolate;
+}
+
+.bg-animation-raster::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(var(--green), 0.06) 0px,
+      rgba(var(--green), 0.06) 1px,
+      rgba(0,0,0,0) 1px,
+      rgba(0,0,0,0) 18px
+    ),
+    linear-gradient(
+      180deg,
+      rgba(var(--green), 0.10),
+      rgba(0,0,0,0) 35%,
+      rgba(0,0,0,0) 65%,
+      rgba(var(--green), 0.08)
+    ),
+    radial-gradient(
+      circle at 50% 15%,
+      rgba(var(--green), 0.10),
+      rgba(0,0,0,0.85) 60%
+    );
+
+  filter: blur(0.2px) saturate(1.1);
+  animation: matrix-drift 10s linear infinite, matrix-glow 6s ease-in-out infinite;
+  background-size: 100% 100%, 100% 220%, 140% 140%;
+  background-position: 0 0, 0 0, 50% 0;
+  opacity: 0.9;
+}
+
+.bg-animation-raster::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(var(--green), 0.00) 0px,
+      rgba(var(--green), 0.00) 10px,
+      rgba(var(--green), 0.03) 11px,
+      rgba(var(--green), 0.00) 18px
+    );
+  mix-blend-mode: screen;
+  animation: scan 7s linear infinite;
+  opacity: 0.35;
+}
+
+.bg-animation-raster > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Variations */
+.bg-raster-a  { --bg:#050805; --green:  0,255,120; }
+.bg-raster-b   { --bg:#041018; --green:  0,220,255; }
+.bg-raster-c { --bg:#0b0614; --green: 170, 90,255; }
+.bg-raster-d  { --bg:#140e04; --green: 255,180,  0; }
+.bg-raster-e    { --bg:#140505; --green: 255, 80, 80; }
+
+.bg-raster-1  { --bg: var(--color-10);  --green: 227,242,253; } /* blue */
+.bg-raster-2  { --bg: var(--color-20);  --green: 232,245,233; } /* green */
+.bg-raster-3  { --bg: var(--color-30);  --green: 255,243,224; } /* orange */
+.bg-raster-4  { --bg: var(--color-40);  --green: 252,228,236; } /* pink */
+.bg-raster-5  { --bg: var(--color-50);  --green: 243,229,245; } /* purple */
+.bg-raster-6  { --bg: var(--color-60);  --green: 237,231,246; } /* deep purple */
+.bg-raster-7  { --bg: var(--color-70);  --green: 224,247,250; } /* cyan */
+.bg-raster-8  { --bg: var(--color-80);  --green: 241,248,233; } /* light green */
+.bg-raster-9  { --bg: var(--color-90);  --green: 250,250,250; } /* gray */
+.bg-raster-10 { --bg: var(--color-100); --green: 255,235,238; } /* red */
+
+.bg-raster-blue   { --bg: var(--color-10); --green: 190,190,190; }
+.bg-raster-green  { --bg: var(--color-20); --green: 27,94,32; }
+.bg-raster-amber  { --bg: var(--color-30); --green: 230,81,0; }
+.bg-raster-pink   { --bg: var(--color-40); --green: 136,14,79; }
+.bg-raster-purple { --bg: var(--color-50); --green: 74,20,140; }
+.bg-raster-indigo { --bg: var(--color-60); --green: 49,27,146; }
+.bg-raster-cyan   { --bg: var(--color-70); --green: 0,96,100; }
+.bg-raster-lime   { --bg: var(--color-80); --green: 51,105,30; }
+.bg-raster-gray   { --bg: var(--color-90); --green: 33,33,33; }
+.bg-raster-red    { --bg: var(--color-100); --green: 183,28,28; }
+.bg-raster-darkgray { --bg: #111315; --green: 190,190,190; } /* very dark grey */
+.bg-raster-black    { --bg: #050505; --green: 235,235,235; }
+
+@keyframes matrix-drift {
+  0%   { background-position: 0 0, 0 0, 50% 0; }
+  100% { background-position: 0 0, 0 220%, 50% 0; }
+}
+
+@keyframes matrix-glow {
+  0%,100% { opacity: 0.75; }
+  50%     { opacity: 0.95; }
+}
+
+@keyframes scan {
+  0%   { transform: translateY(-8%); }
+  100% { transform: translateY(8%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-animation-raster::before,
+  .bg-animation-raster::after {
+    animation: none;
+  }
+}
+
+.bg-animation-raster.viewport-cover-fix {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  min-height: 100dvh !important; /* mobile-safe viewport */
+  overflow: hidden !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+}
+
+
+.divider-blur-strong{
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    rgba(255,255,255,0) 0%,
+    rgba(255,255,255,.9) 50%,
+    rgba(255,255,255,0) 100%
+  );
+  filter: blur(1px);
+}
+
+.color-cycle {
+  animation: colorCycle 1s steps(1, end) infinite;
+}
+
+@keyframes colorCycle {
+  0% { color: var(--color-0); }
+  1% { color: var(--color-1); }
+  2% { color: var(--color-2); }
+  3% { color: var(--color-3); }
+  4% { color: var(--color-4); }
+  5% { color: var(--color-5); }
+  6% { color: var(--color-6); }
+  7% { color: var(--color-7); }
+  8% { color: var(--color-8); }
+  9% { color: var(--color-9); }
+  10% { color: var(--color-10); }
+  11% { color: var(--color-11); }
+  12% { color: var(--color-12); }
+  13% { color: var(--color-13); }
+  14% { color: var(--color-14); }
+  15% { color: var(--color-15); }
+  16% { color: var(--color-16); }
+  17% { color: var(--color-17); }
+  18% { color: var(--color-18); }
+  19% { color: var(--color-19); }
+  20% { color: var(--color-20); }
+  21% { color: var(--color-21); }
+  22% { color: var(--color-22); }
+  23% { color: var(--color-23); }
+  24% { color: var(--color-24); }
+  25% { color: var(--color-25); }
+  26% { color: var(--color-26); }
+  27% { color: var(--color-27); }
+  28% { color: var(--color-28); }
+  29% { color: var(--color-29); }
+  30% { color: var(--color-30); }
+  31% { color: var(--color-31); }
+  32% { color: var(--color-32); }
+  33% { color: var(--color-33); }
+  34% { color: var(--color-34); }
+  35% { color: var(--color-35); }
+  36% { color: var(--color-36); }
+  37% { color: var(--color-37); }
+  38% { color: var(--color-38); }
+  39% { color: var(--color-39); }
+  40% { color: var(--color-40); }
+  41% { color: var(--color-41); }
+  42% { color: var(--color-42); }
+  43% { color: var(--color-43); }
+  44% { color: var(--color-44); }
+  45% { color: var(--color-45); }
+  46% { color: var(--color-46); }
+  47% { color: var(--color-47); }
+  48% { color: var(--color-48); }
+  49% { color: var(--color-49); }
+  50% { color: var(--color-50); }
+  51% { color: var(--color-51); }
+  52% { color: var(--color-52); }
+  53% { color: var(--color-53); }
+  54% { color: var(--color-54); }
+  55% { color: var(--color-55); }
+  56% { color: var(--color-56); }
+  57% { color: var(--color-57); }
+  58% { color: var(--color-58); }
+  59% { color: var(--color-59); }
+  60% { color: var(--color-60); }
+  61% { color: var(--color-61); }
+  62% { color: var(--color-62); }
+  63% { color: var(--color-63); }
+  64% { color: var(--color-64); }
+  65% { color: var(--color-65); }
+  66% { color: var(--color-66); }
+  67% { color: var(--color-67); }
+  68% { color: var(--color-68); }
+  69% { color: var(--color-69); }
+  70% { color: var(--color-70); }
+  71% { color: var(--color-71); }
+  72% { color: var(--color-72); }
+  73% { color: var(--color-73); }
+  74% { color: var(--color-74); }
+  75% { color: var(--color-75); }
+  76% { color: var(--color-76); }
+  77% { color: var(--color-77); }
+  78% { color: var(--color-78); }
+  79% { color: var(--color-79); }
+  80% { color: var(--color-80); }
+  81% { color: var(--color-81); }
+  82% { color: var(--color-82); }
+  83% { color: var(--color-83); }
+  84% { color: var(--color-84); }
+  85% { color: var(--color-85); }
+  86% { color: var(--color-86); }
+  87% { color: var(--color-87); }
+  88% { color: var(--color-88); }
+  89% { color: var(--color-89); }
+  90% { color: var(--color-90); }
+  91% { color: var(--color-91); }
+  92% { color: var(--color-92); }
+  93% { color: var(--color-93); }
+  94% { color: var(--color-94); }
+  95% { color: var(--color-95); }
+  96% { color: var(--color-96); }
+  97% { color: var(--color-97); }
+  98% { color: var(--color-98); }
+  99% { color: var(--color-99); }
+  100% { color: var(--color-100); }
+}   
+

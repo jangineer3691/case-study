@@ -1,0 +1,16 @@
+
+{% for link in links %}
+    <a
+        href="{{ link.url }}"
+        class="btn btn-outline-light shadow"
+        target="_blank" rel="noopener noreferrer" 
+        data-bs-toggle="tooltip"
+        data-bs-placement="top"
+        data-bs-title="{{ link.label }}"
+    >
+        {% component 'icon'
+            variant=link.icon or 'link'
+            size=
+        / %}
+    </a>
+{% endfor %}

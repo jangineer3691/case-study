@@ -1,0 +1,147 @@
+<div id="control-bar" class="p-2">
+    <div class="d-flex flex-row text-end justify-content-end align-items-center gap-2 flex-wrap">
+        {% if create_url is not None and create_url != "" and form is not None %}
+          <button
+            type="button"
+            class="btn btn-outline-light shadow"
+            data-bs-toggle="modal"
+            data-bs-target="#addModal"
+          >
+            {% component 'icon'
+              variant='plus-lg'
+              size='{{ size|default:"s" }}'
+              extra_class='text-color-{{ color|add:"5"|default:"text-color-default" }} '
+              / %}
+          </button>
+        {% endif %}
+        {% if upload_url is not None and upload_url != "" and form is not None %}
+          <button
+            type="button"
+            class="btn btn-outline-light shadow"
+            data-bs-toggle="modal"
+            data-bs-target="#uploadModal"
+          >
+            {% component 'icon' variant='upload' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }} ' / %}
+          </button>
+        {% endif %}
+
+        {% if object.get_update_url is not None and object.get_update_url != "" %}
+          <button type="button" class="btn btn-outline-light shadow" data-bs-toggle="modal" data-bs-target="#editModal">
+            {% component 'icon' variant='pencil-fill' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+          </button>
+          {% endif %}
+
+          {% if object.get_download_url is not None and object.get_download_url != "" %}
+          <a
+            href="{{ object.get_download_url }}"
+            class="btn btn-outline-light shadow"
+            data-bs-toggle="tooltip"
+            data-bs-placement="bottom"
+            title="Download"
+          >
+            {% component 'icon' variant='download' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+          </a>
+          {% endif %}
+
+          {% if object.get_owner_url is not None and object.get_owner_url != "" %}
+          <a
+            href="{{ object.get_owner_url }}"
+            class="btn btn-outline-light shadow"
+            data-bs-toggle="tooltip"
+            data-bs-placement="bottom"
+            title="Owner"
+          >
+            {% component 'icon' variant='bounding-box' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+          </a>
+          {% endif %}
+          
+          
+
+        
+          {% if object.get_list_url is not None and object.get_list_url != "" %}
+          <a href="{{ object.get_list_url }}" class="btn btn-outline-light shadow">
+            {% component 'icon' variant='list' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+          </a>
+          {% endif %}
+          {% if object.get_delete_url is not None and object.get_delete_url != "" %}
+          <button type="button" class="btn btn-outline-light shadow" data-bs-toggle="modal" data-bs-target="#deleteModal">
+            {% component 'icon' variant='trash' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+          </button>
+          {% endif %}
+        
+        {% if filters %}
+            {% for filter_form in filters.values %}
+                {% for field in filter_form %}
+                <form method="get" class="d-inline" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Filter by {{ field.label }}">
+                    {# Preserve the other filters when submitting this one. #}
+                    {% for other_form in filters.values %}
+                    {% for other_field in other_form %}
+                        {% if other_field.html_name != field.html_name %}
+                        <input type="hidden"
+                                name="{{ other_field.html_name }}"
+                                value="{{ other_field.value|default_if_none:'' }}">
+                        {% endif %}
+                    {% endfor %}
+                    {% endfor %}
+
+                    <div class="dropdown">
+                    <button class="btn btn-outline-light shadow dropdown-toggle"
+                            type="button"
+                            id="{{ field.auto_id }}_dropdown"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false"
+                            aria-label="Filter by {{ field.label }}">
+                        {% component 'icon' variant='funnel-fill' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+                    </button>
+
+                    <ul class="dropdown-menu z-index-3"
+                        aria-labelledby="{{ field.auto_id }}_dropdown">
+                        {% for value, label in field.field.choices %}
+                        <li>
+                            <button class="dropdown-item"
+                                    type="submit"
+                                    name="{{ field.html_name }}"
+                                    value="{{ value }}">
+                            {{ label }}
+                            </button>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                    </div>
+
+                    {{ field.errors }}
+                </form>
+                {% endfor %}
+            {% endfor %}
+            {% endif %}
+   
+          
+            {% if 'list' in request.resolver_match.view_name
+              or 'search' in request.resolver_match.view_name
+              or 'icons' in request.resolver_match.view_name
+              or 'colors' in request.resolver_match.view_name
+              %}
+              {% component 'search'
+              query=query
+              input_placeholder='Search …'
+              extra_class=''
+              button_class='bg-color-{{ color|add:"5"|default:"bg-color-default" }}'
+              / %}
+            {% endif %}
+
+            {% if external_link %}
+                <a
+                  href="{{ external_link }}"
+                  class="btn btn-outline-light shadow"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-bs-toggle="tooltip"
+                  data-bs-placement="top"
+                  title="{{ external_link }}"
+                >
+                    {% component 'icon' variant='link' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+                </a>
+            {% endif %}
+
+    </div>
+</div>

@@ -1,0 +1,42 @@
+<div
+    id="{{ id }}"
+    class="info {{ extra_class }}"
+    hx-swap-oob="true"
+>   
+    {% if title %}<h5 class="{{ header_class }}">{{ title }}</h5>
+    <hr class="{{ divider_class }}">{% endif %}
+    <dl class="row {{ row_class }}">
+        
+        {% for key, value in info.items %}
+        <dt class="col-sm-6"><span class="{{ key_class }}">{{ key | upper }}</span></dt>
+        <dd class="col-sm-6">
+            <code class="{{ value_class }}">
+
+                {% if key == 'id' %}
+                <strong>{{ value }}</strong>
+                {% else %}
+                    {% if value == 'True' %}
+                    {% component 'icon' variant='check-circle' extra_class="text-color-15 shadow-sm" / %}
+        
+
+                    {% elif value == 'False' %}
+                    {% component 'icon' variant='x-circle' extra_class="text-color-95 shadow-sm" / %}
+
+                    {% elif value == None or value == "" or not value %}
+                    <span class="text-color-95">N/A</span>
+                    {% else %}
+                    {{ value|linebreaks }}
+                    {% endif %}
+
+
+                {% endif %}
+                
+                
+
+
+               
+            </code>
+        </dd> 
+        {% endfor %}
+    </dl>
+</div>

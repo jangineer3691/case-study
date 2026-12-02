@@ -1,0 +1,71 @@
+<div class="grid {{ extra_class}}">
+
+    <div class="container {{ container_class }}">
+
+        <!-- Grid From Items Intput-->
+        <div class="row row-cols-{{ cols }} {{ row_class }}">
+            {% if items and items|length > 0 %}
+                {% for item in items %}
+                <div class="col d-flex {{ col_class }}">
+
+                    <a
+                        href="{% if item.get_absolute_url %}{{ item.get_absolute_url }}{% elif item.url %}{{ item.url }}{% else %}#{% endif %}"
+                        class="text-decoration-none w-100 h-100"
+                        data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="{{ item.image.name }}"
+                    >
+
+                        <div class="grid-item w-100 h-100 {{ item_class }}">
+                            
+                            {% if variant == 'icon' %}
+                                {% if item.icon %}
+                                    {% component 'content-icon'
+                                        variant=item.icon
+                                        extra_class=icon_class
+                                        size=icon_size
+                                        color=icon_color
+                                    / %}
+                                {% else %}
+                                    {% component 'content-icon'
+                                        fill=True variant=icon
+                                        extra_class=icon_class
+                                        size=icon_size
+                                        color=icon_color
+                                    / %}
+                                {% endif %}
+                                <span class="d-block">{% if item.name %}{{ item.name }}{% else %}{{ item.display_name }}{% endif %}</span>
+
+                            {% else %}
+                                {% if item.name %}
+                                    {{ item.name }}
+                                {% elif item.slug %}
+                                    {{ item.slug }}
+                                {% elif item.display_name %}
+                                    {{ item.display_name }}
+                                {% elif item.label %}
+                                    {{ item.label }}
+                                {% elif item.title %}
+                                    {{ item.title }}
+                                {% elif item.id %}
+                                    {{ item.id }}
+                                {% else %}
+                                    {{ item }}
+                                {% endif %}
+                            {% endif %}
+                        </div>
+
+                    </a>
+                </div>
+                {% endfor %}
+            {% else %}
+            {% endif %}
+        </div>
+
+        <div class="row row-cols-{{ cols }} {{ row_class }}">
+       {% slot 'content' %}
+       {% endslot %}
+       </div>
+
+
+            
+    </div>
+</div>

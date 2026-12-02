@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% load component_tags %}
+{% load static %}
+
+
+{% block main %}
+
+
+{% component 'section' title=subtitle  %}
+    {% fill 'body' %}
+    {% component 'info'
+        info=object.details
+        title='Details'
+        divider_class='my-1 border-color-{{ color|add:"9" }}'
+        key_class='text-color-{{ color|add:"2" }}'
+        value_class='text-color-{{ color|add:"9" }}'
+    / %}
+    {% endfill %}
+    {% if meta %}
+    {% fill 'right'%}
+        {% component 'info'
+            info=meta
+            title='Metadata'
+            divider_class='my-1 border-color-{{ color|add:"9" }}'
+            key_class='text-color-{{ color|add:"2" }}'
+            value_class='text-color-{{ color|add:"9" }}'
+        / %}
+    {% endfill %}
+    {% endif %}
+  {% endcomponent %}
+    
+    
+{% endblock %}

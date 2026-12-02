@@ -1,0 +1,29 @@
+<div
+    class="modal fade opacity-75 hover-opacity-100 {{ extra_class }}"
+    id="{{ id }}"
+    tabindex="-1"
+    aria-labelledby="{{ label }}"
+    aria-hidden="true"
+    data-bs-backdrop="escape"
+    data-bs-keyboard="true"
+>
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header {{ header_class }}">
+        <h5 class="modal-title text-dark" id="{{ label }}">
+            {% component 'icon' variant=icon size=icon_size / %}
+            {{ title }}
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body {{ body_class }}">
+        {% slot 'body' %}
+        {% endslot %}
+      </div>
+      <div class="modal-footer {{ footer_class }}">
+        {% slot 'footer' %}
+        {% endslot %}
+      </div>
+    </div>
+  </div>
+</div>

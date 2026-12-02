@@ -1,0 +1,59 @@
+<form class="form {{ extra_class }}" method="{{ method }}" action="{{ action }}" enctype="multipart/form-data" id="{{ id }}">
+    {% csrf_token %}
+    {% if next %}
+        <input type="hidden" name="next" value="{{ next }}">
+    {% endif %}
+    {% slot 'extra_input' %}{% endslot %}
+    {% if form %}
+    {% for field in form %}
+        <div class="mb-3">
+
+            {% if field.field.widget.input_type == "checkbox" %}
+
+            <div class="input-group {{ group_class }}">
+                <span class="input-group-text uniform-addon">{{ field.name|title }}</span>
+                <div class="input-group-text">
+                {{ field }}
+                </div>
+            </div>
+            {% elif field.field.choices %}
+            <div class="input-group {{ group_class }}">
+                <span class="input-group-text uniform-addon">{{ field.name|title }}</span>
+                <select name="{{ field.name }}" id="{{ field.id_for_label }}" class="form-select">
+                {% for value, label in field.field.choices %}
+                    <option value="{{ value }}" {% if field.value|stringformat:"s" == value|stringformat:"s" %}selected{% endif %}>
+                    {{ label }}
+                    </option>
+                {% endfor %}
+                </select>
+            </div>
+            {% elif field.field.widget.input_type == "file" %}
+            <div class="input-group {{ group_class }}">
+                <span class="input-group-text uniform-addon">{{ field.name|title }}</span>
+                {{ field }}
+            </div>
+            {% else %}
+            <div class="input-group {{ group_class }}">
+            <span class="input-group-text uniform-addon">{{ field.name|title }}</span>
+                {{ field }}
+            </div>
+            {% endif %}
+
+        {% if field.help_text %}
+            <div class="form-text">{{ field.help_text }}</div>
+        {% endif %}
+        {% for error in field.errors %}
+            <div class="text-danger small">{{ error }}</div>
+        {% endfor %}
+        </div>
+    {% endfor %}
+    {% endif %}
+
+    <div class="d-flex gap-2">
+        <button type="submit" class="btn btn-primary btn-sm shadow">{{ button_text }}</button>
+        {% if cancel == True %}
+        <a href="{{ request.META.HTTP_REFERER|default:'/' }}" class="btn btn-secondary btn-sm shadow">Cancel</a>
+        {% endif %}
+        {% slot 'extra_button' %}{% endslot %}
+    </div>
+</form>

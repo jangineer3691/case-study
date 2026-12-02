@@ -1,0 +1,76 @@
+{% extends "generic.html" %}
+{% load static %}
+{% block title %}
+    {{ title }} {% block page_title %}{% endblock %}
+{% endblock %}
+
+{% block styles %}
+     <!-- Additional Styles Domain -->
+    <link rel="stylesheet" href="{% static 'assets/css/colors.css' %}">
+    <link rel="stylesheet" href="{% static 'assets/css/animations.css' %}">
+    <link rel="stylesheet" href="{% static 'assets/css/styles.css' %}">
+    
+
+    
+{% endblock %}
+
+{% block assets %}
+    <!-- Additional Assets Domain -->
+{% endblock %}
+
+
+{% block header %}
+    {% include "partials/_header.html" %}
+{% endblock %}
+
+{% block nav %}
+    <!-- Nav Partial on Domain Level -->
+    {% if navigation %}
+    {% endif %}
+{% endblock %}
+
+
+{% block content %}
+    <!-- Background conditional-->
+    
+    {% block background %}
+    <div class="bg-animation-raster bg-raster bg-raster-darkgray viewport-cover-fix"></div>
+    {% endblock %}
+    
+    
+
+    <div class="d-flex">
+        {% block sidebar %}
+            {% url "index" as index_url %}
+            {% include 'partials/_sidebar.html' with title="CASE" url=index_url items=navigation %}
+        {% endblock %}
+
+
+        <main class="flex-grow-1">
+            <!-- Main Content -->
+            {% include "partials/_controlbar.html" with create_url=create_url upload_url=upload_url form=form filters=filters query=query color=color size='m' %}
+            {% if page_title %}{% include "partials/_page_title.html" with title=title icon=icon color=color %}{% endif %}
+            
+            <div
+                id="content-wrapper"
+                class="container-fluid overflow-auto p-0 m-0" 
+                style="height: {% if page_title %}65vh{% else %}75vh{% endif %}; width: 100%;"    
+            >
+            {% block main %}{% endblock %}
+            </div>
+            <!-- Include messages after main content -->
+            {% include "partials/_messages.html" %}
+        </main>
+    </div>
+
+    {% block right %} 
+        <!-- Sidebar Partial -->
+    {% endblock %}
+
+{% endblock %}
+
+
+
+{% block modal %}
+    {% include "partials/_modals.html" %}
+{% endblock %}

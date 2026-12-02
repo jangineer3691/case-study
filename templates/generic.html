@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="auto">
+    
+    
+  <head>
+  {% block head %}
+    {% block meta %}
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+      <meta name="description" content="" />
+      <meta name="author" content="" />
+    {% endblock %}
+
+    <title>{% block title %}CMS{% endblock %}</title>
+
+    {% load static %}
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
+    <script src="https://unpkg.com/htmx.org@1.9.12"></script>
+    {% block styles %}{% endblock %}
+
+    {% block assets %}{% endblock %}
+    
+  {% endblock %}
+  </head>
+
+  <body class="{{ theme|default:'default' }} {{ body_class }}">
+  {% block body %}
+
+    {% block header %}
+    <!-- Header Partial -->
+     {% endblock %}
+
+    {% block nav %}
+    <!-- Navbar Partial -->
+    {% endblock %}
+    
+    {% block content %}{% endblock %}
+    
+    {% block footer %}
+    <!-- Footer Partial -->
+    {% endblock %}
+
+
+    {% block modal %}{% endblock %}
+    
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="{% static 'assets/js/scripts.js' %}"></script>
+    {% block scripts %}{% endblock %}
+  
+  {% endblock %}
+  </body>
+</html>

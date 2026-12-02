@@ -1,0 +1,159 @@
+<section class="kanban {{ extra_class }}">
+<div class="container{% if fluid %}-fluid{% endif %} {{ container_class }}">
+    <div class="row g-3 justify-content-md-center" id="kanban-board" data-move-url="{% url 'tasks:move' %}">
+    {% for col in columns %}
+
+        <div class="{% if col.in_progress %}col-12 col-md-6 col-xl-2{% else %}col-12 col-md-4 col-xl-6{% endif %}">
+            <div class="card h-100 {{ column_class }} border-color-{{ col.border_color }} bg-color-{{ col.bg_color }}">
+                <div
+                    class="card-header d-flex justify-content-between align-items-center border-color-{{ col.border_color }} bg-color-{{ col.bg_color|add:4 }}"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="top"
+                    title="{{ col.tooltip }}"
+                    
+                    >
+                    <strong>{{ col.title }}</strong>
+                    <span class="badge text-bg-secondary">{{ col.tasks|length }}</span>
+                </div>
+
+                <div class="card-body kanban-column border-color-{{ col.border_color }} bg-color-{{ col.bg_color }} {% if col.on_hold %}d-flex flex-row{% endif %}"
+                    data-status="{{ col.key|slugify }}"
+                    id="kanban-col-{{ col.key }}"
+                    style="{% if col.in_progress %}min-height: 50vh;{% endif %}"
+                >
+
+                {% for task in col.tasks %}
+                    <div
+                        class="card kanban-card my-1 {{ card_class }} border-color-{{ col.border_color }}"
+                        data-task-id="{{ task.id }}"
+                        data-bs-toggle="tooltip"
+                        data-bs-placement="top"
+                        title="{{ task.summary|default:'Lorem ipsum....' }}"
+                    >
+                        <div class="card-header card-header d-flex justify-content-between align-items-center border-color-{{ col.border_color }}">
+                            
+                            <code class="fw-semibold text-muted">
+                                TASK {{ task.id }}
+                            </code>
+                            
+                            <div class="d-flex align-items-end">
+
+                                <a
+                                    href="{% url 'tasks:detail' task.id %}"
+                                    class="hover-scale"
+                                    data-bs-toggle="tooltip"
+                                    data-bs-placement="top"
+                                    title="Details"
+                                >
+                                {% component 'icon'
+                                    variant='info-circle'
+                                    extra_class="ms-2 text-primary"
+                                    size='s'
+                                / %}
+                                </a>
+                                <a
+                                    href="{% url 'tasks:pause' task.id %}"
+                                    class="hover-scale"
+                                    data-bs-toggle="tooltip"
+                                    data-bs-placement="top"
+                                    title="Pause"
+                                >
+                                {% component 'icon'
+                                    variant='pause-btn'
+                                    extra_class="ms-2 text-warning"
+                                    size='s'
+                                / %}
+                                </a>
+                                <form
+                                    action="{% url 'tasks:delete' task.id %}"
+                                    method="post"
+                                    class="d-inline"
+                                >
+                                    {% csrf_token %}
+                                    <button
+                                        type="submit"
+                                        class="btn btn-link btn-outline-danger p-0 m-0 hover-scale"
+                                        data-bs-toggle="tooltip"
+                                        data-bs-placement="top"
+                                        title="Delete"
+                                    >
+                                    {% component 'icon'
+                                        variant='trash'
+                                        extra_class="ms-2 text-danger"
+                                        size='s'
+                                    / %}
+                                    </button>
+                                </form>
+                                
+                            </div>
+                            
+                            
+                        </div>
+                        <div class="card-body {{ card_body_class }} py-2 d-flex justify-content-between align-items-center border-color-{{ col.border_color }}">
+
+                            {{ task.name }}
+                
+                        </div>
+                        <div class="card-footer text-muted small border-color-{{ col.border_color }}">
+                            
+                            {% component 'icon'
+                                variant='bookmark'
+                                extra_class="ms-2 text-dark"
+                                tooltip="Kind: {{ task.get_kind_display }}"
+                                placement="bottom"
+                            / %}
+                        
+                            {% component 'icon'
+                                variant='asterisk'
+                                extra_class="ms-2 text-dark"
+                                tooltip="Status: {{ task.get_status_display }}"
+                                placement="bottom"
+                            / %}
+                            {% component 'icon'
+                                variant='rulers'
+                                extra_class="ms-2 text-dark"
+                                tooltip="Size: {{ task.get_size_display }}"
+                                placement="bottom"
+                            / %}
+                            {% component 'icon'
+                                variant='question-diamond'
+                                extra_class="ms-2 text-dark"
+                                tooltip="Complexity: {{ task.get_complexity_display }}"
+                                placement="bottom"
+                            / %}
+
+                            
+                            {% component 'icon'
+                                variant='bricks'
+                                extra_class="ms-2 text-dark"
+                                tooltip="Blocker: {{ task.blocker }}"
+                                placement="bottom"
+                            / %}
+                            {% component 'icon'
+                                variant='clock'
+                                extra_class="ms-2 text-dark"
+                                tooltip="Schedule: {{ task.schedule }}"
+                                placement="bottom"
+                            / %}
+
+
+
+                            
+
+                            
+                        </div>
+                    </div>
+
+                {% empty %}
+                    <div class="text-muted small">Drop tasks here</div>
+                {% endfor %}
+                </div>
+            </div>
+        </div>
+    {% endfor %}
+    </div>
+    <div class="row g-3 justify-content-md-center">
+
+    </div>
+</div>
+</section>

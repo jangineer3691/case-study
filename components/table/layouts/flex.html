@@ -1,0 +1,56 @@
+<div class="table-flex mb-2 d-flex flex-wrap gap-2" id="col-toggles-{{ table_id }}">
+  {% for key in columns %}
+    <div class="form-check form-check-inline">
+      <input class="form-check-input col-toggle"
+             type="checkbox"
+             id="toggle-{{ table_id }}-{{ forloop.counter0 }}"
+             data-col="{{ forloop.counter0 }}"
+             checked>
+      <label class="form-check-label" for="toggle-{{ table_id }}-{{ forloop.counter0 }}">
+        {{ key }}
+      </label>
+    </div>
+  {% endfor %}
+</div>
+
+<table class="table {{ extra_class }}" id="table-{{ table_id }}">
+  {% if header %}
+  <thead class="{{ header_class }} {% if sticky %}sticky-top{% endif %}">
+    <tr>
+      {% if index %}<th scope="col">#</th>{% endif %}
+      {% for key in columns %}
+        <th scope="col" data-col="{{ forloop.counter0 }}">{{ key }}</th>
+      {% endfor %}
+    </tr>
+  </thead>
+  {% endif %}
+  <tbody class="{{ body_class }}">
+    {% for row in rows %}
+      <tr>
+        {% if index %}<th scope="row">{{ indices|slice:forloop.counter|last }}</th>{% endif %}
+        {% for value in row %}
+          <td data-col="{{ forloop.counter0 }}">{{ value }}</td>
+        {% endfor %}
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<script>
+(() => {
+  const root = document.getElementById("col-toggles-{{ table_id }}");
+  const table = document.getElementById("table-{{ table_id }}");
+  if (!root || !table) return;
+
+  root.querySelectorAll(".col-toggle").forEach(cb => {
+    cb.addEventListener("change", () => {
+      const col = cb.dataset.col;
+      const show = cb.checked;
+
+      table.querySelectorAll(`[data-col="${col}"]`).forEach(el => {
+        el.style.display = show ? "" : "none";
+      });
+    });
+  });
+})();
+</script>

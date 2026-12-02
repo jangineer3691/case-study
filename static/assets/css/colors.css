@@ -1,0 +1,519 @@
+:root {
+  --color-0: #000000;
+  --color-1: #e3f2fd;
+  --color-2: #bbdefb;
+  --color-3: #90caf9;
+  --color-4: #64b5f6;
+  --color-5: #42a5f5;
+  --color-6: #2196f3;
+  --color-7: #1e88e5;
+  --color-8: #1976d2;
+  --color-9: #1565c0;
+  --color-10: #0d47a1;
+
+  --color-11: #e8f5e9;
+  --color-12: #c8e6c9;
+  --color-13: #a5d6a7;
+  --color-14: #81c784;
+  --color-15: #66bb6a;
+  --color-16: #4caf50;
+  --color-17: #43a047;
+  --color-18: #388e3c;
+  --color-19: #2e7d32;
+  --color-20: #1b5e20;
+
+  --color-21: #fff3e0;
+  --color-22: #ffe0b2;
+  --color-23: #ffcc80;
+  --color-24: #ffb74d;
+  --color-25: #ffa726;
+  --color-26: #ff9800;
+  --color-27: #fb8c00;
+  --color-28: #f57c00;
+  --color-29: #ef6c00;
+  --color-30: #e65100;
+
+  --color-31: #fce4ec;
+  --color-32: #f8bbd0;
+  --color-33: #f48fb1;
+  --color-34: #f06292;
+  --color-35: #ec407a;
+  --color-36: #e91e63;
+  --color-37: #d81b60;
+  --color-38: #c2185b;
+  --color-39: #ad1457;
+  --color-40: #880e4f;
+
+  --color-41: #f3e5f5;
+  --color-42: #e1bee7;
+  --color-43: #ce93d8;
+  --color-44: #ba68c8;
+  --color-45: #ab47bc;
+  --color-46: #9c27b0;
+  --color-47: #8e24aa;
+  --color-48: #7b1fa2;
+  --color-49: #6a1b9a;
+  --color-50: #4a148c;
+
+  --color-51: #ede7f6;
+  --color-52: #d1c4e9;
+  --color-53: #b39ddb;
+  --color-54: #9575cd;
+  --color-55: #7e57c2;
+  --color-56: #673ab7;
+  --color-57: #5e35b1;
+  --color-58: #512da8;
+  --color-59: #4527a0;
+  --color-60: #311b92;
+
+  --color-61: #e0f7fa;
+  --color-62: #b2ebf2;
+  --color-63: #80deea;
+  --color-64: #4dd0e1;
+  --color-65: #26c6da;
+  --color-66: #00bcd4;
+  --color-67: #00acc1;
+  --color-68: #0097a7;
+  --color-69: #00838f;
+  --color-70: #006064;
+
+  --color-71: #f1f8e9;
+  --color-72: #dcedc8;
+  --color-73: #c5e1a5;
+  --color-74: #aed581;
+  --color-75: #9ccc65;
+  --color-76: #8bc34a;
+  --color-77: #7cb342;
+  --color-78: #689f38;
+  --color-79: #558b2f;
+  --color-80: #33691e;
+
+  --color-81: #fafafa;
+  --color-82: #f5f5f5;
+  --color-83: #eeeeee;
+  --color-84: #e0e0e0;
+  --color-85: #bdbdbd;
+  --color-86: #9e9e9e;
+  --color-87: #757575;
+  --color-88: #616161;
+  --color-89: #424242;
+  --color-90: #212121;
+
+  --color-91: #ffebee;
+  --color-92: #ffcdd2;
+  --color-93: #ef9a9a;
+  --color-94: #e57373;
+  --color-95: #ef5350;
+  --color-96: #f44336;
+  --color-97: #e53935;
+  --color-98: #d32f2f;
+  --color-99: #c62828;
+  --color-100: #b71c1c;
+}
+
+.bg-color-0 { background-color: var(--color-0) !important; }
+.border-color-0 { border-color: var(--color-0) !important; }
+.text-color-0 { color: var(--color-0) !important; }
+
+.bg-color-1 { background-color: var(--color-1) !important; }
+.border-color-1 { border-color: var(--color-1) !important; }
+.text-color-1 { color: var(--color-1) !important; }
+
+.bg-color-2 { background-color: var(--color-2) !important; }
+.border-color-2 { border-color: var(--color-2) !important; }
+.text-color-2 { color: var(--color-2) !important; }
+
+.bg-color-3 { background-color: var(--color-3) !important; }
+.border-color-3 { border-color: var(--color-3) !important; }
+.text-color-3 { color: var(--color-3) !important; }
+
+.bg-color-4 { background-color: var(--color-4) !important; }
+.border-color-4 { border-color: var(--color-4) !important; }
+.text-color-4 { color: var(--color-4) !important; }
+
+.bg-color-5 { background-color: var(--color-5) !important; }
+.border-color-5 { border-color: var(--color-5) !important; }
+.text-color-5 { color: var(--color-5) !important; }
+
+.bg-color-6 { background-color: var(--color-6) !important; }
+.border-color-6 { border-color: var(--color-6) !important; }
+.text-color-6 { color: var(--color-6) !important; }
+
+.bg-color-7 { background-color: var(--color-7) !important; }
+.border-color-7 { border-color: var(--color-7) !important; }
+.text-color-7 { color: var(--color-7) !important; }
+
+.bg-color-8 { background-color: var(--color-8) !important; }
+.border-color-8 { border-color: var(--color-8) !important; }
+.text-color-8 { color: var(--color-8) !important; }
+
+.bg-color-9 { background-color: var(--color-9) !important; }
+.border-color-9 { border-color: var(--color-9) !important; }
+.text-color-9 { color: var(--color-9) !important; }
+
+.bg-color-10 { background-color: var(--color-10) !important; }
+.border-color-10 { border-color: var(--color-10) !important; }
+.text-color-10 { color: var(--color-10) !important; }
+
+.bg-color-11 { background-color: var(--color-11) !important; }
+.border-color-11 { border-color: var(--color-11) !important; }
+.text-color-11 { color: var(--color-11) !important; }
+
+.bg-color-12 { background-color: var(--color-12) !important; }
+.border-color-12 { border-color: var(--color-12) !important; }
+.text-color-12 { color: var(--color-12) !important; }
+
+.bg-color-13 { background-color: var(--color-13) !important; }
+.border-color-13 { border-color: var(--color-13) !important; }
+.text-color-13 { color: var(--color-13) !important; }
+
+.bg-color-14 { background-color: var(--color-14) !important; }
+.border-color-14 { border-color: var(--color-14) !important; }
+.text-color-14 { color: var(--color-14) !important; }
+
+.bg-color-15 { background-color: var(--color-15) !important; }
+.border-color-15 { border-color: var(--color-15) !important; }
+.text-color-15 { color: var(--color-15) !important; }
+
+.bg-color-16 { background-color: var(--color-16) !important; }
+.border-color-16 { border-color: var(--color-16) !important; }
+.text-color-16 { color: var(--color-16) !important; }
+
+.bg-color-17 { background-color: var(--color-17) !important; }
+.border-color-17 { border-color: var(--color-17) !important; }
+.text-color-17 { color: var(--color-17) !important; }
+
+.bg-color-18 { background-color: var(--color-18) !important; }
+.border-color-18 { border-color: var(--color-18) !important; }
+.text-color-18 { color: var(--color-18) !important; }
+
+.bg-color-19 { background-color: var(--color-19) !important; }
+.border-color-19 { border-color: var(--color-19) !important; }
+.text-color-19 { color: var(--color-19) !important; }
+
+.bg-color-20 { background-color: var(--color-20) !important; }
+.border-color-20 { border-color: var(--color-20) !important; }
+.text-color-20 { color: var(--color-20) !important; }
+
+.bg-color-21 { background-color: var(--color-21) !important; }
+.border-color-21 { border-color: var(--color-21) !important; }
+.text-color-21 { color: var(--color-21) !important; }
+
+.bg-color-22 { background-color: var(--color-22) !important; }
+.border-color-22 { border-color: var(--color-22) !important; }
+.text-color-22 { color: var(--color-22) !important; }
+
+.bg-color-23 { background-color: var(--color-23) !important; }
+.border-color-23 { border-color: var(--color-23) !important; }
+.text-color-23 { color: var(--color-23) !important; }
+
+.bg-color-24 { background-color: var(--color-24) !important; }
+.border-color-24 { border-color: var(--color-24) !important; }
+.text-color-24 { color: var(--color-24) !important; }
+
+.bg-color-25 { background-color: var(--color-25) !important; }
+.border-color-25 { border-color: var(--color-25) !important; }
+.text-color-25 { color: var(--color-25) !important; }
+
+.bg-color-26 { background-color: var(--color-26) !important; }
+.border-color-26 { border-color: var(--color-26) !important; }
+.text-color-26 { color: var(--color-26) !important; }
+
+.bg-color-27 { background-color: var(--color-27) !important; }
+.border-color-27 { border-color: var(--color-27) !important; }
+.text-color-27 { color: var(--color-27) !important; }
+
+.bg-color-28 { background-color: var(--color-28) !important; }
+.border-color-28 { border-color: var(--color-28) !important; }
+.text-color-28 { color: var(--color-28) !important; }
+
+.bg-color-29 { background-color: var(--color-29) !important; }
+.border-color-29 { border-color: var(--color-29) !important; }
+.text-color-29 { color: var(--color-29) !important; }
+
+.bg-color-30 { background-color: var(--color-30) !important; }
+.border-color-30 { border-color: var(--color-30) !important; }
+.text-color-30 { color: var(--color-30) !important; }
+
+.bg-color-31 { background-color: var(--color-31) !important; }
+.border-color-31 { border-color: var(--color-31) !important; }
+.text-color-31 { color: var(--color-31) !important; }
+
+.bg-color-32 { background-color: var(--color-32) !important; }
+.border-color-32 { border-color: var(--color-32) !important; }
+.text-color-32 { color: var(--color-32) !important; }
+
+.bg-color-33 { background-color: var(--color-33) !important; }
+.border-color-33 { border-color: var(--color-33) !important; }
+.text-color-33 { color: var(--color-33) !important; }
+
+.bg-color-34 { background-color: var(--color-34) !important; }
+.border-color-34 { border-color: var(--color-34) !important; }
+.text-color-34 { color: var(--color-34) !important; }
+
+.bg-color-35 { background-color: var(--color-35) !important; }
+.border-color-35 { border-color: var(--color-35) !important; }
+.text-color-35 { color: var(--color-35) !important; }
+
+.bg-color-36 { background-color: var(--color-36) !important; }
+.border-color-36 { border-color: var(--color-36) !important; }
+.text-color-36 { color: var(--color-36) !important; }
+
+.bg-color-37 { background-color: var(--color-37) !important; }
+.border-color-37 { border-color: var(--color-37) !important; }
+.text-color-37 { color: var(--color-37) !important; }
+
+.bg-color-38 { background-color: var(--color-38) !important; }
+.border-color-38 { border-color: var(--color-38) !important; }
+.text-color-38 { color: var(--color-38) !important; }
+
+.bg-color-39 { background-color: var(--color-39) !important; }
+.border-color-39 { border-color: var(--color-39) !important; }
+.text-color-39 { color: var(--color-39) !important; }
+
+.bg-color-40 { background-color: var(--color-40) !important; }
+.border-color-40 { border-color: var(--color-40) !important; }
+.text-color-40 { color: var(--color-40) !important; }
+
+.bg-color-41 { background-color: var(--color-41) !important; }
+.border-color-41 { border-color: var(--color-41) !important; }
+.text-color-41 { color: var(--color-41) !important; }
+
+.bg-color-42 { background-color: var(--color-42) !important; }
+.border-color-42 { border-color: var(--color-42) !important; }
+.text-color-42 { color: var(--color-42) !important; }
+
+.bg-color-43 { background-color: var(--color-43) !important; }
+.border-color-43 { border-color: var(--color-43) !important; }
+.text-color-43 { color: var(--color-43) !important; }
+
+.bg-color-44 { background-color: var(--color-44) !important; }
+.border-color-44 { border-color: var(--color-44) !important; }
+.text-color-44 { color: var(--color-44) !important; }
+
+.bg-color-45 { background-color: var(--color-45) !important; }
+.border-color-45 { border-color: var(--color-45) !important; }
+.text-color-45 { color: var(--color-45) !important; }
+
+.bg-color-46 { background-color: var(--color-46) !important; }
+.border-color-46 { border-color: var(--color-46) !important; }
+.text-color-46 { color: var(--color-46) !important; }
+
+.bg-color-47 { background-color: var(--color-47) !important; }
+.border-color-47 { border-color: var(--color-47) !important; }
+.text-color-47 { color: var(--color-47) !important; }
+
+.bg-color-48 { background-color: var(--color-48) !important; }
+.border-color-48 { border-color: var(--color-48) !important; }
+.text-color-48 { color: var(--color-48) !important; }
+
+.bg-color-49 { background-color: var(--color-49) !important; }
+.border-color-49 { border-color: var(--color-49) !important; }
+.text-color-49 { color: var(--color-49) !important; }
+
+.bg-color-50 { background-color: var(--color-50) !important; }
+.border-color-50 { border-color: var(--color-50) !important; }
+.text-color-50 { color: var(--color-50) !important; }
+
+.bg-color-51 { background-color: var(--color-51) !important; }
+.border-color-51 { border-color: var(--color-51) !important; }
+.text-color-51 { color: var(--color-51) !important; }
+
+.bg-color-52 { background-color: var(--color-52) !important; }
+.border-color-52 { border-color: var(--color-52) !important; }
+.text-color-52 { color: var(--color-52) !important; }
+
+.bg-color-53 { background-color: var(--color-53) !important; }
+.border-color-53 { border-color: var(--color-53) !important; }
+.text-color-53 { color: var(--color-53) !important; }
+
+.bg-color-54 { background-color: var(--color-54) !important; }
+.border-color-54 { border-color: var(--color-54) !important; }
+.text-color-54 { color: var(--color-54) !important; }
+
+.bg-color-55 { background-color: var(--color-55) !important; }
+.border-color-55 { border-color: var(--color-55) !important; }
+.text-color-55 { color: var(--color-55) !important; }
+
+.bg-color-56 { background-color: var(--color-56) !important; }
+.border-color-56 { border-color: var(--color-56) !important; }
+.text-color-56 { color: var(--color-56) !important; }
+
+.bg-color-57 { background-color: var(--color-57) !important; }
+.border-color-57 { border-color: var(--color-57) !important; }
+.text-color-57 { color: var(--color-57) !important; }
+
+.bg-color-58 { background-color: var(--color-58) !important; }
+.border-color-58 { border-color: var(--color-58) !important; }
+.text-color-58 { color: var(--color-58) !important; }
+
+.bg-color-59 { background-color: var(--color-59) !important; }
+.border-color-59 { border-color: var(--color-59) !important; }
+.text-color-59 { color: var(--color-59) !important; }
+
+.bg-color-60 { background-color: var(--color-60) !important; }
+.border-color-60 { border-color: var(--color-60) !important; }
+.text-color-60 { color: var(--color-60) !important; }
+
+.bg-color-61 { background-color: var(--color-61) !important; }
+.border-color-61 { border-color: var(--color-61) !important; }
+.text-color-61 { color: var(--color-61) !important; }
+
+.bg-color-62 { background-color: var(--color-62) !important; }
+.border-color-62 { border-color: var(--color-62) !important; }
+.text-color-62 { color: var(--color-62) !important; }
+
+.bg-color-63 { background-color: var(--color-63) !important; }
+.border-color-63 { border-color: var(--color-63) !important; }
+.text-color-63 { color: var(--color-63) !important; }
+
+.bg-color-64 { background-color: var(--color-64) !important; }
+.border-color-64 { border-color: var(--color-64) !important; }
+.text-color-64 { color: var(--color-64) !important; }
+
+.bg-color-65 { background-color: var(--color-65) !important; }
+.border-color-65 { border-color: var(--color-65) !important; }
+.text-color-65 { color: var(--color-65) !important; }
+
+.bg-color-66 { background-color: var(--color-66) !important; }
+.border-color-66 { border-color: var(--color-66) !important; }
+.text-color-66 { color: var(--color-66) !important; }
+
+.bg-color-67 { background-color: var(--color-67) !important; }
+.border-color-67 { border-color: var(--color-67) !important; }
+.text-color-67 { color: var(--color-67) !important; }
+
+.bg-color-68 { background-color: var(--color-68) !important; }
+.border-color-68 { border-color: var(--color-68) !important; }
+.text-color-68 { color: var(--color-68) !important; }
+
+.bg-color-69 { background-color: var(--color-69) !important; }
+.border-color-69 { border-color: var(--color-69) !important; }
+.text-color-69 { color: var(--color-69) !important; }
+
+.bg-color-70 { background-color: var(--color-70) !important; }
+.border-color-70 { border-color: var(--color-70) !important; }
+.text-color-70 { color: var(--color-70) !important; }
+
+.bg-color-71 { background-color: var(--color-71) !important; }
+.border-color-71 { border-color: var(--color-71) !important; }
+.text-color-71 { color: var(--color-71) !important; }
+
+.bg-color-72 { background-color: var(--color-72) !important; }
+.border-color-72 { border-color: var(--color-72) !important; }
+.text-color-72 { color: var(--color-72) !important; }
+
+.bg-color-73 { background-color: var(--color-73) !important; }
+.border-color-73 { border-color: var(--color-73) !important; }
+.text-color-73 { color: var(--color-73) !important; }
+
+.bg-color-74 { background-color: var(--color-74) !important; }
+.border-color-74 { border-color: var(--color-74) !important; }
+.text-color-74 { color: var(--color-74) !important; }
+
+.bg-color-75 { background-color: var(--color-75) !important; }
+.border-color-75 { border-color: var(--color-75) !important; }
+.text-color-75 { color: var(--color-75) !important; }
+
+.bg-color-76 { background-color: var(--color-76) !important; }
+.border-color-76 { border-color: var(--color-76) !important; }
+.text-color-76 { color: var(--color-76) !important; }
+
+.bg-color-77 { background-color: var(--color-77) !important; }
+.border-color-77 { border-color: var(--color-77) !important; }
+.text-color-77 { color: var(--color-77) !important; }
+
+.bg-color-78 { background-color: var(--color-78) !important; }
+.border-color-78 { border-color: var(--color-78) !important; }
+.text-color-78 { color: var(--color-78) !important; }
+
+.bg-color-79 { background-color: var(--color-79) !important; }
+.border-color-79 { border-color: var(--color-79) !important; }
+.text-color-79 { color: var(--color-79) !important; }
+
+.bg-color-80 { background-color: var(--color-80) !important; }
+.border-color-80 { border-color: var(--color-80) !important; }
+.text-color-80 { color: var(--color-80) !important; }
+
+.bg-color-81 { background-color: var(--color-81) !important; }
+.border-color-81 { border-color: var(--color-81) !important; }
+.text-color-81 { color: var(--color-81) !important; }
+
+.bg-color-82 { background-color: var(--color-82) !important; }
+.border-color-82 { border-color: var(--color-82) !important; }
+.text-color-82 { color: var(--color-82) !important; }
+
+.bg-color-83 { background-color: var(--color-83) !important; }
+.border-color-83 { border-color: var(--color-83) !important; }
+.text-color-83 { color: var(--color-83) !important; }
+
+.bg-color-84 { background-color: var(--color-84) !important; }
+.border-color-84 { border-color: var(--color-84) !important; }
+.text-color-84 { color: var(--color-84) !important; }
+
+.bg-color-85 { background-color: var(--color-85) !important; }
+.border-color-85 { border-color: var(--color-85) !important; }
+.text-color-85 { color: var(--color-85) !important; }
+
+.bg-color-86 { background-color: var(--color-86) !important; }
+.border-color-86 { border-color: var(--color-86) !important; }
+.text-color-86 { color: var(--color-86) !important; }
+
+.bg-color-87 { background-color: var(--color-87) !important; }
+.border-color-87 { border-color: var(--color-87) !important; }
+.text-color-87 { color: var(--color-87) !important; }
+
+.bg-color-88 { background-color: var(--color-88) !important; }
+.border-color-88 { border-color: var(--color-88) !important; }
+.text-color-88 { color: var(--color-88) !important; }
+
+.bg-color-89 { background-color: var(--color-89) !important; }
+.border-color-89 { border-color: var(--color-89) !important; }
+.text-color-89 { color: var(--color-89) !important; }
+
+.bg-color-90 { background-color: var(--color-90) !important; }
+.border-color-90 { border-color: var(--color-90) !important; }
+.text-color-90 { color: var(--color-90) !important; }
+
+.bg-color-91 { background-color: var(--color-91) !important; }
+.border-color-91 { border-color: var(--color-91) !important; }
+.text-color-91 { color: var(--color-91) !important; }
+
+.bg-color-92 { background-color: var(--color-92) !important; }
+.border-color-92 { border-color: var(--color-92) !important; }
+.text-color-92 { color: var(--color-92) !important; }
+
+.bg-color-93 { background-color: var(--color-93) !important; }
+.border-color-93 { border-color: var(--color-93) !important; }
+.text-color-93 { color: var(--color-93) !important; }
+
+.bg-color-94 { background-color: var(--color-94) !important; }
+.border-color-94 { border-color: var(--color-94) !important; }
+.text-color-94 { color: var(--color-94) !important; }
+
+.bg-color-95 { background-color: var(--color-95) !important; }
+.border-color-95 { border-color: var(--color-95) !important; }
+.text-color-95 { color: var(--color-95) !important; }
+
+.bg-color-96 { background-color: var(--color-96) !important; }
+.border-color-96 { border-color: var(--color-96) !important; }
+.text-color-96 { color: var(--color-96) !important; }
+
+.bg-color-97 { background-color: var(--color-97) !important; }
+.border-color-97 { border-color: var(--color-97) !important; }
+.text-color-97 { color: var(--color-97) !important; }
+
+.bg-color-98 { background-color: var(--color-98) !important; }
+.border-color-98 { border-color: var(--color-98) !important; }
+.text-color-98 { color: var(--color-98) !important; }
+
+.bg-color-99 { background-color: var(--color-99) !important; }
+.border-color-99 { border-color: var(--color-99) !important; }
+.text-color-99 { color: var(--color-99) !important; }
+
+.bg-color-100 { background-color: var(--color-100) !important; }
+.border-color-100 { border-color: var(--color-100) !important; }
+.text-color-100 { color: var(--color-100) !important; }
+
+
+

@@ -1,0 +1,13 @@
+<figure id = "{{ id }}" class="figure {{ extra_class }}">
+
+<img
+    src="{{ src }}"
+    class="figure-img {{ image_class }} {% if fluid %}img-fluid{% endif %}"
+    height="{% if height %}{{ height }}{% endif %}"
+    width="{% if width %}{{ width }}{% endif %}"
+    alt="{{ alt }}"
+>
+    {% if caption %}
+    <figcaption class="figure-caption">{{ caption }}</figcaption>
+    {% endif %}
+</figure>

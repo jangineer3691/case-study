@@ -1,0 +1,15 @@
+<div id="messages-container" style="position: fixed; bottom: 10px; right: 10px; z-index: 10000; width: 300px;">
+{% for message in messages %}
+    <div class="alert {{ message.tags }}" role="alert">
+        {{ message }}
+    </div>
+{% endfor %}
+</div>
+<script>
+    setTimeout(function() {
+        var container = document.querySelector('#messages-container');
+        if (container) {
+            container.style.display = 'none';
+        }
+    }, 5000); // Hide messages after 5 seconds
+</script>

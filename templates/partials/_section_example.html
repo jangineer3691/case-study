@@ -1,0 +1,75 @@
+{% component 'section'
+        title_class="text-light"
+        subtitle_class="text-muted"
+        extra_class=""
+        row_class="g-3"
+    %}
+        {% fill 'body' %}
+
+        <div class="col">
+            {% component 'card'
+            title="CONTENT"
+            extra_class="mb-3 text-center opacity-75 hover-opacity-100 bg-dark text-light text-color-5 border-color-5"
+            header_class="border-color-5 "
+            body_class="border-color-5 "
+            title_class="letter-spacing-lg"
+            url="#"
+            tooltip="Create content pages..."
+            %}
+            {% fill 'body' %}
+            {% component 'icon' variant="file-richtext" size="l" extra_class="text-color-5" / %}
+            
+            {% endfill %}
+            {% endcomponent %}
+        </div>
+        <div class="col">
+            {% component 'card'
+            title="LAYOUT"
+            extra_class="mb-3 text-center opacity-75 hover-opacity-100 bg-dark text-light text-color-15 border-color-15"
+            header_class="border-color-15 "
+            body_class="border-color-5"
+            title_class="letter-spacing-lg"
+            url="#"
+            tooltip="Design content layouts..."
+            %}
+            {% fill 'body' %}
+            {% component 'icon' variant="layout-wtf" size="l" extra_class="text-color-15" / %}
+            
+            {% endfill %}
+            {% endcomponent %}
+        </div>
+        <div class="col">
+            {% component 'card'
+            title="GLOSSARY"
+            extra_class="mb-3 text-center opacity-75 hover-opacity-100 bg-dark text-light text-color-25 border-color-25"
+            header_class="border-color-25 "
+            body_class="border-color-25"
+            title_class="letter-spacing-lg"
+            url="#"
+            tooltip="Manage terms..."
+            %}
+            {% fill 'body' %}
+            {% component 'icon' variant="book" size="l" extra_class="text-color-25" / %}
+            
+            {% endfill %}
+            {% endcomponent %}
+        </div>
+        <div class="col">
+            {% component 'card'
+            title="MEDIA"
+            extra_class="mb-3 text-center opacity-75 hover-opacity-100 bg-dark text-light text-color-35 border-color-35"
+            header_class="border-color-35 "
+            body_class="border-color-35"
+            title_class="letter-spacing-lg"
+            url="#"
+            tooltip="Manage media..."
+            %}
+            {% fill 'body' %}
+            {% component 'icon' variant="image" size="l" extra_class="text-color-35 " / %}
+            
+            {% endfill %}
+            {% endcomponent %}
+        </div>
+        
+        {% endfill %}
+    {% endcomponent %}

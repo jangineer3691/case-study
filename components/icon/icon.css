@@ -1,0 +1,158 @@
+.icon-hover:hover {
+    background-color: RGBA(33,37,41,var(--bs-bg-opacity,1))!important;
+    color: white;
+
+}
+
+
+.rotating-icon {
+  display: inline-block;              /* important for transform */
+  animation: spin 1s linear infinite; /* speed | timing | repeat */
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.rotating-icon.slow { animation-duration: 2s; }
+.rotating-icon.fast { animation-duration: 0.6s; }
+
+
+.rotating-icon-hover {
+  display: inline-block;
+}
+.rotating-icon-hover:hover {
+  animation: spin 0.8s linear infinite;
+}
+
+
+.color-icon-cycle {
+  display: inline-block;                 /* optional, useful if you also rotate */
+  animation: colorCycle 10s steps(1, end) infinite;
+}
+
+.color-icon-cycle-gradient {
+  display: inline-block;                 /* optional, useful if you also rotate */
+  animation: colorCycleGradient 10s steps(1, end) infinite;
+}
+
+/* example with 0..10 variables */
+@keyframes colorCycle {
+  0%   { color: var(--color-0); }
+  10%  { color: var(--color-10); }
+  20%  { color: var(--color-20); }
+  30%  { color: var(--color-30); }
+  40%  { color: var(--color-40); }
+  50%  { color: var(--color-50); }
+  60%  { color: var(--color-60); }
+  70%  { color: var(--color-70); }
+  80%  { color: var(--color-80); }
+  90%  { color: var(--color-90); }
+  100% { color: var(--color-100); }
+}
+
+
+@keyframes colorCycleGradient {
+  0% { color: var(--color-0); }
+  1% { color: var(--color-1); }
+  2% { color: var(--color-2); }
+  3% { color: var(--color-3); }
+  4% { color: var(--color-4); }
+  5% { color: var(--color-5); }
+  6% { color: var(--color-6); }
+  7% { color: var(--color-7); }
+  8% { color: var(--color-8); }
+  9% { color: var(--color-9); }
+  10% { color: var(--color-10); }
+  11% { color: var(--color-11); }
+  12% { color: var(--color-12); }
+  13% { color: var(--color-13); }
+  14% { color: var(--color-14); }
+  15% { color: var(--color-15); }
+  16% { color: var(--color-16); }
+  17% { color: var(--color-17); }
+  18% { color: var(--color-18); }
+  19% { color: var(--color-19); }
+  20% { color: var(--color-20); }
+  21% { color: var(--color-21); }
+  22% { color: var(--color-22); }
+  23% { color: var(--color-23); }
+  24% { color: var(--color-24); }
+  25% { color: var(--color-25); }
+  26% { color: var(--color-26); }
+  27% { color: var(--color-27); }
+  28% { color: var(--color-28); }
+  29% { color: var(--color-29); }
+  30% { color: var(--color-30); }
+  31% { color: var(--color-31); }
+  32% { color: var(--color-32); }
+  33% { color: var(--color-33); }
+  34% { color: var(--color-34); }
+  35% { color: var(--color-35); }
+  36% { color: var(--color-36); }
+  37% { color: var(--color-37); }
+  38% { color: var(--color-38); }
+  39% { color: var(--color-39); }
+  40% { color: var(--color-40); }
+  41% { color: var(--color-41); }
+  42% { color: var(--color-42); }
+  43% { color: var(--color-43); }
+  44% { color: var(--color-44); }
+  45% { color: var(--color-45); }
+  46% { color: var(--color-46); }
+  47% { color: var(--color-47); }
+  48% { color: var(--color-48); }
+  49% { color: var(--color-49); }
+  50% { color: var(--color-50); }
+  51% { color: var(--color-51); }
+  52% { color: var(--color-52); }
+  53% { color: var(--color-53); }
+  54% { color: var(--color-54); }
+  55% { color: var(--color-55); }
+  56% { color: var(--color-56); }
+  57% { color: var(--color-57); }
+  58% { color: var(--color-58); }
+  59% { color: var(--color-59); }
+  60% { color: var(--color-60); }
+  61% { color: var(--color-61); }
+  62% { color: var(--color-62); }
+  63% { color: var(--color-63); }
+  64% { color: var(--color-64); }
+  65% { color: var(--color-65); }
+  66% { color: var(--color-66); }
+  67% { color: var(--color-67); }
+  68% { color: var(--color-68); }
+  69% { color: var(--color-69); }
+  70% { color: var(--color-70); }
+  71% { color: var(--color-71); }
+  72% { color: var(--color-72); }
+  73% { color: var(--color-73); }
+  74% { color: var(--color-74); }
+  75% { color: var(--color-75); }
+  76% { color: var(--color-76); }
+  77% { color: var(--color-77); }
+  78% { color: var(--color-78); }
+  79% { color: var(--color-79); }
+  80% { color: var(--color-80); }
+  81% { color: var(--color-81); }
+  82% { color: var(--color-82); }
+  83% { color: var(--color-83); }
+  84% { color: var(--color-84); }
+  85% { color: var(--color-85); }
+  86% { color: var(--color-86); }
+  87% { color: var(--color-87); }
+  88% { color: var(--color-88); }
+  89% { color: var(--color-89); }
+  90% { color: var(--color-90); }
+  91% { color: var(--color-91); }
+  92% { color: var(--color-92); }
+  93% { color: var(--color-93); }
+  94% { color: var(--color-94); }
+  95% { color: var(--color-95); }
+  96% { color: var(--color-96); }
+  97% { color: var(--color-97); }
+  98% { color: var(--color-98); }
+  99% { color: var(--color-99); }
+  100% { color: var(--color-100); }
+}   

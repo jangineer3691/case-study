@@ -1,0 +1,36 @@
+<table class="table {{ extra_class }}">
+{% if header is True %}
+    <thead class="{{ header_class }} {% if sticky %}sticky-top{% endif %}">
+        <tr>
+            {% if index is True %}
+                <th scope="col">#</th>
+            {% endif %}
+            {% for key in columns %}
+                <th scope="col">{{ key|upper }}</th>
+            {% endfor %}
+        </tr>
+    </thead>
+{% endif %}
+  
+  <tbody class="{{ body_class }}">
+    {% for row in rows %}
+        <tr>
+            {% if index is True %}
+                <th scope="row">{{ indices|slice:forloop.counter|last }}</th>
+            {% endif %}
+            {% for value in row %}
+                <td>
+                {% if value is True %}
+                {% component 'icon' variant='check-lg' size='1em' extra_class='text-color-5' / %}
+                {% elif value is False %}
+                {% component 'content-icon' variant='x-lg' size='1em' extra_class='text-color-40' / %}
+                {% else %}
+                {{ value }}
+                {% endif %}
+                </td>
+                
+            {% endfor %}
+        </tr>
+    {% endfor %}
+  </tbody>
+</table>

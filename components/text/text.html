@@ -1,0 +1,11 @@
+<p id="{{ id }}" class="text {{ extra_class }} {{ text_class }} text-{{ align }}">
+    {% if title %}
+    <h3><strong>{{ title }}</strong></h3>
+    {% endif %}
+    {% if subtitle %}
+    <em>{{ subtitle }}</em>
+    {% endif %}
+    {% if text %}
+    {{ text|linebreaks }}
+    {% endif %}
+</p>

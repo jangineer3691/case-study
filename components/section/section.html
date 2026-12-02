@@ -1,0 +1,51 @@
+<section id="{{ id }}" class="section {{ extra_class }}">
+    <div class="container {{ container_class }}">
+        
+        <div class="section-header row {{ header_class }}">
+            {% if slots.header %}
+            {% slot "header" %}
+            {% endslot %}
+            {% else %}
+                {% if title %}
+                <h2 class="{{ title_class }}">{{ title }}</h2>
+                {% endif %}
+                <hr class="section-divider {{ divider_class }}">
+                {% if subtitle %}
+                <em class="{{ subtitle_class }}">{{ subtitle }}</em>
+                {% endif %}
+            {% endif %}
+        </div>
+        <div class="section-body row {{ body_class }}">
+           
+            {% slot "body" %}
+            {% endslot %}
+        </div>
+        <div class="row {{ row_class }}">
+            {% if slots.left %}
+            <div class="col-3 {{ col_class }}">
+                {% slot "left" %}
+                {% endslot %}
+            </div>
+            {% endif %}
+            {% if slots.center %}
+            <div class="col {{ col_class }}">
+                {% slot "center" %}
+                {% endslot %}
+            </div>
+            {% endif %}
+            {% if slots.right %}
+            <div class="col-3 {{ col_class }}">
+                {% slot "right" %}
+                {% endslot %}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+<!-- Footer slot section -->
+    <div class="section-footer {{ footer_class }}">
+        {% slot 'footer' %}
+        {% endslot %}
+    </div>
+    
+</section>

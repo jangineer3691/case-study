@@ -1,0 +1,50 @@
+{% load static %}
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary {{ extra_class }}">
+  <div class="container-fluid mt-0">
+
+    {% if slots.domain %}
+        <a class="navbar-brand" href="#">
+            {% slot 'domain' %}{% endslot %}
+        </a>
+    {% endif %}
+
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+
+    <div class="collapse navbar-collapse px-5" id="navbarSupportedContent">
+    
+        {% slot 'navigation' default %}
+            <ul class="navbar-nav pb-3 {{ navigation_class }}">
+                {% if menu %}
+                
+                 
+                {% endif %}
+                {% for item in items %}
+                <!--Nav Items from context-->
+                <li class="nav-item {{ item_class }}">
+                    <a class="nav-link {{ link_class }}{% if request.path == item.url %}active{% endif %}" aria-current="page" href="{{ item.url }}">
+                        {% if item.icon %}
+                            <i class="bi {{ item.icon }} " style="font-size: 1rem;"></i>
+                        {% endif %}
+                        <span class="{{ label_class }}"> {{ item.label }}</span>
+                    </a>
+                </li>
+                {% endfor %}
+
+                
+            </ul>
+        {% endslot %}
+
+        {% if 'search' %}
+            {% component 'search' extra_class='mt-2' / %}
+        {% endif %}
+      
+    </div>
+
+
+  </div>
+</nav>

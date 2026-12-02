@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% load component_tags %}
+{% load static %}
+
+{% block background %}
+<div class="bg-animation-raster bg-raster bg-raster-darkgray viewport-cover-fix"></div>
+{% endblock %}
+{% block main %}
+
+{% include "partials/_content.html" with sections=sections %}
+{% endblock %}

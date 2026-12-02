@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% load component_tags %}
+{% load static %}
+
+{% block background %}
+<div class="bg-animation-raster bg-raster bg-raster-darkgray viewport-cover-fix"></div>
+{% endblock %}
+
+{% block main %}
+
+    {% component 'kanban'
+    tasks=tasks
+    extra_class="py-5"
+    container_class="container-fluid"
+    card_class="bg-dark bg-opacity-25  shadow-lg"
+    fluid=True
+    
+    / %}
+
+    
+
+{% endblock %}

@@ -1,0 +1,61 @@
+<div class="card shadow bg-dark text-light bg-opacity-25 opacity-75 hover-opacity-100 border-white">
+  <div class="card-header d-flex justify-content-between align-items-center">
+    <h6 class="card-title mb-0 font-monospace">Preview</h6>
+    <a
+        class="btn btn-sm btn-outline-dark shadow"
+        href="{{ object.file.url }}"
+        target="_blank"
+        rel="noopener"
+        data-bs-toggle="tooltip"
+        data-bs-placement="top"
+        data-bs-title="Open in new tab"
+        >
+      {% component 'content-icon' variant='box-arrow-up-right' size='1.2em' / %}
+    </a>
+  </div>
+
+  <div class="card-body bg-opacity-25">
+    {% if object.file and object.format == "pdf" %}
+      <object
+        data="{{ object.file.url }}"
+        type="application/pdf"
+        width="100%"
+        height="800"
+        class="rounded border"
+      >
+        <embed
+          src="{{ object.file.url }}"
+          type="application/pdf"
+          width="100%"
+          height="700"
+        />
+        <div class="alert alert-secondary mt-2 mb-0">
+          Preview unavailable in browser.
+          <a href="{{ object.file.url }}" target="_blank" rel="noopener">Open</a>
+        </div>
+      </object>
+
+    {% elif object.file and object.format == "csv" %}
+      <div class="table-responsive" style="max-height: 1000px;">
+        {% component 'content-table'
+            df=dataframe
+            extra_class="table-striped table-hover"
+            header_class="bg-white shadow"
+            index=True
+            header=True
+            
+            
+            
+        / %}
+      </div>
+
+    {% else %}
+      <div class="text-muted">No preview for this file type.</div>
+      {% if object.file %}
+        <a class="btn btn-outline-secondary btn-sm mt-2" href="{{ object.file.url }}" target="_blank" rel="noopener">
+          Download file
+        </a>
+      {% endif %}
+    {% endif %}
+  </div>
+</div>

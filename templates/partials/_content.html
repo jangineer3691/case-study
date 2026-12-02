@@ -1,0 +1,14 @@
+{% for section in sections %}
+        {% component 'section'
+            title=section.title
+            extra_class="py-5"
+            title_class="text-light"
+            body_class="text-light"
+        %}
+            {% fill 'body' %}
+            
+
+                {{ section.content|linebreaks }}
+            {% endfill %}
+        {% endcomponent %}
+{% endfor %}

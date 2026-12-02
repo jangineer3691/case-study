@@ -1,0 +1,22 @@
+<!--Title Section-->
+<div class="container-fluid pt-1" id="page-title">
+    <div class="row">
+        <div class="col">
+            <h1 class="display-4 letter-spacing-lg {% if color %}text-color-{{ color|add:"5" }}{% else %}text-color-default{% endif %}">
+                {% component 'icon' variant=icon size='l' / %}
+                {{ title|upper }}
+                
+            </h1>
+        </div>
+        <div class="col-1  d-flex flex-column justify-content-end">   
+        </div>
+       
+         <div class="col text-end d-flex flex-column justify-content-end">
+              <div class="d-flex justify-content-end align-items-center gap-2 flex-wrap">
+              </div> 
+          </div>
+    </div>
+    <div class="divider-blur-strong"></div>
+  
+</div>
+<!--End of Title Section-->

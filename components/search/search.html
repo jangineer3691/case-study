@@ -1,0 +1,14 @@
+<form method="get" class="search {{ extra_class }}">
+  <div class="input-group">
+    <input
+      type="text"
+      name="q"
+      value="{{ query }}"
+      class="form-control {{ input_class }}"
+      placeholder="{{ input_placeholder }}"
+    >
+    <button type="submit" class="btn {{ button_class }}">
+      {% component 'icon' variant='search' size='{{ size|default:"s" }}' / %}
+    </button>
+  </div>
+</form>

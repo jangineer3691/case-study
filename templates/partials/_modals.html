@@ -1,0 +1,78 @@
+{% if object.get_update_url is not None and object.get_update_url != "" and form is not None %}
+{% component 'modal'
+  id='editModal'
+  title='Edit'
+  label='edit'
+  icon='pencil-fill'
+%}
+{% fill 'body' %}
+  {% component 'form'
+        form=form
+        extra_class="bg-transparent border-white"
+        method="post"
+        action=object.get_update_url
+        next=request.get_full_path
+  / %}
+{% endfill %}
+{% endcomponent %}
+{% endif %}
+
+
+
+
+
+{% if object.get_delete_url is not None and object.get_delete_url != "" %}
+{% component 'modal'
+  id='deleteModal'
+  title='Delete'
+  label='delete'
+%}
+{% fill 'body' %}
+  {% component 'delete'
+    item=object
+    content_type=content_type
+    extra_class='bg-transparent border-0'
+    action_url=object.get_delete_url
+  / %}
+{% endfill %}
+{% endcomponent %}
+
+
+{% endif %}
+{% if create_url is not None and create_url != "" and form is not None %}
+{% component 'modal'
+  id='addModal'
+  title='Create'
+  label='create'
+  icon='plus'
+%}
+{% fill 'body' %}
+  {% component 'form'
+        form=form
+        extra_class="bg-transparent border-white"
+        method="post"
+        action=create_url
+        next=request.get_full_path
+  / %}
+{% endfill %}
+{% endcomponent %}
+{% endif %}
+
+{% if upload_url is not None and upload_url != "" and form is not None %}
+{% component 'modal'
+  id='uploadModal'
+  title='Upload'
+  label='upload'
+  icon='upload'
+%}
+{% fill 'body' %}
+  {% component 'form'
+        form=form
+        extra_class="bg-transparent border-white"
+        method="post"
+        action=upload_url
+        next=request.get_full_path
+  / %}
+{% endfill %}
+{% endcomponent %}
+{% endif %}

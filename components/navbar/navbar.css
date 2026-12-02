@@ -1,0 +1,17 @@
+.navbar {
+    z-index: 10;
+
+}
+
+.nav-bg-variant {
+    background: #ffffff;
+    background: linear-gradient(180deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.8) 80%, rgba(255, 255, 255, 0.4) 90%, rgba(255, 255, 255, 0.01) 100%);
+}
+.nav-item {
+    z-index: 100;
+}
+
+.nav-item:hover {
+    transform: scale(1.3);
+}
+

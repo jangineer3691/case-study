@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% load component_tags %}
+
+
+
+
+{% block main %}
+
+  {% component 'grid'
+        extra_class='py-3'
+        variant='icon'
+        row_class='g-3 py-2'
+        card_class='text-center hover-zoom opacity-75 hover-opacity-100 shadow-sm'
+        icon_class=''
+        size='3rem'
+    %}
+        {% fill 'content' %}
+        {% for color in colors %}
+            <div class="col-2">
+                <a
+                    href="#"
+                    class="d-block text-decoration-none hover-zoom"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="top"
+                    title="{{ color.rgb }}"
+                >
+                {% component 'card'
+                    title=color.name
+                    text='{{ color.hex }}'
+                    tooltip='{{ color.rgb }}'
+                    extra_class='{{ color.bg_class }} w-100 h-100'
+                    
+                %}
+                {% fill 'body' %}
+                <dl class="row {{ row_class }}">
+                <dt class="col-sm-6"><span class="text-color-84">{{ "INDEX" | upper }}</span></dt>
+                <dd class="col-sm-6">
+                    <code class="text-color-0">{{ color.number }}</code>
+                </dd>
+                <dt class="col-sm-6"><span class="text-color-84">{{ "HEX" | upper }}</span></dt>
+                <dd class="col-sm-6">
+                    <code class="text-color-0">{{ color.hex }}</code>
+                </dd>
+                </dl>
+            
+                {% endfill %}
+                {% endcomponent %}
+                </a>
+            </div>
+        {% endfor %}
+        {% endfill %}
+    {% endcomponent %}
+
+
+
+
+
+
+ 
+
+{% endblock %}

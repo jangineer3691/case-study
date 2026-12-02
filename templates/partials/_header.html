@@ -1,0 +1,83 @@
+<header class="sticky-top shadow-lg text-bg-dark bg-animation-raster bg-raster bg-raster-darkgray">
+    <div class="px-3 py-2 border-bottom">
+        <div class="container">
+            <div
+            class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"
+            >
+                    <a
+                        href="/"
+                        class="d-flex align-items-center mb-lg-0 me-lg-auto link-body-emphasis text-muted text-decoration-none"
+                    >
+                        {% component 'icon' variant='gear-wide-connected' size='l' extra_class='rotating-icon slow' / %}
+        
+                        <span class="fs-1 p-2 text-muted text-light font-monospace">CASE STUDY</span>
+                        
+                    </a>
+                    <a
+                        href="{% url 'index' %}"
+                        class="nav-link px-2 text-center"
+                        data-bs-toggle="tooltip"
+                        data-bs-placement="bottom"
+                        data-bs-title="Home"
+                    >
+                        <i class="bi bi-house d-block mx-auto " style="font-size: 2rem;"></i>
+                    </a>
+                    
+                    <a
+                        href="{% url 'terms:list' %}"
+                        class="nav-link px-2 text-center"
+                        disabled="true"
+                        data-bs-toggle="tooltip"
+                        data-bs-placement="bottom"
+                        data-bs-title="Glossary"
+                    >
+                        <i class="bi bi-book d-block mx-auto " style="font-size: 2rem;"></i>
+                    </a>
+                    <a
+                        href="#"
+                        class="nav-link px-2 text-center"
+                        disabled="true"
+                        data-bs-toggle="tooltip"
+                        data-bs-placement="bottom"
+                        data-bs-title="Notes"
+                    >
+                        <i class="bi bi-sticky d-block mx-auto " style="font-size: 2rem;"></i>
+                    </a>
+                   
+
+                    
+
+
+                    
+                    
+                    <a
+                        href="{% url 'admin:index' %}"
+                        class="nav-link px-2 text-center"
+                        target="_blank"
+                        data-bs-toggle="tooltip"
+                        data-bs-placement="bottom"
+                        data-bs-title="Admin"
+                    >
+                        <i class="bi bi-database-lock d-block mx-auto " style="font-size: 2rem;"></i>
+                    </a>
+                    <a
+                        href="https://lucid.app/lucidchart/278391af-05a1-41aa-b18a-7a352be2464c/edit?viewport_loc=-7308%2C-6464%2C26004%2C15380%2C.dPp3C19_-KP&invitationId=inv_f113f2e9-ff06-4e75-90d7-c45ce31b01be"
+                        class="nav-link px-2 text-center"
+                        target="_blank"
+                        data-bs-toggle="tooltip"
+                        data-bs-placement="bottom"
+                        data-bs-title="Lucid Chart"
+                    >
+                        <i class="bi bi-pencil-square d-block mx-auto " style="font-size: 2rem;"></i>
+                    </a>
+
+            </div>
+        </div>
+    </div>
+    <div class="px-3 py-2 border-bottom bg-light bg-color-˜{{ color|add:'3' }} opacity-75 text-secondary">
+        <div class="container d-flex flex-wrap justify-content-center">
+            <span class="fs-6 font-monospace">{% if domain %}{{ domain|upper }}{% else %}{{ request.resolver_match.view_name|upper }}{% endif %} {% if content_type %}- {{ content_type }}{% endif %}</span>
+        </div>
+    </div>
+    
+</header>
