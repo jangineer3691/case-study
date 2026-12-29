@@ -1,6 +1,6 @@
 <div class="grid {{ extra_class}}">
 
-    <div class="container {{ container_class }}">
+    <div class="container{% if fluid %}-fluid{% endif %} {{ container_class }}">
 
         <!-- Grid From Items Intput-->
         <div class="row row-cols-{{ cols }} {{ row_class }}">
@@ -18,14 +18,14 @@
                             
                             {% if variant == 'icon' %}
                                 {% if item.icon %}
-                                    {% component 'content-icon'
+                                    {% component 'icon'
                                         variant=item.icon
                                         extra_class=icon_class
                                         size=icon_size
                                         color=icon_color
                                     / %}
                                 {% else %}
-                                    {% component 'content-icon'
+                                    {% component 'icon'
                                         fill=True variant=icon
                                         extra_class=icon_class
                                         size=icon_size

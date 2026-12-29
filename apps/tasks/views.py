@@ -14,10 +14,12 @@ from django.utils.http import url_has_allowed_host_and_scheme
 from django.contrib import messages
 from django.utils.functional import cached_property
 
-from string import ascii_uppercase
+from string import ascii_uppercase, ascii_lowercase, ascii_letters
 
 
 from core.views.mixins import PageMixIn
+from django.utils.functional import cached_property
+from django.db.models import Q
 from .models import Task
 from .forms import TaskForm, FilterKindForm, FilterPriorityForm, FilterComplexityForm
 
@@ -83,7 +85,7 @@ class TaskListView(TaskMixin, ListView):
     model = Task
     context_object_name = "tasks"
     form_class = TaskForm
-    page_title = "Tasks Board"
+    page_title = "Tasks"
 
     @cached_property
     def filters(self):
@@ -93,6 +95,10 @@ class TaskListView(TaskMixin, ListView):
             "complexity": FilterComplexityForm(self.request.GET),
         }
 
+    def setup(self, request, *args, **kwargs):
+        super().setup(request, *args, **kwargs)
+        self.query = self.request.GET.get("q", "").strip()
+
     def get_form(self):
         return self.form_class()
 
@@ -101,13 +107,25 @@ class TaskListView(TaskMixin, ListView):
 
     def get_queryset(self):
         queryset = super().get_queryset()
-        query = self.request.GET.get("q", "").strip()
-
-        if query:
-            if query[0] not in ascii_uppercase or len(query[0]) != 1:
+        if self.query:
+            letter = self.query[0]
+            if letter not in ascii_letters:
                 return queryset.none()
-            queryset = queryset.filter(name__istartswith=query[0])
+            queryset = queryset.filter(
+                name__icontains=letter
+                )
+
+        for field, form in self.filters.items():
+            if field not in self.request.GET:
+                continue
+            if not form.is_valid():
+                return queryset.none()
+            value = form.cleaned_data.get(field)
+            if value:
+                queryset = queryset.filter(**{field: value})
+
         return queryset
+        
 
     def get_context_data(self, **kwargs):
         ctx = super().get_context_data(**kwargs)
@@ -115,7 +133,8 @@ class TaskListView(TaskMixin, ListView):
         ctx['form'] = self.get_form()
         ctx['filters'] = self.filters
         ctx['page_title'] = self.page_title
-        pp(ctx)
+        ctx['query'] = self.query
+        #pp(ctx)
 
         return ctx
 
@@ -123,7 +142,7 @@ class TaskListView(TaskMixin, ListView):
 @login_required
 @require_POST
 def task_move(request):
-    task_id = int(request.POST.get("task_id")[0])
+    task_id = int(request.POST.get("task_id"))
     new_status = int(request.POST.get("new_status")[0])
     print(f"Moving task {task_id} to new status {new_status}")
     allowed = {choice[0] for choice in Task._meta.get_field("status").choices}
@@ -134,8 +153,9 @@ def task_move(request):
     print("allowed:", {c[0] for c in Task._meta.get_field("status").choices})
     if new_status not in allowed:
         return JsonResponse({"ok": False, "error": "Invalid status"}, status=400)
-
+    
     task = get_object_or_404(Task, pk=task_id)
+    pp(task.info())
     task.status = new_status
     task.save(update_fields=["status"])
 
@@ -152,8 +172,14 @@ class TaskDetailView(TaskMixin, DetailView):
     title = "Task Detail"
     color = 90
     icon = "check2-square"
+    page_title = "Task Detail"
+    form_class = TaskForm
 
+
+    def get_form(self):
+        return self.form_class(instance=self.get_object())
 
     def get_context_data(self, **kwargs):
-        super_context = super().get_context_data(**kwargs)
-        return super_context
+        ctx = super().get_context_data(**kwargs)
+        ctx['form'] = self.get_form()
+        return ctx

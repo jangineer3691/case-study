@@ -25,6 +25,13 @@ class GenericContentTypeURLMixin:
         )
         return ct.app_label, ct.model
 
+    def get_content_type(self, for_concrete_model=False):
+        ct = ContentType.objects.get_for_model(
+            self,
+            for_concrete_model=for_concrete_model
+        )
+        return ct
+
     def get_detail_url(self):
         app, component = self._ct_parts(for_concrete_model=False)
         return reverse("detail", kwargs={
@@ -32,9 +39,6 @@ class GenericContentTypeURLMixin:
             "component": component,
             "object_id": self.pk,
         })
-    
-    def get_absolute_url(self):
-        return self.get_detail_url()
 
     def get_edit_url(self):
         app, component = self._ct_parts(for_concrete_model=False)

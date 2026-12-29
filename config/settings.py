@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'django.contrib.humanize',
     # dependencies
     'django_components',
     "import_export",
@@ -48,18 +49,25 @@ CUSTOM_APPS = [
     'apps.datasets',
     'apps.tasks',
     'apps.terms',
+    'apps.documents',
+    'apps.usecases',
+    'apps.processes',
+    'apps.features',
+    'apps.graphs',
+
 ]
 
-USECASES = [
-    'usecases.policing_equity',
+USECASE_APPS = [
+    'cases.policing_equity',
 ]
 INSTALLED_APPS += CUSTOM_APPS
-INSTALLED_APPS += USECASES
+INSTALLED_APPS += USECASE_APPS
 
 
 
 MEDIA_URL = "/media/"
 MEDIA_ROOT = BASE_DIR / "media"
+USECASE_DIR = BASE_DIR / "cases"
 
 
 MIDDLEWARE = [
@@ -98,6 +106,9 @@ TEMPLATES = [
                 "django.template.loaders.app_directories.Loader",
                 "django_components.template_loader.Loader",
             ],
+            "libraries": {
+                "number_filters": "templatetags.number_filters",
+            },
         },
     },
 ]
@@ -117,6 +128,7 @@ WSGI_APPLICATION = 'config.wsgi.application'
 
 
 DATA_DIR = BASE_DIR / "data"
+IMPORT_DIR = DATA_DIR / "import"
 
 
 DATABASES = {

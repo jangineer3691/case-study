@@ -78,7 +78,7 @@ else:
             KanbanColumn(Status.ACTIVE, "Active", _is_active, order=2, color=10, size=2, in_progress=True, tooltip="Active tasks that are currently in progress."),
             KanbanColumn(Status.READY, "Ready", _is_ready, order=3, color=20, size=2, in_progress=True, tooltip="Ready tasks with satisfied requirements."),
             KanbanColumn(Status.TEST, "Test", _is_test, order=4, color=30, size=2, in_progress=True, tooltip="Tasks that are currently in QA."),
-            KanbanColumn(Status.DONE, "Done", _is_done, order=5, color=80, size=2, in_progress=True, tooltip="Tasks that are completed by defintion of DONE."),
+            KanbanColumn(Status.DONE, "Done", _is_done, order=5, color=50, size=2, in_progress=True, tooltip="Tasks that are completed by defintion of DONE."),
             KanbanColumn(Status.PENDING, "Pending", _is_pending, order=103, color=40, size=6, in_progress=False, on_hold=True, tooltip="Tasks that are on hold."),
             KanbanColumn(Status.CLOSED, "Archive", _is_closed, order=999, color=90, size=6,  in_progress=False, on_hold=True, tooltip="Tasks that are closed."),
         )

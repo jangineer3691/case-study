@@ -1,6 +1,6 @@
 from django.db import models
 from django.urls import reverse
-from core.models.activity import Activity
+from core.models.activity import Activity as AbstractActivity
 # Create your models here.
 import uuid
 
@@ -23,13 +23,14 @@ class Status(models.IntegerChoices):
 class Kind(models.TextChoices):
     """Enumeration of possible task kinds."""
     TASK = 'task', 'Task'
-    IMPLEMENT = 'implement', 'Implementation'
+    DEV = 'dev', 'Development'
     TEST = 'test', 'Testing'
     FEATURE = 'feature', 'Feature Engineering'
     BUG = 'bug', 'Bug Fix'
     RESEARCH = 'research', 'Research'
     DOC = 'doc', 'Documentation'
     ANALYSIS = 'analysis', 'Analysis'
+    PLAN = 'plan', 'Planning'
     MISC = 'misc', 'Miscellaneous'
 
 class Complexity(models.IntegerChoices):
@@ -58,7 +59,7 @@ class Size(models.TextChoices):
     L = 'l', 'large'
     XL = 'xl', 'extra large'
 
-class Task(Activity):
+class Task(AbstractActivity):
     """Model representing a task."""
     class Meta:
         verbose_name = "Task"
@@ -78,7 +79,16 @@ class Task(Activity):
     blocker = models.ForeignKey('self', null=True, blank=True, on_delete=models.SET_NULL, related_name='blocked_tasks')
     scheduled = models.BooleanField(default=False)
     schedule = models.DateTimeField(null=True, blank=True)
+
+    process = models.ForeignKey('processes.Process', null=True, blank=True, on_delete=models.SET_NULL, related_name='activities')
     
+    @property
+    def subtasks(self):
+        return Task.objects.filter(parent=self)
+
+    def _has_subtasks(self):
+        return self._has_children()
+
     
     def get_absolute_url(self):
         """Return the absolute URL for the task."""
@@ -95,6 +105,7 @@ class Task(Activity):
     def get_list_url(self):
         """Return the URL for listing all tasks."""
         return reverse("tasks:list")
+    
 
     def pause(self):
         """Mark the task as paused."""
@@ -118,8 +129,12 @@ class Task(Activity):
 
 
     def save(self, *args, **kwargs):
+        
         self.blocked = False if self.blocker is None else True
         self.scheduled = False if self.schedule is None else True
         if self.blocked or self.paused or self.scheduled:
             self.status = Status.PENDING
+       
         super().save(*args, **kwargs)
+
+        

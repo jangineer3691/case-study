@@ -1,0 +1,18 @@
+{% component 'section'
+    title="Validation"
+    extra_class="bg-color-{{ color|add:"1" }}"
+%}
+{% fill 'center' %}
+    {% if validation %}
+        <p>Validation successful.</p>
+    {% else %}
+        <p>No validation performed yet.</p>
+    {% endif %}
+{% endfill %}
+{% fill 'right' %}
+    {% if validation %}
+        <p>Validation Report:</p>
+
+    {% endif %}
+{% endfill %}
+{% endcomponent %}

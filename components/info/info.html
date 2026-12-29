@@ -22,7 +22,9 @@
                     {% elif value == 'False' %}
                     {% component 'icon' variant='x-circle' extra_class="text-color-95 shadow-sm" / %}
 
-                    {% elif value == None or value == "" or not value %}
+                    {% elif value == '0' or value == 0 %}
+                    <span class="text-color-95">{{ value }}</span>
+                    {% elif value == None or value == "" %}
                     <span class="text-color-95">N/A</span>
                     {% else %}
                     {{ value|linebreaks }}

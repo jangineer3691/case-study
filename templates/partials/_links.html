@@ -10,7 +10,8 @@
     >
         {% component 'icon'
             variant=link.icon or 'link'
-            size=
+            size='{{ size|default:"s" }}'
+            extra_class='text-color-{{ color|add:"5" }}'
         / %}
     </a>
 {% endfor %}

@@ -1,0 +1,61 @@
+<div class="call-to-action bg-dark  bg-opacity-50 shadow-lg   rounded border-color-{{ color|add:"" }} p-3">
+    <h5 class="card-title text-color-{{ color|add:"1" }} font-monospace">Actions</h5>
+    <hr class="border-color-{{ color|add:"9" }}">
+    <div class="d-flex gap-5">
+        
+            {% if primary_action and primary_action.url %}
+              <form method="post" action="{{ primary_action.url }}" class="d-inline">
+                {% csrf_token %}
+                <button
+                  type="submit"
+                  class="btn btn-outline-light shadow border-color-{{ color|add:"5" }} text-color-{{ color|add:"5" }} hover-scale"
+                  data-bs-toggle="tooltip"
+                  data-bs-placement="bottom"
+                  title="{{ primary_action.tooltip|default:'Action' }}"
+                  aria-label="{{ primary_action.tooltip|default:'Action' }}"
+                >
+                    <span class="me-2 font-monospace">
+                    <strong>{{primary_action.label}}</strong>
+                  </span>
+                  {% component 'icon' variant=primary_action.icon|default:"play" size=size|default:"l" extra_class='text-color-'|add:color / %}
+                </button>
+              </form>
+            {% endif %}
+            {% if secondary_action and secondary_action.url %}
+              <form method="post" action="{{ secondary_action.url }}" class="d-inline">
+                {% csrf_token %}
+                <button
+                  type="submit"
+                  class="btn btn-outline-light shadow border-color-{{ color|add:"5" }} text-color-{{ color|add:"5" }} hover-scale"
+                  data-bs-toggle="tooltip"
+                  data-bs-placement="bottom"
+                  title="{{ secondary_action.tooltip|default:'Action' }}"
+                  aria-label="{{ secondary_action.tooltip|default:'Action' }}"
+                >
+                    <span class="me-2 font-monospace">
+                    <strong>{{secondary_action.label}}</strong>
+                  </span>
+                  {% component 'icon' variant=secondary_action.icon|default:"play" size=size|default:"l" extra_class='text-color-'|add:color / %}
+                </button>
+              </form>
+            {% endif %}
+            {% if action and action.url %}
+              <form method="post" action="{{ action.url }}" class="d-inline">
+                {% csrf_token %}
+                <button
+                  type="submit"
+                  class="btn btn-outline-light shadow border-color-{{ color|add:"5" }} text-color-{{ color|add:"5" }} hover-scale"
+                  data-bs-toggle="tooltip"
+                  data-bs-placement="bottom"
+                  title="{{ action.tooltip|default:'Action' }}"
+                  aria-label="{{ action.tooltip|default:'Action' }}"
+                >
+                    <span class="me-2 font-monospace">
+                    <strong>{{action.label}}</strong>
+                  </span>
+                  {% component 'icon' variant=action.icon|default:"play" size=size|default:"l" extra_class='text-color-'|add:color / %}
+                </button>
+              </form>
+            {% endif %}
+    </div>
+</div>

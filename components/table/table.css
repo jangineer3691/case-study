@@ -9,3 +9,8 @@ table {
     width: 100%; /* Full table width */
     border-collapse: collapse;
 }
+
+
+.table-transparent {
+  --bs-table-bg: rgba(255, 255, 255, 0.5);
+}

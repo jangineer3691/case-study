@@ -6,11 +6,11 @@
             >
                     <a
                         href="/"
-                        class="d-flex align-items-center mb-lg-0 me-lg-auto link-body-emphasis text-muted text-decoration-none"
+                        class="d-flex align-items-center mb-lg-0 me-lg-auto link-body-emphasis text-muted text-decoration-none text-color-{{ color|add:'9' }}"
                     >
-                        {% component 'icon' variant='gear-wide-connected' size='l' extra_class='rotating-icon slow' / %}
+                        {% component 'icon' variant='gear-wide-connected' size='xl' extra_class='rotating-icon slow' / %}
         
-                        <span class="fs-1 p-2 text-muted text-light font-monospace">CASE STUDY</span>
+                        <span class="fs-1 p-2 text-muted text-light font-monospace text-color-{{ color|add:'9' }}">CASE STUDY</span>
                         
                     </a>
                     <a
@@ -32,6 +32,16 @@
                         data-bs-title="Glossary"
                     >
                         <i class="bi bi-book d-block mx-auto " style="font-size: 2rem;"></i>
+                    </a>
+                    <a
+                        href="{% url 'documents:list' %}"
+                        class="nav-link px-2 text-center"
+                        disabled="true"
+                        data-bs-toggle="tooltip"
+                        data-bs-placement="bottom"
+                        data-bs-title="Documents"
+                    >
+                        <i class="bi bi-folder d-block mx-auto " style="font-size: 2rem;"></i>
                     </a>
                     <a
                         href="#"
@@ -61,7 +71,7 @@
                         <i class="bi bi-database-lock d-block mx-auto " style="font-size: 2rem;"></i>
                     </a>
                     <a
-                        href="https://lucid.app/lucidchart/278391af-05a1-41aa-b18a-7a352be2464c/edit?viewport_loc=-7308%2C-6464%2C26004%2C15380%2C.dPp3C19_-KP&invitationId=inv_f113f2e9-ff06-4e75-90d7-c45ce31b01be"
+                        href="https://lucid.app/lucidchart/ba59394e-a8b0-4cb9-9264-5fa5aecd07a3/edit?invitationId=inv_30a3ea4a-ab6c-4c1f-98ab-f51683794169&page=QSIJBMCcx_hD#"
                         class="nav-link px-2 text-center"
                         target="_blank"
                         data-bs-toggle="tooltip"
@@ -74,7 +84,7 @@
             </div>
         </div>
     </div>
-    <div class="px-3 py-2 border-bottom bg-light bg-color-˜{{ color|add:'3' }} opacity-75 text-secondary">
+    <div class="px-3 py-2 border-bottom bg-light bg-color-{{ color|add:'3' }} opacity-75 text-secondary">
         <div class="container d-flex flex-wrap justify-content-center">
             <span class="fs-6 font-monospace">{% if domain %}{{ domain|upper }}{% else %}{{ request.resolver_match.view_name|upper }}{% endif %} {% if content_type %}- {{ content_type }}{% endif %}</span>
         </div>

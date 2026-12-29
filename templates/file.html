@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% load number_filters %}
+
+{% block main %}
+
+
+
+    <nav aria-label="breadcrumb" class="mx-3">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item">
+                <a href="{% url 'datasets:detail' dataset.pk %}" class="text-color-{{ color|add:"9" }}">
+                    {{ dataset.name }}
+                </a>
+            </li>
+            <li class="breadcrumb-item active text-color-{{ color|add:"1" }}">{{ file_name }}</li>
+            <li class="breadcrumb-item active text-color-{{ color|add:"1" }}">{{ file_size|filesizeformat }}</li>
+        </ol>
+    </nav>
+
+{% component 'section' extra_class='px-5' fluid=True row_class="g-3" %}
+    {% fill 'center' %}
+    {% component 'info'
+            info=meta
+            title='Metadata'
+            divider_class='my-1 border-color-{{ color|add:"9" }}'
+            key_class='text-color-{{ color|add:"2" }}'
+            value_class='text-color-{{ color|add:"9" }}'
+        / %}
+    {% endfill %}
+    {% fill 'right'%}
+
+        <div class="container mt-3 bg-dark  bg-opacity-50 shadow-lg  rounded border-color-{{ color|add:"" }} p-3">
+          <h5 class="card-title text-color-{{ color|add:"1" }} font-monospace">Summary</h5>
+          <hr class="border-color-{{ color|add:"9" }}">
+          <div class="d-flex gap-5">
+            {% component 'icon'
+              variant=file_icon
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale shadow'
+              tooltip="{{ meta.format }}"
+              placement='bottom'
+            / %}
+          
+            {% component 'icon'
+              variant='file-binary-fill'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale'
+              tooltip="{{ meta.size|filesizeformat }} Bytes"
+              placement='bottom'
+            / %}
+            {% component 'icon'
+              variant='list-ul'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale'
+              tooltip="{{ meta.count|dots }} Records"
+              placement='bottom'
+            / %}
+        </div>
+      </div>
+
+     
+
+      
+    {% endfill %}
+{% endcomponent %}
+
+
+
+{% include 'partials/_preview.html' with content=content %}
+
+
+        
+
+
+
+
+
+{% endblock %}
+

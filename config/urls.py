@@ -36,12 +36,15 @@ urlpatterns = [
     *auxiliary,
 
     path('', IndexView.as_view(), name='index'),
-    path('usecase/', include('usecases.policing_equity.urls')),
+    path('usecase/', include('cases.policing_equity.urls')),
     path('data/', DataView.as_view(), name='data'),
-    
 
-    path('tasks/', include('apps.tasks.urls')),
+    path('datasets/', include('apps.datasets.urls')),
+    path('documents/', include('apps.documents.urls')),
     path('terms/', include('apps.terms.urls')),
+    path('tasks/', include('apps.tasks.urls')),
+    path('features/', include('apps.features.urls')),
+
 
 ]
 if settings.DEBUG == True:

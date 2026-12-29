@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% load component_tags %}
+{% load static %}
+
+
+{% block main %}
+
+
+{% component 'section' title='Activity'  extra_class='px-5 '  fluid=True %}
+    
+    {% fill 'body' %}
+
+     
+    {% component 'simple-graph' graph_html=graph extra_class='p-3' / %}
+    {% endfill %}
+  {% endcomponent %}
+
+
+
+    
+    
+{% endblock %}

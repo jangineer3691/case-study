@@ -13,6 +13,7 @@ class NavigationMixIn:
 
 class PageMixIn(NavigationMixIn):
     title:str = ""
+    subtitle:str = ""
     page_title:str = ""
     color:int = 0
     icon:str = ""
@@ -23,4 +24,5 @@ class PageMixIn(NavigationMixIn):
         context["page_title"] = self.page_title if self.page_title and self.page_title != "" else None
         context["color"] = self.color
         context["icon"] = self.icon if self.icon and self.icon != "" else None
+        context["subtitle"] = self.subtitle if self.subtitle and self.subtitle != "" else None
         return context

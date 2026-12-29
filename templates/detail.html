@@ -6,8 +6,9 @@
 {% block main %}
 
 
-{% component 'section' title=subtitle  %}
-    {% fill 'body' %}
+{% component 'section' title=subtitle  extra_class='px-5'  fluid=True %}
+    
+    {% fill 'center' %}
     {% component 'info'
         info=object.details
         title='Details'
@@ -16,8 +17,9 @@
         value_class='text-color-{{ color|add:"9" }}'
     / %}
     {% endfill %}
+
     {% if meta %}
-    {% fill 'right'%}
+    {% fill 'left' %}
         {% component 'info'
             info=meta
             title='Metadata'
@@ -25,9 +27,32 @@
             key_class='text-color-{{ color|add:"2" }}'
             value_class='text-color-{{ color|add:"9" }}'
         / %}
+    
     {% endfill %}
     {% endif %}
+    
+    {% fill 'right'%}
+        {% component 'card'
+            extra_class='bg-dark p-2 bg-opacity-25 shadow-lg'
+            body_class=''
+        %}
+        {% fill 'header' %}
+        <h5 class="card-title text-color-{{ color|add:"1" }} font-monospace">Children</h5>
+        <hr class="border-color-{{ color|add:"9" }}">
+        {% endfill %}
+        {% fill 'body' %}
+        {% if object.has_children %}{% component 'list-group'
+            items=object.get_children
+            item_class='bg-transparent text-color-{{ color|add:"5" }} border-color-{{ color|add:"5" }} border-1 hover-scale rounded shadow h6'
+        / %}
+        {% endif %}
+        {% endfill %}
+        {% endcomponent %}
+    {% endfill %}
   {% endcomponent %}
+
+
+
     
     
 {% endblock %}

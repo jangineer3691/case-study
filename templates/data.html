@@ -1,10 +1,142 @@
 {% extends "base.html" %}
-
+{% load number_filters %}
 
 
 {% block main %}
 
+<nav aria-label="breadcrumb" class="mx-3">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item">
+          {% if object %}
+            <a href="{% url 'datasets:detail' object.pk %}" class="text-color-{{ color|add:"9" }}">
+                {{ object.name }}
+            </a>
+         
+          {% endif %}
+         
+        </li>
+        <li class="breadcrumb-item active text-color-{{ color|add:"1" }}">{{ file_name }}</li>
+    </ol>
+</nav>
 
-{% include "partials/_data_life_cycle.html" %}
+
+
+
+<div class="px-2">
+
+</div>
+
+
+{% component 'section'
+  fluid=True
+  extra_class="px-5"
+  header_class='text-color-{{ color|add:"1" }}'
+  row_class="g-3"
+  %}
+{% fill 'center' %}
+    {% include "partials/_table.html" with data=data %}
+{% endfill %}
+
+{% fill 'right'%}
+
+        <div class="container bg-dark  bg-opacity-50 shadow-lg mb-3 rounded border-color-{{ color|add:"" }} p-3">
+          <h5 class="card-title text-color-{{ color|add:"1" }} font-monospace">Info</h5>
+          <hr class="border-color-{{ color|add:"9" }}">
+          <div class="d-flex gap-5">
+            {% if meta %}
+            {% component 'icon'
+              variant='layout-three-columns'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale shadow'
+              tooltip="{{ meta.cols_count }} Columns"
+              placement='bottom'
+            / %}
+            {% component 'icon'
+              variant='list'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale'
+              tooltip="{{ meta.rows_count|dots }} Rows"
+              placement='bottom'
+            / %}
+            {% component 'icon'
+              variant='file-binary-fill'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale'
+              tooltip="{{ meta.size|filesizeformat }} Bytes"
+              placement='bottom'
+            / %}
+            {% component 'icon'
+              variant='copy'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale'
+              tooltip="{{ meta.duplicates }} Duplicates"
+              placement='bottom'
+            / %}
+            {% endif %}
+        </div>
+      </div>
+      
+      {% if meta %}
+        {% component 'info'
+            info=meta
+            title='Metadata'
+            extra_class='bg-dark mt-3 bg-opacity-50 shadow-lg  rounded border-color-{{ color|add:"" }} p-3'
+            divider_class='my-1 border-color-{{ color|add:"9" }}'
+            key_class='text-color-{{ color|add:"2" }}'
+            value_class='text-color-{{ color|add:"9" }}'
+        / %}
+    
+      {% endif %}
+
+      
+     
+
+      
+    {% endfill %}
+{% endcomponent %}
+
+
+{% component 'section'
+  fluid=True
+  extra_class="px-5 py-5"
+  row_class="g-3"
+  title="Variables"
+  header_class='text-color-{{ color|add:"1" }}'
+  %}
+  {% if graph_counts %}
+  {% fill 'center' %}
+      {% component 'simple-graph' graph_html=graph_counts extra_class='p-3' / %}
+  {% endfill %}
+  {% endif %}
+  {% if graph_completeness %}
+  {% fill 'right' %}
+  {% component 'simple-graph' graph_html=graph_completeness extra_class='p-3' / %}
+  {% endfill %}
+  {% endif %}
+{% endcomponent %}
+
+
+{% component 'section'
+  fluid=True
+  extra_class="px-5"
+  row_class="g-3"
+  title="Features"
+  header_class='text-color-{{ color|add:"1" }}'
+  %}
+ 
+  {% fill 'center' %}
+      {% include "partials/_table.html" with data=inspection %}
+  {% endfill %}
+  {% fill 'right' %}
+      {% include "partials/_table.html" with data=summary %}
+  {% endfill %}
+{% endcomponent %}
+
+{% if validation %}
+
+{% include "partials/_validation.html" with validation=validation %}
+{% endif %}
+
+
 
 {% endblock %}

@@ -1,0 +1,53 @@
+<div class="tree-item">
+    <!-- Toggle button for directories -->
+    {% if node.type == 'dir' %}
+        <button class="toggle-btn root-toggle-btn" data-toggle="true">
+            <span class="toggle-icon">▶</span>
+        </button>
+        <span class="item-icon" {% if node.name == 'root' %}style="font-size: 2rem;"{% endif %}>📁</span>
+        <span class="item-name">{{ node.name }}</span>
+    <!-- Files don't have toggle -->
+    {% else %}
+        <span class="toggle-spacer"></span>
+       
+        <span class="item-icon">
+            {% if node.extension == '.csv' %}📊
+            {% elif node.extension == '.json' %}📋
+            {% elif node.extension == '.txt' %}📝
+            {% elif node.extension == '.xlsx' %}📑
+            {% elif node.extension == '.pdf' %}
+            {% elif node.extension == '.shp' %}🗺️       <!-- Main shapefile -->
+            {% elif node.extension == '.shx' %}📇     <!-- Shape index -->
+            {% elif node.extension == '.dbf' %}📊     <!-- Attribute database -->
+            {% elif node.extension == '.prj' %}🔍     <!-- Projection file -->
+            {% elif node.extension == '.cpg' %}📝     <!-- Code page file -->
+            {% elif node.extension == '.geojson' %}🌍 <!-- GeoJSON -->
+            {% elif node.extension == '.kml' %}🗺️     <!-- KML file -->
+            {% elif node.extension == '.gpx' %}📍     <!-- GPS data -->
+            {% elif node.extension == '.gml' %}📐     <!-- Geographic Markup Language -->
+            {% elif node.extension == '.tif' or node.extension == '.tiff' %}🖼️ <!-- GeoTIFF -->
+            {% elif node.extension == '.png' %}🖼️     <!-- PNG/Image -->
+            {% elif node.extension == '.jpg' or node.extension == '.jpeg' %}🖼️ <!-- JPG/Image -->
+        
+            {% else %}📃{% endif %}
+        </span>
+        <a href="{% url 'datasets:file' pk=dataset.pk %}?path={{ node.path }}" class="item-name file-link">{{ node.name }}</a>
+    {% endif %}
+    
+    {% if node.type == 'dir' and node.children %}
+        <span class="item-size">({{ node.children|length }})</span>
+    {% endif %}
+    
+    {% if node.type == 'file' and node.size %}
+        <span class="item-size">({{ node.size|filesizeformat }})</span>
+    {% endif %}
+</div>
+
+<!-- Children container for directories -->
+{% if node.type == 'dir' and node.children %}
+    <div class="tree-children">
+        {% for child in node.children %}
+            {% include 'partials/_treenode.html' with node=child %}
+        {% endfor %}
+    </div>
+{% endif %}

@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% load number_filters %}
+
+
+{% block main %}
+
+
+
+
+{% component 'section' fluid=True extra_class="px-5 py-5" row_class="g-3" %}
+{% fill 'center' %}
+    {% component 'info'
+        info=object.details
+        title='Details'
+        divider_class='my-1 border-color-{{ color|add:"9" }}'
+        key_class='text-color-{{ color|add:"2" }}'
+        value_class='text-color-{{ color|add:"9" }}'
+    / %}
+{% endfill %}
+{% fill 'right'%}
+
+        <div class="container bg-dark  bg-opacity-50 shadow-lg  rounded border-color-{{ color|add:"" }} p-3">
+          <h5 class="card-title text-color-{{ color|add:"1" }} font-monospace">Info</h5>
+          <hr class="border-color-{{ color|add:"9" }}">
+          <div class="d-flex gap-5">
+            {% component 'icon'
+              variant='{{ feature.icon }}'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale shadow'
+              tooltip="{{ feature.kind }}"
+              placement='bottom'
+            / %}
+            {% component 'icon'
+              variant='123'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale'
+              tooltip=""
+              placement='bottom'
+            / %}
+            {% component 'icon'
+              variant='tag'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale'
+              tooltip="#"
+              placement='bottom'
+            / %}
+          
+        </div>
+      </div>
+      {% if description %}
+        {% component 'info'
+          info=description
+          title='Description'
+          extra_class='py-3'
+          divider_class='my-1 border-color-{{ color|add:"9" }}'
+          key_class='text-color-{{ color|add:"2" }}'
+          value_class='text-color-{{ color|add:"9" }}'
+        / %}
+      {% endif %}
+ 
+      {% if meta %}
+        {% component 'info'
+            info=meta
+            title='Metadata'
+            extra_class='bg-dark mt-3 bg-opacity-50 shadow-lg  rounded border-color-{{ color|add:"" }} p-3'
+            divider_class='my-1 border-color-{{ color|add:"9" }}'
+            key_class='text-color-{{ color|add:"2" }}'
+            value_class='text-color-{{ color|add:"9" }}'
+        / %}
+    
+      {% endif %}
+
+
+     
+
+      
+    {% endfill %}
+{% endcomponent %}
+
+
+  {% component 'section'
+    title="Features"
+    fluid=True
+    extra_class="px-5 py-5"
+    row_class="g-3"
+    header_class='text-color-{{ color|add:"1" }}'
+  %}
+    {% fill 'center' %}
+        {% component 'simple-graph' graph_html=graph_primary extra_class='p-3' / %}
+    
+    {% endfill %}
+
+    {% fill 'right' %}
+        {% component 'simple-graph' graph_html=graph_secondary extra_class='p-3' / %}
+    {% endfill %}
+  {% endcomponent %}
+
+
+{% endblock %}

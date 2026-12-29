@@ -17,6 +17,7 @@ class Section(Organism):
 
     class Args(NamedTuple):
         fluid: bool = False
+        divider: bool = True
 
     class Kwargs(NamedTuple):
         id: Optional[str] = None
@@ -34,6 +35,8 @@ class Section(Organism):
         title_class: str = ""
         subtitle_class: str = ""
         icon_class: str = ""
+        fluid: bool = False
+        divider: bool = True
 
     
     class Slots(NamedTuple):
@@ -49,6 +52,8 @@ class Section(Organism):
         data = kwargs._asdict()
         data["slots"] = slots
         data["fluid"] = args.fluid
+        data["divider"] = args.divider
         data["id"] = kwargs.id or f"section-{uuid.uuid4().hex[:8]}"
-        
+        data["fluid"] = kwargs.fluid
+        data["divider"] = kwargs.divider
         return data

@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+
+{% block assets %}
+    <link rel="stylesheet" href="{% static 'assets/css/filetree.css' %}">
+    <script src="{% static 'assets/js/filetree.js' %}"></script>
+{% endblock %}
+
+
+{% block main %}
+
+{% component 'section' extra_class='px-5' fluid=True %}
+    {% fill 'center' %}
+    {% component 'info'
+        info=object.details
+        title='Details'
+        divider_class='my-1 border-color-{{ color|add:"9" }}'
+        key_class='text-color-{{ color|add:"2" }}'
+        value_class='text-color-{{ color|add:"9" }}'
+        extra_class='p-3 '
+    / %}
+    {% endfill %}
+    {% if filetree %}
+    {% fill 'right'%}
+
+        <div class="filetree-container  bg-dark  bg-opacity-50 shadow-lg rounded border-color-{{ color|add:"3" }} p-3">
+          <h5 class="card-title text-color-{{ color|add:"1" }} font-monospace">Elements</h5>
+          <hr class="border-color-{{ color|add:"9" }}">
+            {% include "partials/_filetree.html" with filetree=filetree %}
+        </div>
+
+        <div class="container mt-3 bg-dark  bg-opacity-50 shadow-lg  rounded border-color-{{ color|add:"" }} p-3">
+          <h5 class="card-title text-color-{{ color|add:"1" }} font-monospace">Summary</h5>
+          <hr class="border-color-{{ color|add:"9" }}">
+          <div class="d-flex gap-5"> 
+            {% component 'icon'
+              variant='folder-fill'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale shadow'
+              tooltip="{{ dirs_count }} Directories"
+              placement='bottom'
+            / %}
+            {% component 'icon'
+              variant='file-earmark-fill'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale'
+              tooltip="{{ files_count }} Files"
+              placement='bottom'
+            / %}
+            {% component 'icon'
+              variant='file-binary-fill'
+              size='l'
+              extra_class='text-color-{{ color|add:"5" }} hover-scale'
+              tooltip="{{ size|filesizeformat }}"
+              placement='bottom'
+            / %}
+        </div>
+      </div>
+
+     
+
+      
+    {% endfill %}
+    {% endif %}
+    {% component 'icon' variant='folder' size='l' / %}
+{% endcomponent %}
+
+
+{% component 'section'
+  extra_class='px-5 py-5'
+  header_class='text-color-{{ color|add:"2" }}'
+  fluid=True
+  title="Tree Map"
+%}
+{% fill 'body' %}
+      {% component 'simple-graph' graph_html=treemap extra_class='p-3' / %}
+{% endfill %}
+{% endcomponent %}
+
+{% component 'section'
+  extra_class='px-5 py-5'
+  header_class='text-color-{{ color|add:"2" }}'
+  fluid=True
+  title="Files"
+%}
+{% fill 'body' %}
+      {% component 'simple-graph' graph_html=file_bar extra_class='p-3 ' / %}
+{% endfill %}
+{% endcomponent %}
+
+
+
+
+
+
+
+<!--end wrapper-->
+</div>
+<script>
+    console.log('Number of toggles found:', document.querySelectorAll('.toggle').length);
+    console.log('Number of children divs:', document.querySelectorAll('.children').length);
+</script>
+{% endblock %}
+
+
+

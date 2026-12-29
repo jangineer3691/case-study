@@ -16,10 +16,10 @@
                     <span class="badge text-bg-secondary">{{ col.tasks|length }}</span>
                 </div>
 
-                <div class="card-body kanban-column border-color-{{ col.border_color }} bg-color-{{ col.bg_color }} {% if col.on_hold %}d-flex flex-row{% endif %}"
+                <div class="card-body kanban-column border-color-{{ col.border_color }} bg-color-{{ col.bg_color }} {% if col.on_hold %}d-flex flex-row{% endif %} overflow-auto"
                     data-status="{{ col.key|slugify }}"
                     id="kanban-col-{{ col.key }}"
-                    style="{% if col.in_progress %}min-height: 50vh;{% endif %}"
+                    style="{% if col.in_progress %}min-height: 50vh; max-height: 70vh;{% endif %}"
                 >
 
                 {% for task in col.tasks %}
@@ -47,7 +47,7 @@
                                 >
                                 {% component 'icon'
                                     variant='info-circle'
-                                    extra_class="ms-2 text-primary"
+                                    extra_class="ms-2 text-primary shadow-sm"
                                     size='s'
                                 / %}
                                 </a>
@@ -60,7 +60,7 @@
                                 >
                                 {% component 'icon'
                                     variant='pause-btn'
-                                    extra_class="ms-2 text-warning"
+                                    extra_class="ms-2 text-warning shadow-sm"
                                     size='s'
                                 / %}
                                 </a>
@@ -72,14 +72,14 @@
                                     {% csrf_token %}
                                     <button
                                         type="submit"
-                                        class="btn btn-link btn-outline-danger p-0 m-0 hover-scale"
+                                        class="btn btn-link p-0 m-0 hover-scale"
                                         data-bs-toggle="tooltip"
                                         data-bs-placement="top"
                                         title="Delete"
                                     >
                                     {% component 'icon'
                                         variant='trash'
-                                        extra_class="ms-2 text-danger"
+                                        extra_class="ms-2 text-danger shadow-sm"
                                         size='s'
                                     / %}
                                     </button>

@@ -2,7 +2,24 @@
 from pathlib import Path
 import re
 from django.conf import settings
+from numpy import number
 import webcolors
+import pandas as pd
+
+
+GROUPS = {
+    "blue": 0,
+    "green": 1,
+    "orange": 2,
+    "pink": 3,
+    "violet": 4,
+    "purple": 5,
+    "turquoise": 6,
+    "positive": 7,
+    "neutral": 8,
+    "negative": 9,
+
+}
 
 def hex_to_rgb(hex_color):
     hex_color = hex_color.strip().lstrip("#")
@@ -55,3 +72,42 @@ def load_colors_from_css():
         })
 
     return colors
+
+colors_df = pd.DataFrame(load_colors_from_css())
+
+
+def create_color_scale_continous():
+    colors = create_color_scale_discret()
+
+    if len(colors) == 1:
+        return [[0, colors[0]], [1, colors[0]]]
+
+    return [
+        [i / (len(colors) - 1), color]
+        for i, color in enumerate(colors)
+    ]
+
+
+def create_color_scale_discret():
+    colors = sorted(load_colors_from_css(), key=lambda color: int(color["number"]))
+
+    if not colors:
+        raise ValueError("No colors found in colors.css")
+
+    return [color["hex"] for color in colors]
+
+def get_color_palette(start:int=0, step:int=1):
+    return colors_df.iloc[start+1:start+10*step+1:step]["hex"]
+
+
+
+def get_color_palette_by_group(group:str, step:int=1):
+    start = GROUPS[group]
+    return colors_df[start+1:start+10*step+1:step]
+
+def get_color_by_number(number):
+    colors = load_colors_from_css()
+    for color in colors:
+        if color["number"] == str(number):
+            return color["hex"]
+    return None

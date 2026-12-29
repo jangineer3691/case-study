@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% load component_tags %}
+{% load static %}
+
+
+{% block main %}
+
+
+{% component 'section' title='Location'  extra_class='px-5'  fluid=True %}
+    
+    {% fill 'center' %}
+
+     
+    {% component 'simple-graph' graph_html=map extra_class='p-3' / %}
+    {% endfill %}
+    {% fill 'right' %}
+
+     
+    {% component 'simple-graph' graph_html=graph_district extra_class='p-3' / %}
+    {% endfill %}
+  {% endcomponent %}
+
+
+
+    
+    
+{% endblock %}

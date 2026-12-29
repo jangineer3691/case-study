@@ -20,15 +20,19 @@ class Activity(BaseModel):
         blank=True,
         null=True,
         on_delete=models.CASCADE,
-        related_name='steps'
+        related_name='children'
     )
     atomic = models.BooleanField(default=True, help_text="Indicates whether the activity is atomic (cannot be broken down into smaller steps).")
 
+    def has_children(self):
+        return not self._state.adding and self.children.exists()
+
+    def get_children(self):
+        return self.children.all()
+    
+
     def save(self, *args, **kwargs):
-        if self.parent:
-            self.atomic = False
+        self.atomic = not self.has_children()
+        if kwargs.get("update_fields"):
+            kwargs["update_fields"] = set(kwargs["update_fields"]) | {"atomic"}
         super().save(*args, **kwargs)
-
-
-    
-    

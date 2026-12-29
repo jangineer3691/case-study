@@ -26,6 +26,7 @@ class Grid(Molecule):
         icon_class:str = ""
         icon_size:str = "xl"
         icon_color:str = ""
+        fluid:bool = False
 
     
 
@@ -53,7 +54,7 @@ class Grid(Molecule):
             "icon_class": kwargs.get('icon_class', self.Defaults.icon_class),
             "icon_size": kwargs.get('icon_size', self.Defaults.icon_size),
             "icon_color": kwargs.get('icon_color', self.Defaults.icon_color),
-
+            "fluid": kwargs.get('fluid', self.Defaults.fluid),
         }
         #print(f"Grid Component Data: {data}")
         return data

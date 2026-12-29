@@ -1,0 +1,8 @@
+<div class="card bg-transparent border-color-1 shadow hover-shadow-lg opacity-75 hover-opacity-100 text-color-1" style="max-height: 300px;">
+    <div class="card-header h6 font-monospace align-items-center d-flex border-color-1">
+        <span>Glossary</span>&nbsp;
+        <br>
+        <span class="badge rounded-pill bg-color-40">{{ glossary.vocabulary |length }}</span>
+    </div>
+    {% component 'list-group' extra_class='overflow-auto' items=items / %}
+</div>

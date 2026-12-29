@@ -5,6 +5,7 @@ from pathlib import Path
 import pandas as pd
 import re
 
+get_level = lambda root, path: root.replace(path, "").count(os.sep)
 
 def walk_dir(path):
     names = []

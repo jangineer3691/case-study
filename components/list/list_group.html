@@ -4,8 +4,14 @@
             <a
                 href="{% if item.url %}{{ item.url }}{% else %}{{ item.get_absolute_url }}{% endif %}"
                 class="text-decoration-none"
+                data-bs-toggle="tooltip"
+                data-bs-placement="top"
+                title="{{ item.get_content_type }}: {{ item.pk }} "
             >
-                <li class="list-group-item {{ item_class }}">{{ item.name|title }}</li>
+                <li class="list-group-item {{ item_class }}">
+                    {% component 'icon' variant=item.icon extra_class='me-2' / %}
+                    {{ item.name|title }}
+                </li>
             </a>
         {% empty %}
             <li class="list-group-item {{ item_class }}">No items available.</li>
@@ -19,9 +25,12 @@
                 class="text-decoration-none"
                 data-bs-toggle="tooltip"
                 data-bs-placement="top"
-                title="{{ item.info }}"
+                title="{{ item.get_content_type }} : {{ item.pk }} "
             >
-                <li class="list-group-item {{ item_class }}">{{ item.name|title }}</li>
+                <li class="list-group-item {{ item_class }}">
+                    {% component 'icon' variant=item.icon  extra_class='me-2' / %}
+                    {{ item.name|title }}
+                </li>
             </a>
         {% empty %}
             <li class="list-group-item {{ item_class }}">No items available.</li>

@@ -6,34 +6,48 @@
 {% block main %}
 
   {% component 'grid'
-        extra_class='py-3'
+        extra_class='py-3 px-5'
+        fluid=True
         variant='icon'
         row_class='g-3'
         card_class='text-center hover-zoom opacity-75 hover-opacity-100 shadow-sm'
         icon_class=''
         cols=6
-        size='3rem'
     %}
         {% fill 'content' %}
         {% for icon in icons %}
             <div class="col">
-                <a
-                    href="#"
-                    class="d-block text-decoration-none text-color-1 hover-zoom"
-                    data-bs-toggle="tooltip"
-                    data-bs-placement="top"
-                    title="{{ icon.name }}"
+                <button
+                type="button"
+                class="copy-item d-block text-decoration-none text-color-1 hover-zoom bg-transparent border-0"
+                aria-label="Copy {{ icon.name }}"
+                data-copy="{{ icon.name }}"
+                data-bs-toggle="tooltip"
+                data-bs-placement="top"
+                title="{{ icon.name }}"
                 >
-                {% component 'icon' variant=icon.name size='l' extra_class='' / %}
-                </a>
+                {% component 'icon' variant=icon.name size='xl' extra_class='' / %}
+                </button>
             </div>
         {% endfor %}
         {% endfill %}
     {% endcomponent %}
 
+<p id="copy-status" aria-live="polite"></p>
 
-
- 
+<script>
+  document.querySelectorAll(".copy-item").forEach(button => {
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy);
+        document.getElementById("copy-status").textContent = "Copied!";
+      } catch (error) {
+        document.getElementById("copy-status").textContent = "Copy failed.";
+        console.error(error);
+      }
+    });
+  });
+</script>
 
 {% endblock %}
 

@@ -1,0 +1,9 @@
+from django.apps import AppConfig
+
+
+class UsecasesConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'apps.usecases'
+    app_label = 'usecases'
+    verbose_name = "Usecases"
+    

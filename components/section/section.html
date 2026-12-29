@@ -1,5 +1,5 @@
 <section id="{{ id }}" class="section {{ extra_class }}">
-    <div class="container {{ container_class }}">
+    <div class="container{% if fluid %}-fluid{% endif %} {{ container_class }}">
         
         <div class="section-header row {{ header_class }}">
             {% if slots.header %}
@@ -9,26 +9,29 @@
                 {% if title %}
                 <h2 class="{{ title_class }}">{{ title }}</h2>
                 {% endif %}
+                {% if divider %}
                 <hr class="section-divider {{ divider_class }}">
+                {% endif %}
                 {% if subtitle %}
                 <em class="{{ subtitle_class }}">{{ subtitle }}</em>
                 {% endif %}
             {% endif %}
         </div>
         <div class="section-body row {{ body_class }}">
-           
+            <div class="col col-12">
             {% slot "body" %}
             {% endslot %}
+            </div>
         </div>
         <div class="row {{ row_class }}">
             {% if slots.left %}
-            <div class="col-3 {{ col_class }}">
+            <div class="col {{ col_class }}">
                 {% slot "left" %}
                 {% endslot %}
             </div>
             {% endif %}
             {% if slots.center %}
-            <div class="col {{ col_class }}">
+            <div class="col-9 {{ col_class }}">
                 {% slot "center" %}
                 {% endslot %}
             </div>

@@ -7,5 +7,23 @@
 {% endblock %}
 {% block main %}
 
-{% include "partials/_content.html" with sections=sections %}
+{% component 'section' title=subtitle  extra_class='px-5'  fluid=True %}
+    
+    {% fill 'center' %}
+    {% component 'info'
+        info=object.details
+        title='Details'
+        divider_class='my-1 border-color-{{ color|add:"9" }}'
+        key_class='text-color-{{ color|add:"2" }}'
+        value_class='text-color-{{ color|add:"9" }}'
+    / %}
+    {% endfill %}
+    
+    {% fill 'right'%}
+        {% include "partials/_content.html" with sections=sections %}
+    {% endfill %}
+  {% endcomponent %}
+
+
+
 {% endblock %}

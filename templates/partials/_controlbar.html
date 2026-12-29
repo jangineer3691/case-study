@@ -57,6 +57,25 @@
           
           
 
+            {% if actions %}
+              {% for action in actions %}
+              <form method="post" action="{{ action.url }}" class="d-inline">
+                {% csrf_token %}
+                <input type="hidden" name="next" value="{{ request.get_full_path }}">
+                <button
+                  type="submit"
+                  class="btn btn-outline-light shadow text-color-{{ color|add:"5" }}"
+                  data-bs-toggle="tooltip"
+                  data-bs-placement="bottom"
+                  title="{{ action.tooltip|default:'Action' }}"
+                  aria-label="{{ action.tooltip|default:'Action' }}"
+                >
+                  {% component 'icon' variant=action.icon|default:"play" size=size|default:"s" extra_class='text-color-'|add:color / %}
+                </button>
+              </form>
+              {% endfor %}
+            {% endif %}
+
         
           {% if object.get_list_url is not None and object.get_list_url != "" %}
           <a href="{{ object.get_list_url }}" class="btn btn-outline-light shadow">
@@ -72,7 +91,7 @@
         {% if filters %}
             {% for filter_form in filters.values %}
                 {% for field in filter_form %}
-                <form method="get" class="d-inline" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Filter by {{ field.label }}">
+                <form method="get" class="d-inline" data-bs-toggle="tooltip" data-bs-placement="top" title="Filter by {{ field.label }}">
                     {# Preserve the other filters when submitting this one. #}
                     {% for other_form in filters.values %}
                     {% for other_field in other_form %}
@@ -137,11 +156,59 @@
                   rel="noopener noreferrer"
                   data-bs-toggle="tooltip"
                   data-bs-placement="top"
-                  title="{{ external_link }}"
+                  title="{{ external_link|slice:":30" }}...."
                 >
                     {% component 'icon' variant='link' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
                 </a>
             {% endif %}
+            {% if internal_link %}
+                <a
+                  href="{{ internal_link }}"
+                  class="btn btn-outline-light shadow"
+                  data-bs-toggle="tooltip"
+                  data-bs-placement="top"
+                  title="{{ internal_link }}"
+                >
+                    {% component 'icon' variant='link' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+                </a>
+            {% endif %}
+            {% if data_url %}
+                <a
+                  href="{{ data_url }}"
+                  class="btn btn-outline-light shadow"
+                  data-bs-toggle="tooltip"
+                  data-bs-placement="bottom"
+                  title="Data"
+                >
+                    {% component 'icon' variant='table' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+                </a>
+            {% endif %}
+            {% if file_url %}
+                <a
+                  href="{{ file_url }}"
+                  class="btn btn-outline-light shadow"
+                  data-bs-toggle="tooltip"
+                  data-bs-placement="bottom"
+                  title="File"
+                >
+                    {% component 'icon' variant='file-earmark' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+                </a>
+            {% endif %}
+            {% if last_url %}
+                <a
+                  href="{{ last_url }}"
+                  class="btn btn-outline-light shadow"
+                  data-bs-toggle="tooltip"
+                  data-bs-placement="bottom"
+                  title="Back"
+                >
+                    {% component 'icon' variant='arrow-left' size='{{ size|default:"s" }}' extra_class='text-color-{{ color|add:"5" }}' / %}
+                </a>
+            {% endif %}
+
+            
+
+
 
     </div>
 </div>

@@ -1,0 +1,14 @@
+variable,dtype,kind,is_identifier,is_numerical,is_categorical,is_text,is_geo,is_time,missing,completeness_%,nunique,unique_ratio,example
+LOCATION_LONGITUDE,str,geo,False,True,False,False,True,False,0,100.0,3223,0.1249,-93.27169927
+LOCATION_LATITUDE,str,geo,False,True,False,False,True,False,0,100.0,3222,0.1249,45.00803595
+INCIDENT_UNIQUE_IDENTIFIER,str,identifier,True,True,False,False,False,False,0,100.0,25801,1.0,1
+INCIDENT_DATE,str,time,False,False,False,False,False,True,0,100.0,3488,0.1352,2008-01-01
+INCIDENT_TIME,str,time,False,False,False,False,False,True,0,100.0,9720,0.3767,01:15:31.000Z
+SUBJECT_INJURY,str,categorical,False,True,True,False,False,False,7659,70.32,2,0.0001,-1
+TYPE_OF_FORCE_USED,str,categorical,False,False,True,False,False,False,957,96.29,9,0.0004,BodilyForceType
+WEAPON_OR_TOOL_USED,str,categorical,False,False,True,False,False,False,0,100.0,37,0.0014,Push Away
+SUBJECT_RACE,str,categorical,False,False,True,False,False,False,957,96.29,8,0.0003,Black
+SUBJECT_GENDER,str,categorical,False,False,True,False,False,False,957,96.29,4,0.0002,Female
+SUBJECT_AGE,str,numerical,False,True,False,False,False,False,958,96.29,68,0.0027,25
+REASON_FOR_FORCE,str,categorical,False,False,True,False,False,False,961,96.28,14,0.0006,Assaulted Officer
+LOCATION_DISTRICT,str,geo,False,True,True,False,True,False,957,96.29,6,0.0002,2

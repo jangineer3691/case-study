@@ -20,10 +20,10 @@
             {% endif %}
             {% for value in row %}
                 <td>
-                {% if value is True %}
+                {% if value is True or value == 'True' %}
                 {% component 'icon' variant='check-lg' size='1em' extra_class='text-color-5' / %}
-                {% elif value is False %}
-                {% component 'content-icon' variant='x-lg' size='1em' extra_class='text-color-40' / %}
+                {% elif value is False or value == 'False' %}
+                {% component 'icon' variant='x-lg' size='1em' extra_class='text-color-40' / %}
                 {% else %}
                 {{ value }}
                 {% endif %}

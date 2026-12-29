@@ -10,22 +10,25 @@ class Table(Molecule):
     js_name = "table.js"
 
     class Defaults:
-        index = False
+        index = True
         header = True
         sticky = True
+        limit = 1000
         data = {
         "Name": ["John", "Jane", "Doe"],
         "Age": [23, 29, 35],
         "City": ["New York", "London", "San Francisco"],
         }
-        df = pd.DataFrame(data)
 
     def get_template_data(self, args, kwargs, slots, context):
-        df = kwargs.get("data", self.Defaults.df)
+        df = kwargs.get("data").iloc[: self.Defaults.limit]
+
         if df is None:
             raise ValueError("The 'df' argument must be provided and cannot be None.")
         if not isinstance(df, pd.DataFrame):
             raise ValueError("The 'df' argument must be a pandas DataFrame.")
+
+        df = df.iloc[: self.Defaults.limit]
 
         return {
             "id": kwargs.get("table_id", uuid.uuid4().hex[:8]),
